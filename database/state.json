@@ -1,10 +1,10 @@
 {
   "last_successful_run": "2026-11-30T17:06:13",
-  "last_run_started": "2026-11-30T17:06:13",
-  "last_run_finished": "2026-11-30T17:07:15",
-  "last_report_id": "2026-11-30",
-  "last_new_articles": 7,
-  "last_duplicate_urls": 1,
+  "last_run_started": "2026-12-02T16:17:14",
+  "last_run_finished": "2026-12-02T16:19:09",
+  "last_report_id": "2026-12-02",
+  "last_new_articles": 13,
+  "last_duplicate_urls": 3,
   "source_status": {
     "ecgi": "SUCCESS",
     "harvard": "SUCCESS",
