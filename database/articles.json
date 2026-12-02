@@ -1749,13 +1749,14 @@
       "period_start": "2026-12-01",
       "period_end": "2026-12-02",
       "title": "商业法律研究动向",
-      "summary": "本周十一大来源共新增13篇文章。",
+      "summary": "本期收录 13 篇，重点关注合同如何配置公司控制权、投资者怎样参与决策，以及披露的可读性、可靠性与价格影响。",
       "trends": [
-        "本周十一大来源共新增13篇文章，来自ECGI、Harvard、OBLB、ProMarket、CLS，主题分布以公司治理（5篇）、金融监管（5篇）、其他（3篇）为主。",
-        "公司治理领域新增6篇，来自Harvard、ECGI、CLS。本期重点议题包括太重要而不能失去？不可或缺的首席执行官的崛起；为什么私人资本没有进入新兴经济体；SEC 关于撤销股东提案规则 14a-8 和修订规则 14a-4 的拟议规则：Ceres 的评论等。",
-        "金融监管领域新增6篇，来自Harvard、ECGI、OBLB、CLS。本期重点议题包括太重要而不能失去？不可或缺的首席执行官的崛起；SEC 关于撤销股东提案规则 14a-8 和修订规则 14a-4 的拟议规则：Ceres 的评论；人工智能能让年度报告更容易阅读吗？对话式 AI 和 10-K 可读性等。",
-        "科技、数据与AI领域新增1篇，来自OBLB。本期重点议题包括人工智能能让年度报告更容易阅读吗？对话式 AI 和 10-K 可读性。",
-        "其他领域新增3篇，来自ProMarket、CLS。本期重点议题包括风险正在重新绘制世界贸易版图；人类不再自我更新，市场也无法修复它；美富律师事务所讨论司法部根据修订后的政策签署的第一份“险些发生”的不起诉协议。"
+        "公司控制权要看可行使的权利及其行使条件。R1 RCM 并购案中，特拉华州衡平法院在驳回动议阶段认为，未行权认股权证不计入表决权，投资者的 29.4% 未达到三分之一门槛。诉状对另一条法定路径作了充分主张，即投资者有权提名多数董事，公司也承诺采取合理努力促成当选。指数基金工作论文关注的是取得控制权的交易结果。作者发现，被动持股较高的目标公司，友好要约收购更容易完成，敌意要约更难完成。相同的被动持股行为可随交易结构产生不同结果。",
+        "股东能将议题列入委托书，与能否就该议题表决，是两个制度问题。SEC 的提案拟撤销 Rule 14a-8，并拟扩大公司对委托书未列议题的酌情表决权限。Ceres 的意见信主张保留前者，其理由包括联邦规则提供了较统一的提案渠道。把该意见与上一期讨论 Rule 14a-4 的 Cooley 意见对读，可以看到，限制公司代为表决本身并不赋予股东将提案列入委托书的权利。两项变更仍处于提案阶段。",
+        "管理人员继任也关系到董事会能否实际行使职权。Goergen 与 Ketokivi 以英伟达等案例讨论对关键高管的依赖，并提出独立判断和后备人选培养的要求。首席信息官继任研究则结合 15 位技术主管访谈与心理测评数据，提出让潜在人选提前承担跨部门任务，以观察其作企业层面取舍的能力。这些案例与访谈为继任选拔提供了可考察的维度，继任方案的效果还需要另外检验。",
+        "披露的可读性、可靠性和价格影响需要不同证据。对话式 AI 研究发现，采用指标与更易读的 10-K 相关。监管分散研究以 10-K 提及的不同联邦机构数衡量监管接触范围，发现它与较低的财务报告质量相关。两项结果分别涉及文本和财务报告质量，后者也未直接测量机构间的协调。证券集体诉讼研究则指出，如果纠正性披露同时影响同行股价，将同行收益率作为未受影响的基准，可能扭曲损失估算及对投资者群体范围的判断。",
+        "OCC 的银行 AI 框架供检查人员使用，侧重系统失误的后果、交给系统的决策权和人工监督强度，没有新增可执行的合规要求。司法部处理 Extreme Networks 案则涉及企业刑事执法裁量。企业披露未达到及时性要求，但充分合作并适当补救，司法部据此达成附有金钱处罚的不起诉协议。前者是检查指引，后者是个案处理，两者的适用对象和法律效力各异。",
+        "混合融资讲座回顾和供应链贸易模型从不同角度讨论风险由谁承担。前者转述的调查显示，受访投资者尤其关注汇率和政治风险，而常用的首损担保与优惠资金能否精准覆盖这些风险仍需检验。后者建模说明，企业为分散中断风险，可能选择成本较高的供应商。人口文章另从家庭选择讨论生育下降；其模型机制与贸易或融资研究各自依赖不同的行为假设。"
       ],
       "article_ids": [
         "art_828",
@@ -24498,7 +24499,7 @@
       "date": "2026-12-01",
       "type": "blog",
       "authors": "Marc Goergen, Mikko Ketokivi",
-      "abstract": "In the wake of the 2008 financial crisis, the concern was that General Motors was “too big to fail.”  This led to the U.S. and Canadian governments bailing out the failing auto company, with the U.S. Treasury alone providing a $51 billion rescue package. More recently, we have witnessed an analogous phenomenon: Some CEOs have become “too important to lose.” The phenomenon is not common, but it nevertheless warrants attention because it tends to happen in companies that are as massive as they are consequential for the economy. The most recent case is Jensen Huang’s departure and subsequent reinstatement as CEO and President of NVIDIA. Another example is OpenAI CEO Sam Altman, who was reinstated within days afterOpenAI employees threatened to follow himto move to Microsoft. Finally, Elon Musk also appears to be indispensable as Tesla’s CEO. When the Delaware Court voided Musk’s $56 billion compensation package in 2024 for not being“in the best interest of the Company,”roughly three-quarters of the voting shareholders not tied to Musk subsequently backed the package. At least from a shareholder perspective, this is about as clear an indication of belief in CEO indispensability as one could get. How are we to make sense of this rise of the indispensable CEO? There is no single way to answer this question. We propose combining two different perspectives: (1) fiduciary duty and (2) shareholder value. This dual approach is fitting because the two perspectives, while related, only pa",
+      "abstract": "Marc Goergen and Mikko Ketokivi discuss dependence on key chief executives, using Jensen Huang’s return to NVIDIA and Sam Altman’s return to OpenAI as case examples. They consider the board’s fiduciary responsibilities alongside shareholder value and discuss board independence and the development of internal successors.",
       "keywords": [
         "Policy Watch",
         "CEO & succession",
@@ -24511,14 +24512,13 @@
         "Information asymmetry"
       ],
       "source_id": "ecgi",
-      "title_cn": "太重要而不能失去？不可或缺的首席执行官的崛起",
+      "title_cn": "当公司离不开首席执行官：关键人物依赖与董事会治理",
       "topics": [
-        "corporate_governance",
-        "financial_regulation"
+        "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "2008 年金融危机爆发后，人们担心通用汽车“太大而不能倒”。这导致美国和加拿大政府对这家陷入困境的汽车公司进行救助，仅美国财政部就提供了 510 亿美元的救助计划。最近，我们目睹了类似的现象：一些首席执行官变得“太重要了，不能失去”。这种现象并不常见，但仍然值得关注，因为这种情况往往发生在对经济影响巨大的公司中。最近的案例是黄仁勋离职并随后重新担任 NVIDIA 首席执行官兼总裁。另一个例子是 OpenAI 首席执行官萨姆·奥尔特曼 (Sam Altman)，在 OpenAI 员工威胁追随他前往微软后几天内他就被复职了。 最后，埃隆·马斯克作为特斯拉的首席执行官似乎也是不可或缺的。当特拉华州法院以不“符合公司最佳利益”为由废除马斯克在 2024 年提供的 560 亿美元薪酬方案时，与马斯克无关的大约四分之三的投票股东随后支持了该方案。至少从股东的角度来看，这最清楚地表明了人们对首席执行官不可或缺的信念。我们如何理解这位不可或缺的首席执行官的崛起？没有单一的方法可以回答这个问题。我们建议结合两种不同的观点：（1）信托责任和（2）股东价值。这种双重方法是合适的，因为这两种观点虽然相关，但只是相通的。",
+      "abstract_cn": "Marc Goergen 与 Mikko Ketokivi 以黄仁勋重返英伟达、Sam Altman 重返 OpenAI 等事件为例，讨论公司对关键首席执行官的依赖。作者从董事会信义义务与股东价值两方面分析其治理影响，并讨论维持董事会独立性及培养内部继任者。",
       "keywords_cn": [
         "政策观察",
         "首席执行官及继任者",
@@ -24538,7 +24538,7 @@
       "url": "https://www.ecgi.global/publications/blog/why-private-capital-is-not-reaching-emerging-economies",
       "date": "2026-11-30",
       "type": "blog",
-      "abstract": "A review of the lecture“Blended Finance: Scaling Sustainable Investing in Emerging and Developing Economies”by ProfessorCaroline Flammer10 November 2026. The world is facing climate change, biodiversity loss, social inequality and poverty at the same time. The usual answer is government action, such as global treaties, protected areas, cap-and-trade systems and subsidies. But such measures are very hard to put in place. Economists often stop once they have named the externality, without asking whether the regulation is politically feasible. So what can be done in the meantime? In the 16th lecture of the NBS-PRI-ECGI Public Lecture Series,Caroline Flammer(Columbia University) pointed to blended finance as a careful answer. It is not a substitute for public policy, which remains the first-best solution, but it may help finance what would otherwise remain unfunded. A gap that keeps growing The financing gap has widened quickly. Philanthropic giving has stayed roughly constant, but public funding has fallen sharply, especially in the last two years. The United States cut USAID and, as a major shareholder of many multilateral development banks, has been moving away from climate and sustainable development. In Europe, the wars in and around the continent have shifted many development finance institutions and development banks slightly away from development, towards defence and resilience. Meanwhile, the crises have worsened. Yet there are trillions of dollars in private capital, th",
+      "abstract": "This ECGI lecture recap discusses Caroline Flammer’s account of blended finance for sustainable investment. A survey of 141 capital providers found that respondents ranked currency and political risk highly, while commonly used tools included first-loss guarantees and concessional finance. Most respondents already participated in blended finance, limiting the survey’s representativeness.",
       "keywords": [
         "Sustainable finance",
         "Responsible investment",
@@ -24551,14 +24551,14 @@
         "CSR"
       ],
       "source_id": "ecgi",
-      "title_cn": "为什么私人资本没有进入新兴经济体",
+      "title_cn": "为什么私人资本难以流向新兴经济体？",
       "topics": [
-        "corporate_governance"
+        "other"
       ],
-      "primary_topic": "corporate_governance",
+      "primary_topic": "other",
       "authors": "",
       "affiliations": "",
-      "abstract_cn": "卡罗琳·弗拉默教授 2026 年 11 月 10 日演讲“混合金融：扩大新兴和发展中经济体的可持续投资”的回顾。世界同时面临气候变化、生物多样性丧失、社会不平等和贫困。通常的答案是政府行动，例如全球条约、保护区、限额与交易体系和补贴。但这些措施很难落实到位。经济学家一旦指出外部性，往往就会停下来，不问该监管在政治上是否可行。那么与此同时可以做什么呢？在NBS-PRI-ECGI公开讲座系列第16期中，哥伦比亚大学Caroline Flammer指出混合金融是一个谨慎的答案。 它不能替代公共政策，公共政策仍然是最佳解决方案，但它可能有助于为本来没有资金的问题提供资金。 缺口持续扩大 融资缺口迅速扩大。 慈善捐赠大致保持不变，但公共资金大幅下降，特别是在过去两年。 美国削减了美国国际开发署的开支，并且作为许多多边开发银行的主要股东，一直在远离气候和可持续发展。 在欧洲，非洲大陆及其周边地区的战争已经改变了许多开发金融机构开发银行稍微远离发展，转向国防和复原力。与此同时，危机恶化了。然而，私人资本仍有数万亿美元。",
+      "abstract_cn": "ECGI 回顾 Caroline Flammer 关于以混合融资支持可持续投资的讲座。讲座援引的 141 家资金提供方调查显示，受访者尤其重视汇率和政治风险，常用的安排则包括首损担保和优惠融资。多数受访者已经参与混合融资，样本的代表性有限。",
       "keywords_cn": [
         "可持续金融",
         "负责任的投资",
@@ -24577,7 +24577,7 @@
       "title": "Proposed SEC Rule on Rescinding Shareholder Proposal Rule 14a-8 and Amending Rule 14a-4: A Comment from Ceres",
       "url": "https://corpgov.law.harvard.edu/2026/12/01/proposed-sec-rule-on-rescinding-shareholder-proposal-rule-14a-8-and-amending-rule-14a-4-a-comment-from-ceres/?utm_source=rss&utm_medium=rss&utm_campaign=proposed-sec-rule-on-rescinding-shareholder-proposal-rule-14a-8-and-amending-rule-14a-4-a-comment-from-ceres",
       "date": "2026-12-01",
-      "abstract": "This post is based on a comment letter submitted to the SEC regarding the SEC’s proposal on Rescinding Shareholder Proposal Rule 14a-8 and Amending Rule 14a-4, by Ceres. Below is the text of the letter with minor adjustments to eliminate the correspondence-related parts. I. Introduction A. Ceres Description Ceres is a sustainability non profit advocacy […]",
+      "abstract": "Ceres urges the SEC to retain Rule 14a-8, which gives qualifying shareholders a mechanism to have proposals included in company proxy materials. The comment letter disputes the SEC’s authority and policy rationales for rescission and argues that the rule supports shareholder engagement with boards and management.",
       "authors": "Steven Rothstein, Thomas Riesenberg, Jim Coburn",
       "keywords": [
         "Climate",
@@ -24587,14 +24587,14 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "SEC 关于撤销股东提案规则 14a-8 和修订规则 14a-4 的拟议规则：Ceres 的评论",
+      "title_cn": "SEC 拟撤销股东提案规则 14a-8 并修订规则 14a-4：Ceres 意见信",
       "topics": [
         "financial_regulation",
         "corporate_governance"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "本文基于 Ceres 向 SEC 提交的关于 SEC 关于撤销股东提案规则 14a-8 和修订规则 14a-4 的提案的评论信。以下是信函的正文，经过细微调整，删除了与信件相关的部分。I. 简介 A. Ceres 描述 Ceres 是一个可持续发展非营利倡导机构 [...]",
+      "abstract_cn": "Ceres 建议 SEC 保留规则 14a-8。该规则为符合条件的股东提供了将提案纳入公司委托书材料的渠道。意见信质疑 SEC 拟撤销规则所依据的权限判断和政策理由，并主张现行规则有助于股东与董事会和管理层沟通。",
       "keywords_cn": [
         "气候",
         "规则 14a-8",
@@ -24608,7 +24608,7 @@
       "title": "The Hidden Risk in CIO Succession: Mistaking Current Performance for Leadership Readiness",
       "url": "https://corpgov.law.harvard.edu/2026/11/30/the-hidden-risk-in-cio-succession-mistaking-current-performance-for-leadership-readiness/?utm_source=rss&utm_medium=rss&utm_campaign=the-hidden-risk-in-cio-succession-mistaking-current-performance-for-leadership-readiness",
       "date": "2026-11-30",
-      "abstract": "Much has been written about the evolution of the chief information officer (CIO). As one leader described the journey, CIOs have gone from “plumbers” to “architects” to “orchestrators” and are now among the most consequential strategic and transformation leaders in the C suite, and often among the CEO’s closest partners. What we ask far less […]",
+      "abstract": "The Russell Reynolds authors draw on 15 interviews with technology leaders and psychometric data for 646 emerging technology leaders and 7,381 C-suite executives. They recommend giving CIO succession candidates responsibility for enterprise-wide decisions and outcomes before judging their readiness.",
       "authors": "Azra Gül, Jesse Reich, Eric Sigurdson",
       "keywords": [
         "Board of Directors",
@@ -24618,13 +24618,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "CIO 继任过程中的隐藏风险：将当前绩效误认为领导力准备就绪",
+      "title_cn": "首席信息官继任的隐患：把现职表现当作接班能力",
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "关于首席信息官 (CIO) 的演变已有很多文章。正如一位领导者描述的这段历程，首席信息官已经从“管道工”到“架构师”，再到“协调员”，现在是最高管理层中最重要的战略和转型领导者之一，而且往往是首席执行官最亲密的合作伙伴之一。我们要求的要少得多 […]",
+      "abstract_cn": "作者结合 15 位技术主管的访谈，以及 646 名后备技术主管与 7,381 名企业高管的心理测评数据，分析首席信息官继任所需能力。他们建议先让候选人承担涉及全企业的决策和结果责任，再评估其接班准备程度。",
       "keywords_cn": [
         "董事会",
         "最高管理层",
@@ -24638,7 +24638,7 @@
       "title": "Delaware Court of Chancery Finds 29% Stockholder Qualifies As “Controlling Stockholder” Under SB 21",
       "url": "https://corpgov.law.harvard.edu/2026/11/30/delaware-court-of-chancery-finds-29-stockholder-qualifies-as-controlling-stockholder-under-sb-21/?utm_source=rss&utm_medium=rss&utm_campaign=delaware-court-of-chancery-finds-29-stockholder-qualifies-as-controlling-stockholder-under-sb-21",
       "date": "2026-11-30",
-      "abstract": "One of the principal drivers of Delaware’s 2025 legislation to amend Section 144 of the Delaware General Corporation Law (DGCL), commonly referred to as “SB 21,” was the widely perceived need to provide greater clarity concerning who constitutes a “controlling stockholder.” SB 21 replaced a murky body of caselaw with a bright line test. A […]",
+      "abstract": "Cleary Gottlieb discusses the R1 RCM merger litigation. At the motion-to-dismiss stage, the Delaware Court of Chancery concluded that the complaint adequately alleged controlling-stockholder status based on contractual board-majority nomination rights and the company’s reasonable-efforts commitment to secure election. Unexercised warrants did not count toward the separate one-third voting-power threshold.",
       "authors": "Roger Cooper, Mark McDonald, Alex Talarides",
       "keywords": [
         "Delaware cases",
@@ -24648,18 +24648,18 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "特拉华州衡平法院认定 29% 的股东符合 SB 21 规定的“控股股东”资格",
+      "title_cn": "特拉华州衡平法院：持股 29.4% 的股东仍可能符合 SB 21 的控制人定义",
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "特拉华州于 2025 年立法修改特拉华州普通公司法 (DGCL) 第 144 条（通常称为“SB 21”）的主要推动力之一是，人们普遍认为需要更明确地界定“控股股东”的构成。SB 21 用明线测试取代了模糊的判例法。一个[…]",
+      "abstract_cn": "Cleary Gottlieb 解读 R1 RCM 并购诉讼。特拉华州衡平法院在驳回动议阶段认为，诉状所述的多数董事提名权和公司为促成当选承担的合理努力义务，足以主张该股东可能符合控制人定义。未行权的认股权证不计入另一法定路径要求的三分之一表决权门槛。",
       "keywords_cn": [
-        "特拉华州案例",
+        "特拉华州判例",
         "特拉华州衡平法院",
-        "特拉华州法律",
-        "数字化GCL"
+        "特拉华州法",
+        "特拉华州普通公司法"
       ],
       "report_id": "2026-12-02",
       "id": "art_832"
@@ -24669,7 +24669,7 @@
       "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/can-ai-make-annual-reports-easier-read-conversational-ai-and-10-k",
       "date": "2026-12-02",
       "type": "blog",
-      "abstract": "Since the SEC introduced its Plain English rules in 1998, regulators have pressed firms to write disclosures that investors can actually read. Yet research suggests that 10-K readability has deteriorated over time . Hard-to-read filings have been linked to higher stock price crash risk and a higher cost of borrowing , and to managers’ incentives to obscure poor performance . Conversational AI (CAI) refers to applications of AI that enable machines to understand and interpret natural language input from humans and provide appropriate responses. It is increasingly used in customer service, internal processes and decision-making. Does adopting it make firms’ narrative disclosures clearer? Our recent paper in Industrial Management & Data Systems examines this question. We study 11,769 firm-year observations of US listed firms from 2011 to 2021. 10-K readability is measured by the Bog Index , where a higher score means a harder-to-read document.",
+      "abstract": "Using 11,769 firm-year observations of US listed firms from 2011 to 2021, the authors examine whether conversational AI adoption is associated with 10-K readability. Firms with higher adoption measures tended to have lower Bog Index scores, which indicate easier-to-read filings.",
       "authors": "Junru (Alex) Zhang, Chen Zheng, Grantley Taylor, Xuequn (Alex) Wang",
       "source_id": "oblb",
       "title_cn": "人工智能能让年度报告更容易阅读吗？对话式 AI 和 10-K 可读性",
@@ -24680,7 +24680,7 @@
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "自 1998 年美国证券交易委员会 (SEC) 推出简明英语规则以来，监管机构一直敦促公司编写投资者可以实际阅读的披露信息。然而研究表明，10-K 的可读性随着时间的推移而恶化。难以阅读的文件与较高的股价崩盘风险和较高的借贷成本以及经理人掩盖不良业绩的动机有关。对话式人工智能（CAI）是指人工智能的应用，使机器能够理解和解释人类的自然语言输入并提供适当的响应。它越来越多地用于客户服务、内部流程和决策。采用它是否会让公司的叙述性披露更加清晰？我们最近在《工业管理与数据系统》中发表的论文探讨了这个问题。我们研究了 2011 年至 2021 年美国上市公司的 11,769 个公司年度观察结果。10-K 可读性通过 Bog Index 来衡量，分数越高意味着文档越难阅读。",
+      "abstract_cn": "作者使用 2011 至 2021 年美国上市公司的 11,769 个公司年度观测值，研究对话式 AI 的采用与 10-K 可读性的关系。采用指标较高的企业通常具有更低的 Bog 指数分值，意味着文件更易阅读。",
       "report_id": "2026-12-02",
       "id": "art_833"
     },
@@ -24689,17 +24689,17 @@
       "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/regulatory-fragmentation-and-reliability-corporate-reporting",
       "date": "2026-12-01",
       "type": "blog",
-      "abstract": "Regulatory fragmentation is associated with poorer financial reporting quality among US public companies. Our recent study suggests that the allocation of authority across agencies deserves closer attention in debates about disclosure and corporate accountability. The findings are relevant to a familiar problem in business law: how to make overlapping responsibilities work coherently in practice. A company may answer to several regulators, each bringing expertise to a different aspect of its operations. Their scrutiny can be complementary. Overlapping mandates can also create inconsistent expectations and uncertainty about responsibility. A firm may consequently face extensive regulatory attention within a system whose overall direction is difficult to discern. Whether the benefits of additional scrutiny outweigh these coordination difficulties is an empirical question. Our article, published in Applied Economics Letters, examines 33,960 firm-year observations of US publicly listed nonfinancial companies between 2001 and 2021. We measure regulatory fragmentation by counting the distinct federal agencies referenced in each company’s annual 10-K filing. This captures the breadth of disclosed exposure to regulators. It allows us to examine how the organisation of oversight relates to reporting outcomes.",
+      "abstract": "Using 33,960 firm-year observations of US listed nonfinancial companies from 2001 to 2021, the authors find an association between broader regulatory exposure and lower financial reporting quality. Their proxy counts distinct federal agencies referenced in 10-K filings and does not directly measure overlapping legal mandates or coordination quality.",
       "authors": "Adam Arian, Ramona Zharfpeykan",
       "source_id": "oblb",
-      "title_cn": "监管分散和公司报告的可靠性",
+      "title_cn": "监管碎片化与公司财务报告的可靠性",
       "keywords": [],
       "topics": [
         "financial_regulation"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "监管分散与美国上市公司较差的财务报告质量有关。我们最近的研究表明，在有关信息披露和公司责任的辩论中，跨机构的权力分配值得更密切的关注。研究结果与商法中一个常见的问题有关：如何使重叠的责任在实践中协调一致。一家公司可能会向多个监管机构负责，每个监管机构为其运营的不同方面提供专业知识。他们的审查可以是互补的。重叠的授权还可能造成不一致的预期和责任的不确定性。因此，一家公司可能会在一个总体方向难以辨别的系统中面临广泛的监管关注。 额外审查的好处是否超过这些协调困难是一个经验问题。我们发表在《应用经济学快报》上的文章研究了 2001 年至 2021 年间美国上市非金融公司的 33,960 个公司年度观察结果。我们通过计算每家公司年度 10-K 备案中引用的不同联邦机构来衡量监管分散程度。这反映了向监管机构披露的风险敞口的广度。它使我们能够研究监督组织关系到报告结果。",
+      "abstract_cn": "作者以 2001 至 2021 年美国上市非金融公司的 33,960 个公司年度观测值发现，较广的监管接触范围与较低的财务报告质量相关。研究通过统计 10-K 提及的不同联邦机构数构建指标，这一指标无法直接衡量法定职责重叠或机构协调质量。",
       "report_id": "2026-12-02",
       "id": "art_834"
     },
@@ -24730,14 +24730,14 @@
       "abstract": "Global fertility rates are falling and the decline has been concentrated among low- and middle-income countries. In new research, Jesús Fernández-Villaverde and Patrick Norrick estimate that these trends are because of modernity, which makes childlessness cheap and having a third child more expensive.",
       "source_id": "promarket",
       "type": "article",
-      "title_cn": "人类不再自我更新，市场也无法修复它",
+      "title_cn": "全球生育率已低于世代更替水平，市场能解决吗？",
       "keywords": [],
       "topics": [
         "other"
       ],
       "primary_topic": "other",
       "affiliations": "",
-      "abstract_cn": "全球生育率正在下降，下降主要集中在低收入和中等收入国家。在新的研究中，赫苏斯·费尔南德斯-维拉韦德和帕特里克·诺里克估计，这些趋势是由于现代性造成的，现代性使得不生孩子变得便宜，而生第三个孩子则变得更加昂贵。",
+      "abstract_cn": "全球生育率持续下降，降幅主要集中在中低收入国家。Jesús Fernández-Villaverde 与 Patrick Norrick 的研究从家庭选择解释这一趋势，认为现代化降低了无子女生活的相对成本，并提高了生育第三个孩子的成本。",
       "report_id": "2026-12-02",
       "id": "art_836"
     },
@@ -24746,7 +24746,7 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/02/how-index-fund-inertia-affects-the-market-for-corporate-control/",
       "date": "2026-12-02",
       "authors": "Maxime Couvert, Davidson Heath",
-      "abstract": "For a decade, a debate involving corporate governance and index funds has focused on a single question: How do the Big Three use their voice? Scholars, lawyers, and regulators argue over whether BlackRock, Vanguard, and State Street vote too often with management or wield too much influence over cor...",
+      "abstract": "This working paper examines index funds’ tendency not to tender or resist in corporate takeovers. The authors find that higher passive ownership is associated with greater completion of friendly tender offers and lower completion of hostile offers, with the strongest differences in friendly deals involving conflicts of interest.",
       "source_id": "cls",
       "type": "article",
       "title_cn": "指数基金惯性如何影响公司控制权市场",
@@ -24756,7 +24756,7 @@
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "十年来，涉及公司治理和指数基金的争论一直集中在一个问题上：三巨头如何发出自己的声音？学者、律师和监管机构就贝莱德、先锋集团和道富银行是否过于频繁地与管理层投票或对相关人员施加过多影响展开了争论。",
+      "abstract_cn": "这篇工作论文考察指数基金在控制权交易中较少应约出售股票或出面反对的行为。作者发现，目标公司的被动持股比例越高，友好要约收购越容易完成，敌意要约越不容易完成，差异主要集中于存在利益冲突的友好交易。",
       "report_id": "2026-12-02",
       "id": "art_837"
     },
@@ -24765,17 +24765,18 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/02/arnold-porter-discusses-occ-framework-for-bank-use-of-super-intelligence/",
       "date": "2026-12-02",
       "authors": "Arnold & Porter Kaye Scholer LLP",
-      "abstract": "On November 4, 2026, the Office of the Comptroller of the Currency (OCC) issued a supervisory framework (the Framework) to assist OCC examiners in evaluating the use by national banks, federal savings associations, and federal branches and agencies of foreign banking organizations (together, banks) ...",
+      "abstract": "Arnold & Porter reviews the OCC’s November 2026 examiner framework for banks’ use of what the agency calls super intelligence. The OCC states that the framework supports risk-based examinations and does not impose new enforceable standards or supervisory expectations on banks.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "Arnold & Porter 讨论银行使用“超级智能”的 OCC 框架",
+      "title_cn": "Arnold & Porter 解读 OCC 银行 AI 检查框架",
       "keywords": [],
       "topics": [
-        "financial_regulation"
+        "financial_regulation",
+        "tech_data_ai"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "2026 年 11 月 4 日，货币监理署 (OCC) 发布了监管框架（以下简称“框架”），以协助 OCC 审查员评估各国银行、联邦储蓄协会以及外国银行组织（统称为银行）的联邦分支机构和机构的使用情况……",
+      "abstract_cn": "Arnold & Porter 解读美国货币监理署 2026 年 11 月发布的银行 AI 检查框架。OCC 将相关技术称为‘超级智能’。该文件供检查人员开展以风险为基础的检查，不为银行增设可执行标准或新的监管要求。",
       "report_id": "2026-12-02",
       "id": "art_838"
     },
@@ -24784,17 +24785,17 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/01/when-fraud-spills-over-securities-class-actions-and-industry-news/",
       "date": "2026-12-01",
       "authors": "Joshua Mitts",
-      "abstract": "In securities litigation, experts frequently use the returns of other firms within the defendant’s industry as a benchmark. But some corrective disclosures impact the prices of these peer firms.",
+      "abstract": "Joshua Mitts discusses how corrective disclosures in securities litigation may also move industry peers’ share prices. If peers are affected by the same information, their returns can be a problematic benchmark for estimating losses; the spillover also raises questions about how plaintiff classes are defined.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "当欺诈蔓延时：证券集体诉讼和行业新闻",
+      "title_cn": "证券欺诈的外溢效应：集体诉讼与行业信息",
       "keywords": [],
       "topics": [
         "financial_regulation"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "在证券诉讼中，专家经常使用被告行业内其他公司的回报作为基准。但一些纠正性披露会影响这些同行公司的价格。",
+      "abstract_cn": "Joshua Mitts 讨论证券诉讼中的纠正性披露如何同时影响同行企业股价。当同行也受同一信息影响时，以其收益率作为估算损失的基准可能产生偏误，外溢效应也关系到原告集体范围的界定。",
       "report_id": "2026-12-02",
       "id": "art_839"
     },
@@ -24803,17 +24804,17 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/01/morrison-foerster-discusses-dojs-first-near-miss-non-prosecution-agreement-under-revised-policy/",
       "date": "2026-12-01",
       "authors": "Morrison & Foerster LLP",
-      "abstract": "On October 27, 2026, the Department of Justice (“DOJ”)’s National Security Division (“NSD”) and the U.S. Attorney’s Office for the Eastern District of North Carolina announced that they had entered into a non-prosecution agreement (“NPA”) with Extreme Networks, Inc.",
+      "abstract": "Morrison & Foerster discusses the US Justice Department’s non-prosecution agreement with Extreme Networks. The disclosure did not satisfy the timeliness requirement, but the department credited full cooperation and appropriate remediation. The company agreed to pay $975,721.84 in penalties.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "美富律师事务所讨论司法部根据修订后的政策签署的第一份“险些发生”的不起诉协议",
+      "title_cn": "美国司法部公布修订后政策下首宗‘接近达标’的不起诉协议",
       "keywords": [],
       "topics": [
         "other"
       ],
       "primary_topic": "other",
       "affiliations": "",
-      "abstract_cn": "2026 年 10 月 27 日，美国司法部 (“DOJ”) 国家安全部门 (“NSD”) 和美国北卡罗来纳州东区检察官办公室宣布，他们已与 Extreme Networks, Inc. 签订不起诉协议 (“NPA”)。",
+      "abstract_cn": "Morrison & Foerster 解读美国司法部与 Extreme Networks 达成的不起诉协议。企业未满足及时披露条件，但司法部认可其充分配合调查并适当补救。企业同意支付 975,721.84 美元的处罚款项。",
       "report_id": "2026-12-02",
       "id": "art_840"
     }
