@@ -1,9 +1,9 @@
 {
   "last_successful_run": "2026-12-07T16:16:33",
-  "last_run_started": "2026-12-07T16:16:33",
-  "last_run_finished": "2026-12-07T16:17:30",
-  "last_report_id": "2026-12-07",
-  "last_new_articles": 7,
+  "last_run_started": "2026-12-09T17:34:26",
+  "last_run_finished": "2026-12-09T17:37:01",
+  "last_report_id": "2026-12-09",
+  "last_new_articles": 16,
   "last_duplicate_urls": 3,
   "source_status": {
     "ecgi": "SUCCESS",
