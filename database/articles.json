@@ -1914,10 +1914,10 @@
       "title": "商业法律研究动向",
       "summary": "本周十一大来源共新增8篇文章。",
       "trends": [
-        "本周十一大来源共新增8篇文章，来自Harvard、OBLB、ProMarket、CLS、NY Fed，主题分布以公司治理（4篇）、金融监管（3篇）、其他（1篇）为主。",
-        "公司治理领域新增4篇，来自Harvard、CLS、OBLB。本期重点议题包括DOL 提出新拟议的 ERISA ESG 规则；高瞻远瞩：巨额股权赠款的框架；当灵活的公司法还不够时——第一部分：国家会计规则如何根据欧盟公司提案取消风险投资合同等。",
-        "金融监管领域新增3篇，来自Harvard、CLS、NY Fed。本期重点议题包括上田委员关于非渠道通信安全港和记录保存现代化的声明；吉布森邓恩讨论经纪交易商和投资顾问的新规则；纽约联储 DSGE 模型预测 — 2026 年 12 月。",
-        "其他领域新增1篇，来自ProMarket。本期重点议题包括您真的需要 ABA 批准的法律学位才能成为律师吗。"
+        "EU Inc 提案中的赎回权适合与 Gold 对霍菲尔德分析的回应对读。Nigro 从一项具体权利出发，说明可赎回优先股记作股权还是负债，会改变公司能否通过资产负债表测试，进而影响投资人兑现权利。Gold 则用揭开公司面纱等情形说明，法律分析有时需要在个体之间的权利关系与公司作为独立实体的层面之间来回切换。",
+        "退休金受托人与上市公司薪酬委员会都要说明一项决定如何服务于特定受益人的利益。美国劳工部的提案把退休收入或财务利益作为受托人作出投资和行使股东权利决定的目标。特别股权奖励的文章则要求薪酬委员会把奖励规模、归属条件和潜在稀释同具体经营目标联系起来，并在决策记录中留存依据。",
+        "证券监管文章分别关注通讯留档、业绩预测和交易执行。Uyeda 支持以合理的防控和记录程序作为通讯安全港的条件。FINRA 已获批的修订允许经纪交易商在符合条件时提供目标回报或预测业绩，SEC 则另行提议废止交易价格保护规则。对投资顾问而言，分析的起点是确定每项变化适用于哪一方、处于什么程序阶段，以及本方义务如何受影响。",
+        "两项实证材料都展示了比较基准的重要性。美国律师准入研究识别出替代培养路径与较低考试通过率相关，并提醒读者考虑申请者自我选择。纽约联储的 12 月模型预测上调了增长预期，作者将预测差异主要归因于模型调整。解读前者要看谁进入了样本，解读后者要看预测所用的模型是否可直接比较。"
       ],
       "article_ids": [
         "art_901",
@@ -26585,7 +26585,7 @@
       "title": "DOL Serves Up a New Proposed ERISA ESG Rule",
       "url": "https://corpgov.law.harvard.edu/2026/12/13/dol-serves-up-a-new-proposed-erisa-esg-rule/?utm_source=rss&utm_medium=rss&utm_campaign=dol-serves-up-a-new-proposed-erisa-esg-rule",
       "date": "2026-12-13",
-      "abstract": "The US Department of Labor (DOL or the Department) has proposed a stricter standard for fiduciaries of plans subject to ERISA, eliminating exceptions for nonfinancial considerations and increasing scrutiny of proxy voting and shareholder engagement. The new proposed rule, titled Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights (the […]",
+      "abstract": "The authors examine a U.S. Department of Labor proposal on the ERISA duty of loyalty. It would drop the exception for using nonfinancial factors to break a tie, remove express recognition of participant preferences, and apply an exclusive financial-purpose standard to investment decisions and shareholder rights.",
       "authors": "Elizabeth Goldberg, Julie Stapel, Rachel Mann",
       "keywords": [
         "DOL",
@@ -26595,13 +26595,14 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "DOL 提出新拟议的 ERISA ESG 规则",
+      "title_cn": "美国劳工部提出新的 ERISA 计划 ESG 投资规则",
       "topics": [
+        "financial_regulation",
         "corporate_governance"
       ],
-      "primary_topic": "corporate_governance",
+      "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "美国劳工部（DOL 或劳工部）针对 ERISA 计划的受托人提出了更严格的标准，消除了非财务因素的例外情况，并加强了对代理投票和股东参与的审查。新提议的规则名为“选择计划投资和行使股东权利中的忠诚度和排他性规则”（[...]",
+      "abstract_cn": "美国劳工部拟替换 2022 年规则，要求适用《雇员退休收入保障法》的计划受托人在选择投资和行使股东权利时，以参与者的退休收入或财务利益为唯一目的。提案拟取消投资方案财务表现相当时考虑附带利益的例外，以及明确允许考虑参与者偏好的规定。具有财务相关性的 ESG 因素仍可纳入分析。文章还讨论提案对委托投票及股东参与的影响。",
       "keywords_cn": [
         "劳工部",
         "雇员退休收入保障法",
@@ -26615,7 +26616,7 @@
       "title": "Thinking Big: A Framework for Mega Equity Grants",
       "url": "https://corpgov.law.harvard.edu/2026/12/12/thinking-big-a-framework-for-mega-equity-grants/?utm_source=rss&utm_medium=rss&utm_campaign=thinking-big-a-framework-for-mega-equity-grants",
       "date": "2026-12-12",
-      "abstract": "Large special equity awards, also called “mega grants,” are increasingly common across industries and can be effective tools to retain key executives, drive transformational changes and long term value creation and align leadership incentives with shareholder outcomes. While there is no universally accepted definition, a “mega grant” generally refers to an equity incentive award that […]",
+      "abstract": "The authors outline how compensation committees can evaluate large, special equity awards for executives. They consider strategic purpose, vesting and performance targets, dilution and accounting costs, independent review, and explaining the grant to shareholders.",
       "authors": "Jarrett Hoffman, Regina Readling, Tallulah Tepper",
       "keywords": [
         "CEOs",
@@ -26625,13 +26626,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "高瞻远瞩：巨额股权赠款的框架",
+      "title_cn": "高管大额特别股权奖励的设计框架",
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "大型特别股权奖励，也称为“巨额赠款”，在各行业中越来越常见，可以成为留住关键管理人员、推动转型变革和长期价值创造以及使领导力激励与股东成果保持一致的有效工具。虽然没有普遍接受的定义，但“巨额赠款”通常是指股权激励奖励，[...]",
+      "abstract_cn": "Wachtell 律师讨论显著超过高管常规年度股权奖励的特别授予。文章建议薪酬委员会把规模、业绩门槛和归属期与具体战略目标对应，说明特别奖励在一定期限内是替代还是叠加常规授予，并测算股份稀释及会计成本。委员会还应记录独立审议依据，并向股东解释设计和预期效果。",
       "keywords_cn": [
         "首席执行官",
         "公司治理",
@@ -26645,8 +26646,8 @@
       "title": "Statement by Commissioner Uyeda on Off-Channel Communications Safe Harbor and Recordkeeping Modernization",
       "url": "https://corpgov.law.harvard.edu/2026/12/11/statement-by-commissioner-uyeda-on-off-channel-communications-safe-harbor-and-recordkeeping-modernization/?utm_source=rss&utm_medium=rss&utm_campaign=statement-by-commissioner-uyeda-on-off-channel-communications-safe-harbor-and-recordkeeping-modernization",
       "date": "2026-12-11",
-      "abstract": "Today’s proposal will modernize the Commission’s recordkeeping rules by preserving the investor protection benefits of recordkeeping requirements while recognizing the realities of contemporary business communications and technology. The proposal will affect investment advisers, broker dealers, security based swap dealers, municipal advisors, NRSROs, and major security based swap participants. It recognizes that effective regulation should focus […]",
-      "authors": "Mark Uyeda",
+      "abstract": "SEC Commissioner Mark T. Uyeda explains his support for a proposal that would give covered firms a recordkeeping safe harbor for off-channel communications if they meet compliance conditions. The proposal would also update investment adviser recordkeeping, including by permitting certain records derived from electronic systems.",
+      "authors": "Mark T. Uyeda",
       "keywords": [
         "Divisions of Investment Management",
         "Proposal",
@@ -26655,13 +26656,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "上田委员关于非渠道通信安全港和记录保存现代化的声明",
+      "title_cn": "SEC 委员 Uyeda 谈未经批准渠道通讯的安全港与记录保存规则改革",
       "topics": [
         "financial_regulation"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "今天的提案将通过保留记录保存要求的投资者保护利益，同时认识到当代商业通信和技术的现实，使委员会的记录保存规则现代化。该提案将影响投资顾问、经纪交易商、证券掉期交易商、市政顾问、NRSRO 和主要证券掉期参与者。它认识到有效的监管应侧重于[...]",
+      "abstract_cn": "SEC 委员 Mark T. Uyeda 说明其支持的规则提案。拟议安全港适用于采取合理措施防范和发现员工使用未经批准的通讯渠道、保存规定记录、培训人员并定期评估措施的机构。满足条件时，员工使用未经批准的渠道本身不足以认定机构违反记录保存要求。提案同时拟缩小投资顾问须保存的通讯范围，并允许以现有电子系统生成的衍生记录满足部分保存要求。",
       "keywords_cn": [
         "投资管理部门",
         "提议",
@@ -26676,17 +26677,17 @@
       "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/when-flexible-corporate-law-not-enough-part-i-how-national-accounting-rules",
       "date": "2026-12-14",
       "type": "blog",
-      "abstract": "A flexible corporate law is a precondition for efficient venture capital contracting. Delaware corporate law offers an example of such flexible corporate law, and the EU Inc Proposal was meant to deliver an equally flexible corporate law. While doubts exist as to whether the Proposal delivers on this promise, flexibility is not enough if corporate law fails to interoperate effectively with other legal domains, such as accounting law. The EU Inc Proposal keeps accounting law largely national, though. This post shows that the EU Inc’s creditor protection rules and the national accounting rules on which they draw do not interoperate effectively and that, as a result, the same venture capital contract terms can work under the Proposal in one Member State and fail in another. Corporate law’s flexibility is a precondition for venture capital (‘VC’) investors and entrepreneurs to adopt agency cost-minimising governance structures, as Delaware law largely allows ( Enriques et al, 2025a ; 2025b ). The EU Inc Proposal (the ‘Proposal’) was meant to offer innovative startups (‘startups’), particularly those backed by VC (‘VC-backed startups’), a similarly flexible corporate law, so that startups would no longer need to move to Delaware. Whether it does is open to debate (see, eg, Enriques et al, 2026a ; Ventoruzzo, 2026 ).",
+      "abstract": "Casimiro A. Nigro argues that the EU Inc proposal could yield different outcomes for identical share redemption terms. Where national accounting treats redeemable shares as liabilities, those liabilities can limit a distribution or redemption under the balance sheet test even when the company can meet the separate solvency test.",
       "authors": "Casimiro A Nigro",
       "source_id": "oblb",
-      "title_cn": "当灵活的公司法还不够时——第一部分：国家会计规则如何根据欧盟公司提案取消风险投资合同",
+      "title_cn": "灵活的公司法为何仍然不够（一）——各国会计规则如何阻碍 EU Inc 提案下的风投条款",
       "keywords": [],
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "灵活的公司法是高效风险投资合同的先决条件。特拉华州公司法提供了这种灵活公司法的一个例子，而欧盟公司提案旨在制定同样灵活的公司法。虽然对该提案是否兑现这一承诺存在疑问，但如果公司法未能与其他法律领域（例如会计法）有效地互操作，那么灵活性是不够的。不过，欧盟公司提案在很大程度上使会计法保持全国性。这篇文章表明，欧盟公司的债权人保护规则和它们所依据的国家会计规则不能有效地互操作，因此，相同的风险投资合同条款可能在一个成员国的提案中有效，但在另一个成员国却无效。 公司法的灵活性是风险投资（“VC”）投资者和企业家采用机构成本最小化治理结构的先决条件，特拉华州法律在很大程度上允许（Enriques et al, 2025a; 2025b）。欧盟公司提案（“提案”）旨在为创新型初创公司（“初创公司”），特别是那些由 VC 支持的初创公司（“VC 支持的初创公司”）提供类似灵活的公司法，因此初创公司不再需要搬到特拉华州。是否需要搬到特拉华州还有待商榷（例如，参见 Enriques 等人，2026a；Ventoruzzo，2026）。",
+      "abstract_cn": "Casimiro A. Nigro 以可赎回优先股为例，分析 EU Inc 提案对成员国会计规则的依赖。按作者解读，法国可将此类股份列入股权，爱尔兰则将其列为负债。负债增加会压缩资产负债表测试允许的支付空间，即使公司有能力清偿未来 12 个月的到期债务，仍可能无法按约赎回股份。作者据此说明，同一风投条款在不同成员国可能产生不同效果。",
       "report_id": "2026-12-14",
       "id": "art_904"
     },
@@ -26698,14 +26699,14 @@
       "abstract": "For decades, a degree from a law school approved by the American Bar Association has been the primary path into the American legal profession. In new research, Adam Chilton, Giulia Cusenza, Lorenzo Luisetto, and Kyle Rozema investigate the track record of alternative educational pathways to becoming a licensed lawyer in the United States.",
       "source_id": "promarket",
       "type": "article",
-      "title_cn": "您真的需要 ABA 批准的法律学位才能成为律师吗？",
+      "title_cn": "在美国执业是否必须取得 ABA 认可法学院的学位？",
       "keywords": [],
       "topics": [
         "other"
       ],
       "primary_topic": "other",
       "affiliations": "",
-      "abstract_cn": "几十年来，获得美国律师协会认可的法学院学位一直是进入美国法律职业的主要途径。在新的研究中，亚当·奇尔顿（Adam Chilton）、朱利亚·库森扎（Giulia Cusenza）、洛伦佐·路易塞托（Lorenzo Luisetto）和凯尔·罗泽玛（Kyle Rozema）调查了成为美国执业律师的替代教育途径的记录。",
+      "abstract_cn": "文章介绍 Adam Chilton、Giulia Cusenza、Lorenzo Luisetto 与 Kyle Rozema 对 1984—2019 年美国律师替代培养路径的研究。在替代路径考生至少占考试人次 1% 的 12 个州，ABA 认可法学院毕业生的律师资格考试通过率均较高。作者也观察到执业后的职业结果存在差异，并指出教育路径的自我选择可能解释其中一部分。",
       "report_id": "2026-12-14",
       "id": "art_905"
     },
@@ -26714,17 +26715,17 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/14/does-the-internal-point-of-view-have-a-scale-in-corporate-law/",
       "date": "2026-12-14",
       "authors": "Andrew S. Gold",
-      "abstract": "It is helpful to reduce corporate entities and corporate purposes into small-scale, interpersonal relations. Understanding the incentives of corporate directors, officers, and various constituencies requires understanding their small-scale rights, privileges, powers, duties, and liabilities.",
+      "abstract": "Andrew S. Gold responds to Roberto Tallarita's use of Hohfeld in corporate law. Gold argues that courts and other legal actors move between individual legal relations and the corporation as an entity. He uses veil piercing to illustrate these shifts and discusses the implications for directors' understanding of loyalty to the corporation.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "内部观点在公司法中具有规模吗？",
+      "title_cn": "公司法中的内部观点有固定的观察尺度吗？",
       "keywords": [],
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "有助于将企业实体和企业宗旨缩减为小规模的人际关系。了解公司董事、管理人员和各种支持者的动机需要了解他们的小规模权利、特权、权力、义务和责任。",
+      "abstract_cn": "Andrew S. Gold 回应 Roberto Tallarita 对霍菲尔德分析的运用。把公司关系拆解为具体权利、特权、权力与义务，有助于识别公司宗旨之争究竟会改变谁的地位。Gold 认为，法院与公司参与者也会把公司作为整体来理解，揭开公司面纱等问题尤其需要在两个层面切换。他还讨论了过度强调微观分析会如何影响董事理解对公司的忠实义务。",
       "report_id": "2026-12-14",
       "id": "art_906"
     },
@@ -26733,24 +26734,24 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/14/gibson-dunn-discusses-new-rules-for-broker-dealers-and-investment-advisers/",
       "date": "2026-12-14",
       "authors": "Gibson, Dunn & Crutcher LLP",
-      "abstract": "Starting February 1, 2027, FINRA will let broker-dealers share target returns and projected performance with investors, subject to conditions. This is welcome news for private fund sponsors that raise money through broker-dealers, although the new rule does not fully align FINRA’s requirements wit...",
+      "abstract": "Gibson Dunn explains the approved revision of FINRA Rule 2210, effective February 1, 2027, which permits broker-dealers to use performance projections or target returns under conditions. The firm separately examines the SEC's proposal to rescind Regulation NMS Rule 611 and consequences the proposal could have for best execution reviews.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "吉布森邓恩讨论经纪交易商和投资顾问的新规则",
+      "title_cn": "Gibson Dunn 评经纪交易商规则变化及其对投资顾问的影响",
       "keywords": [],
       "topics": [
         "financial_regulation"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "从 2027 年 2 月 1 日开始，FINRA 将允许经纪交易商在符合条件的情况下与投资者分享目标回报和预计业绩。对于通过经纪交易商筹集资金的私募基金发起人来说，这是一个受欢迎的消息，尽管新规则并未完全符合 FINRA 的要求......",
+      "abstract_cn": "SEC 已批准修订 FINRA 规则 2210，自 2027 年 2 月 1 日起，经纪交易商可在符合受众适当性、合理估算依据及留档等条件时提供目标回报或预测业绩。文章指出，满足 SEC 的投资顾问营销规则并不足以满足 FINRA 的要求。文章还讨论 SEC 拟废止《全国市场体系条例》规则 611 的提案，以及若获通过，投资顾问需要怎样重新评估订单执行质量。",
       "report_id": "2026-12-14",
       "id": "art_907"
     },
     {
       "source_id": "nyfed_liberty",
       "title": "The New York Fed DSGE Model Forecast— December 2026",
-      "title_cn": "纽约联储 DSGE 模型预测 — 2026 年 12 月",
+      "title_cn": "纽约联储 DSGE 模型预测（2026 年 12 月）",
       "authors": "Marco Del Negro, Keshav Dogra, Elena Elbarmi, Donggyu Lee, Michael Pham, and Elizabeth Wright",
       "affiliations": "Federal Reserve Bank of New York",
       "date": "2026-12-11",
@@ -26759,10 +26760,10 @@
       "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/",
       "type": "article",
       "topics": [
-        "financial_regulation"
+        "other"
       ],
-      "primary_topic": "financial_regulation",
-      "abstract_cn": "这篇文章介绍了纽约联邦储备银行动态随机一般均衡（DSGE）模型生成的经济预测的更新，该模型已经发生了一些变化。与 2026 年 9 月的预测相比，该模型现在预测增长率将大幅提高，而通胀下降速度将放缓——差异主要反映了对该模型所做的调整。在新模型下，自然利率（r*）的预测持续升高。",
+      "primary_topic": "other",
+      "abstract_cn": "纽约联储研究人员公布更新后的动态随机一般均衡模型预测。与 9 月相比，2027 年实际 GDP 增长均值由 0.1% 上调至 1.6%，核心 PCE 通胀由 2.1% 上调至 2.6%，均为四季度同比。作者主要将差异归因于模型调整，并预计实际自然利率持续处于较高水平。结果是纽约联储研究团队整体预测流程的一项输入。",
       "report_id": "2026-12-14",
       "id": "art_908"
     }
