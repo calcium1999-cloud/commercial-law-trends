@@ -1938,12 +1938,11 @@
       "title": "商业法律研究动向",
       "summary": "本周十一大来源共新增21篇文章。",
       "trends": [
-        "本周十一大来源共新增21篇文章，来自ECGI、Harvard、OBLB、ProMarket、CLS、NY Fed，主题分布以金融监管（7篇）、反垄断（4篇）、其他（4篇）为主。",
-        "公司治理领域新增9篇，来自Harvard、OBLB、ECGI、CLS。本期重点议题包括从愤怒到监管：丑闻驱动的公司法改革立法 300 年；控制与影响：两个合并案例告诉我们什么是所有权重叠；拟议的美国高管薪酬披露消除了最有用的薪酬数据等。",
-        "金融监管领域新增7篇，来自Harvard、ECGI、CLS。本期重点议题包括从愤怒到监管：丑闻驱动的公司法改革立法 300 年；所有权网络和工作流动性；拟议的美国高管薪酬披露消除了最有用的薪酬数据等。",
-        "反垄断领域新增5篇，来自ECGI、ProMarket。本期重点议题包括所有权网络和工作流动性；共同所有权和共谋；向重塑反垄断的迪克·波斯纳致敬等。",
-        "科技、数据与AI领域新增3篇，来自OBLB、CLS。本期重点议题包括当灵活的公司法还不够时——第二部分：修复欧盟公司的会计法盲点；特拉华州需要为人工智能管理的公司提供更好的案例；将律师事务所的专业知识转化为可重复使用的人工智能指令。",
-        "其他领域新增4篇，来自OBLB、CLS、NY Fed。本期重点议题包括数字时代跨国商法的国际化；Davis Polk 讨论 FinCEN 修订客户尽职调查规则的提案；恢复股权期限结构的新方法等。"
+        "本期关于交叠持股的三篇 ECGI 专栏分别考察并购审查、人才流动和卡特尔。欧盟两个案件的少数持股都约为四分之一，审批结果却取决于投资者如何行使影响、是否具备排除竞争者的能力与动机。劳动市场研究利用资产管理机构合并造成的股权变化估计员工流动，瑞典研究则借助历史登记数据观察明示合谋。把三者放在一起读，可以区分需要证明的三件事：持股怎样改变收益、股东通过什么渠道改变决策、企业是否实际达成协议。",
+        "股东提案和代理投票涉及不同的决策权。SEC 拟废止规则 14a-8，Glass Lewis 和 Wachtell 据此讨论州法与公司章程能提供怎样的提案渠道。SEC 已生效的补充指引则讨论客户与顾问如何约定行使现有表决权。投资顾问不投票、投弃权票，或按其他股东投票比例分配基金票数，可能分别改变会议法定人数、以已发行股份计算的通过门槛和实际投票人的相对权重。",
+        "薪酬披露与董事签署 10-K 的文章都追问信息能否用于判断。SEC 薪酬披露提案拟减少部分规定项目，O’Byrne 用历史样本估算按市值计量与已实现薪酬之间的差异。10-K 实务文章则建议董事将披露与全年董事会所获信息交叉核对。Fleischer 的公司法史研究拉长了观察尺度，追问公司丑闻如何塑造披露和监管改革，以及舆论压力下制定规则的代价。",
+        "本期公司法文章也展示了自治须有怎样的制度支撑。American Midstream 案依具体合伙协议和庭审证据认定利益冲突委员会获得约定保护。EU Inc 文章讨论成员国会计分类怎样影响出资人退出条款的履行。特拉华州 AI 公司讨论稿则把日常管理交给软件，作者由此追问受害人可以向谁求偿，以及资本要求能否承担保护功能。",
+        "三篇波斯纳纪念文分别从反垄断裁判、合议庭工作和产业组织研究回顾经济分析如何进入美国司法。两篇纽约联储研究展示了测量与分组的实际后果：股票风险溢价随期限和经济周期变化，洪水险续保则随地区收入与房产风险分化。数字贸易和监管合规文章也提出类似的制度设计问题，分别关注示范法如何转化为国内可执行权利，以及受益所有人核验何时需要重新进行。"
       ],
       "article_ids": [
         "art_909",
@@ -26825,14 +26824,13 @@
         "Compliance"
       ],
       "source_id": "ecgi",
-      "title_cn": "从愤怒到监管：丑闻驱动的公司法改革立法 300 年",
+      "title_cn": "从公愤到规制：三百年来公司丑闻如何推动立法改革",
       "topics": [
-        "financial_regulation",
         "corporate_governance"
       ],
-      "primary_topic": "financial_regulation",
+      "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "公司丑闻是法律变革的催化剂。本文快速回顾了公司法三个世纪以来丑闻驱动的监管。它解释了公司法丑闻研究的主题、研究问题和方法。来自德国、法国、英国和美国的精选案例研究说明了政治和媒体丑闻的动态，并展示了监管机构、法院和立法机构的反应方式。同时，本文探讨了丑闻驱动的监管带来的机遇和风险。",
+      "abstract_cn": "Holger Fleischer 回顾三百年来推动公司法改革的丑闻。工作论文选取德国、法国、英国和美国的案例，考察媒体和政治如何放大事件，以及监管机关、法院和立法机关各自如何回应。作者同时讨论丑闻打开改革窗口的机会，以及在公众压力下仓促立法的风险。",
       "keywords_cn": [
         "执行",
         "比较治理",
@@ -26853,7 +26851,7 @@
       "date": "2026-12-14",
       "type": "blog",
       "authors": "Emanuele Tarantino, Stefano Callari, Florian Deuflhard, Pierre Robiglio",
-      "abstract": "In two merger cases decided in the summer of 2025, the acquirer already held about a quarter of a firm related to the target. The outcomes of these cases were opposite. What separated them was not the size of the stake but the direction of the link and the scope for influence. The literature on common ownership raises a question that the instruments of competition policy were not designed to answer: what to do about influence without control. Which instrument, if any, should address it remains open, and the two cases illustrate why. The first case was vertical. The Danish State acquired sole control ofCopenhagen Airportwhile holding 26.4% of SAS, the airport’s largest airline. Could the airport be used to favour SAS over rival airlines? The assessment proceeded on the basis that the State does not control SAS, although several market participants believed it could influence SAS’s commercial decisions. The European Commission found that the State could not realistically use the airport to squeeze out SAS's rivals, for instance by charging them more, giving them worse slots or offering them poorer service. Airport charges must be cost-related and are approved by an independent regulator, and slots are allocated by an independent coordinator. The incentive was weak as well. The State would capture 26.4% of any gain to SAS, but bear the airport’s lost revenue from excluded airlines, the tax revenue lost if fewer passengers flew to Denmark, and the connectivity that SAS’s competit",
+      "abstract": "The authors compare two 2025 EU merger decisions involving minority holdings of roughly one quarter. Denmark’s acquisition of sole control of Copenhagen Airport was cleared unconditionally, whereas the Naspers/Just Eat Takeaway deal required commitments concerning the stake in Delivery Hero. The authors examine how the direction of the ownership link and concrete channels of influence matter for competition analysis.",
       "keywords": [
         "Mergers and Acquisitions",
         "Common ownership",
@@ -26863,13 +26861,14 @@
         "Human capital"
       ],
       "source_id": "ecgi",
-      "title_cn": "控制与影响：两个合并案例告诉我们什么是所有权重叠",
+      "title_cn": "控制与影响的区别：两个并购案件中的交叠持股",
       "topics": [
+        "antitrust",
         "corporate_governance"
       ],
-      "primary_topic": "corporate_governance",
+      "primary_topic": "antitrust",
       "affiliations": "",
-      "abstract_cn": "在 2025 年夏天判决的两起合并案件中，收购方已经持有与目标公司相关的约四分之一的股份。这些案件的结果是相反的。他们的区别不是股权的大小，而是联系的方向和影响范围。关于共同所有权的文献提出了一个问题，即竞争政策工具的目的不是要回答：如何处理没有控制权的影响力。哪种工具（如果有的话）应该解决这个问题仍然悬而未决，这两个案例说明了原因。第一个案例说明了原因。是垂直的。丹麦政府获得了哥本哈根机场的独家控制权，同时持有该机场最大的航空公司 SAS 26.4% 的股份。 是否可以利用该机场来支持 SAS，而不是竞争对手航空公司？评估的依据是国家并不控制 SAS，尽管一些市场参与者认为这可能会影响 SAS 的商业决策。欧盟委员会发现，国家实际上无法利用机场来排挤 SAS 的竞争对手，例如向他们收取更高的费用，为他们提供更差的起降时刻或提供更差的服务。机场收费必须与成本相关，并由独立监管机构批准，起降时刻由独立协调员分配。激励措施也很弱。 国家将获得 SAS 收益的 26.4%，但要承担机场因被排除在外的航空公司而造成的收入损失、飞往丹麦的乘客减少而造成的税收收入损失以及 SAS 竞争的连通性。",
+      "abstract_cn": "欧委会竞争总司的四名经济学家以个人身份比较 2025 年的两项并购。丹麦政府持有北欧航空 SAS 26.4% 股份并取得哥本哈根机场单独控制权，机场收费和时刻配置受到独立约束，交易获无条件批准。Naspers 旗下 Prosus 已持有 Delivery Hero 27.4%，收购其竞争对手 Just Eat Takeaway 时，须依承诺减持并停止行使剩余股份的表决权和董事会代表权。作者借两案说明，少数持股影响应结合竞争关系和可观察的治理渠道判断。",
       "keywords_cn": [
         "并购",
         "共同所有权",
@@ -26887,7 +26886,7 @@
       "date": "2026-12-14",
       "type": "blog",
       "authors": "Farshad Ravasan",
-      "abstract": "Changing employers is one of the main ways workers advance and raise their pay, especially when they are young and highly skilled. For employers, the same turnover is costly, which gives them a reason to stop competing for each other's staff. Explicit no-poach agreements are illegal under Section 1 of the Sherman Act,[1] but competition policy has historically focused on product markets, and we know little about what lets employers coordinate in the labor market. One such condition may be who owns the firms. Institutional ownership of US public companies has risen from less than 10% in the 1950s to around 70% in the 2010s. The three largest asset managers, BlackRock, Vanguard and State Street, are together the largest shareholder in nine out of ten S&P 500 firms, and those firms employ nearly one third of the US workforce.[2] In a recent paper, “Ownership Network and Job Mobility.”  I ask whether employers that share the same owners compete less for each other's workers, and which workers lose out when they do. How common owners can quiet a talent war The paper starts from a simple model. Two employers repeatedly decide whether to poach each other's workers. Each firm gains from poaching whatever its rival does, yet both would earn more if neither poached. Restraint can last only if the gain from poaching today is worth less than the rivalry it sets off later. Position on the job ladder matters. Workers tend to move up toward better employers, so a higher-ranked firm is more ",
+      "abstract": "Using variation in ownership overlap created by BlackRock’s acquisition of Barclays Global Investors, Ravasan estimates that a one-percentage-point increase in ownership similarity reduces mobility between a pair of firms by 4.3%. The estimates are strongest for early-career moves to larger or more productive employers.",
       "keywords": [
         "Policy Watch",
         "Common ownership",
@@ -26901,14 +26900,14 @@
         "Enforcement"
       ],
       "source_id": "ecgi",
-      "title_cn": "所有权网络和工作流动性",
+      "title_cn": "持股网络与员工流动",
       "topics": [
-        "financial_regulation",
-        "antitrust"
+        "antitrust",
+        "corporate_governance"
       ],
-      "primary_topic": "financial_regulation",
+      "primary_topic": "antitrust",
       "affiliations": "",
-      "abstract_cn": "更换雇主是工人晋升和提高工资的主要方式之一，尤其是当他们年轻且技能高的时候。对于雇主来说，同样的人员流动成本很高，这使他们有理由停止竞争彼此的员工。根据《谢尔曼法案》第 1 条，明确的不挖人协议是非法的，[1] 但竞争政策历来侧重于产品市场，而我们对如何让雇主在劳动力市场上进行协调知之甚少。其中一个条件可能是谁拥有公司。美国上市公司的机构持股比例从 20 世纪 50 年代的不到 10% 上升到 2010 年代的 70% 左右。 三大资产管理公司贝莱德 (BlackRock)、先锋集团 (Vanguard) 和道富银行 (State Street) 合计是标准普尔 500 强公司十分之九的最大股东，这些公司雇用了近三分之一的美国劳动力。 [2]在最近的一篇论文“所有权网络和工作流动性”中。我问拥有相同所有者的雇主是否会减少对彼此工人的竞争，以及哪些工人在这样做时会遭受损失。共同所有者如何平息人才战争本文从一个简单的模型开始。两个雇主反复决定是否挖走对方的工人。无论竞争对手做什么，每个公司都会从挖角中获利，但如果双方都不被挖走，双方都会赚得更多。只有当今天挖角的收益小于后来引发的竞争时，限制才能持续。梯子很重要.. 工人往往会向更好的雇主晋升，因此排名越高的公司就越容易。",
+      "abstract_cn": "Farshad Ravasan 利用贝莱德 2009 年收购巴克莱全球投资者公司造成的所有权变化，结合 2006—2015 年履历和机构持股数据，估计两家标普 500 公司所有权相似度每提高 1 个百分点，彼此间员工流动减少 4.3%。职业早期员工转向规模更大或生产率更高雇主的比例降幅尤其明显，STEM 毕业生的降幅也较大。作者提出，共同持股可能在没有明示不挖角协议的情况下削弱争夺员工的激励。",
       "keywords_cn": [
         "政策观察",
         "共同所有权",
@@ -26930,7 +26929,7 @@
       "date": "2026-12-14",
       "type": "blog",
       "authors": "Florian P. Ederer, Catarina Marvão, Vincent Abraham",
-      "abstract": "In 2025, two high-profile antitrust interventions brought the relationship between ownership links and collusion to the forefront of competition policy. The European Commission’s decision, involving Delivery Hero and Glovo, marked the first time the Commission sanctioned the use of a minority shareholding to facilitate collusion. The Commission coupled its fine with a clear warning that it would scrutinize similar arrangements across sectors, signalling a broader concern over how partial common ownership might contribute to anticompetitive coordination. In parallel, the U.S. Federal Trade Commission (FTC) and the Department of Justice (DOJ) supported litigation alleging that coordinated output reductions in the coal industry were influenced by overlapping institutional ownership. Together, these cases signal growing awareness that ownership structures may play a role in enabling or stabilizing collusive conduct. These enforcement developments reflect a broader shift in how common ownership is understood within competition economics. Much of the debate on common ownership has focused on whether firms compete less aggressively when their investors also hold stakes in rivals (e.g., Azar et al. (2018), Schmalz (2018), Azar (2012), and Lewellen and Lowry (2021)). In Abraham, Ederer and Marvão (2025), we examine whether ownership links predict cartel participation and stability, and what happens to the links when the cartel ends. Empirical Evidence The paper provides the first empi",
+      "abstract": "The authors combine historical Swedish cartel registrations and ownership records. The degree to which firms internalize rivals’ profits predicts participation in cartels and is associated with cartel duration. The pattern differs when the question is whether linked rivals join the same cartel.",
       "keywords": [
         "Common ownership",
         "Enforcement",
@@ -26942,13 +26941,13 @@
         "Board composition"
       ],
       "source_id": "ecgi",
-      "title_cn": "共同所有权和共谋",
+      "title_cn": "共同持股与合谋",
       "topics": [
         "antitrust"
       ],
       "primary_topic": "antitrust",
       "affiliations": "",
-      "abstract_cn": "2025 年，两项备受瞩目的反垄断干预措施将所有权联系与共谋之间的关系带到了竞争政策的最前沿。欧盟委员会涉及 Delivery Hero 和 Glovo 的决定标志着委员会首次制裁利用少数股权来促进共谋。委员会在罚款的同时明确警告称，它将审查跨部门的类似安排，这表明人们对部分共同所有权可能如何促进反竞争协调产生了更广泛的担忧。美国联邦贸易委员会 (FTC) 和司法部 (DOJ) 支持诉讼，指控煤炭行业协调减产受到机构所有权重叠的影响。 总之，这些案例表明人们越来越认识到所有权结构可能在促成或稳定共谋行为中发挥作用。这些执法进展反映了竞争经济学中对共同所有权的理解发生了更广泛的转变。关于共同所有权的大部分争论都集中在当投资者也持有竞争对手股份时，公司是否会降低竞争积极性（例如，Azar 等人（2018 年）、Schmalz（2018 年）、Azar（2012 年）和 Lewellen）和 Lowry (2021)).. 在 Abraham、Ederer 和 Marvão (2025) 中，我们研究了所有权联系是否可以预测卡特尔的参与和稳定性，以及当卡特尔结束时这些联系会发生什么。 经验证据 本文提供了第一个经验证据。",
+      "abstract_cn": "作者把瑞典 1946—1993 年合法卡特尔登记与 1985—1993 年上市公司持股数据相结合，发现衡量企业将对手利润纳入自身决策程度的指标越高，企业越可能参加卡特尔，相关卡特尔持续也越久。卡特尔解体后，持股联系往往减弱。研究还发现，企业可能参加卡特尔而与其有共同股东的对手未加入同一卡特尔。文章据此讨论持股联系与明示合谋在参与决策和伙伴选择中可能起到的不同作用。",
       "keywords_cn": [
         "共同所有权",
         "执行",
@@ -26966,7 +26965,7 @@
       "title": "The Proposed U.S. Executive Pay Disclosures Eliminate The Most Useful Pay Data",
       "url": "https://corpgov.law.harvard.edu/2026/12/16/the-proposed-u-s-executive-pay-disclosures-eliminate-the-most-useful-pay-data/?utm_source=rss&utm_medium=rss&utm_campaign=the-proposed-u-s-executive-pay-disclosures-eliminate-the-most-useful-pay-data",
       "date": "2026-12-16",
-      "abstract": "The U.S. Securities and Exchange Commission (“SEC”) proposed new rules for executive pay disclosures on November 13, 2026. The proposed new rules drop a five year disclosure of annual “mark to market” pay and substitute a three year disclosure of “Earned Compensation” that includes the value of stock that vests in the year and option […]",
+      "abstract": "O’Byrne compares realized and mark-to-market executive pay across 37,511 five-year observations. He argues that the two measures convey different information about how CEO pay responds to performance, a trade-off relevant to the SEC’s proposed disclosure changes.",
       "authors": "Stephen F. O'Byrne",
       "keywords": [
         "Corporate governance",
@@ -26976,14 +26975,14 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "拟议的美国高管薪酬披露消除了最有用的薪酬数据",
+      "title_cn": "美国高管薪酬披露提案将删去哪些有用数据？",
       "topics": [
         "financial_regulation",
         "corporate_governance"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "美国证券交易委员会 (“SEC”) 于 2026 年 11 月 13 日提出了高管薪酬披露的新规则。拟议的新规则取消了五年期“按市价计价”薪酬的披露，取而代之的是三年期“所得薪酬”的披露，其中包括当年归属的股票价值和期权 [...]",
+      "abstract_cn": "Stephen F. O’Byrne 评议 SEC 2026 年 11 月 13 日的修订提案。提案拟以三年已赚取薪酬披露取代五年按市值计量的披露，前者包含当年归属的股票价值和行权收益。作者用 37,511 个五年观测期比较两种口径估计的薪酬业绩敏感度，五分位排序仅有 49% 一致。SEC 估计提案平均每家公司每年可节约 24.4 万美元合规成本，作者认为精度损失应在成本收益分析中占更大权重。",
       "keywords_cn": [
         "公司治理",
         "披露",
@@ -26997,7 +26996,7 @@
       "title": "SEC Allows Investment Advisers to Not Vote Proxies and Encourages Consideration of Other Voting Arrangements",
       "url": "https://corpgov.law.harvard.edu/2026/12/16/sec-allows-investment-advisers-to-not-vote-proxies-and-encourages-consideration-of-other-voting-arrangements/?utm_source=rss&utm_medium=rss&utm_campaign=sec-allows-investment-advisers-to-not-vote-proxies-and-encourages-consideration-of-other-voting-arrangements",
       "date": "2026-12-16",
-      "abstract": "Supplemental Guidance Provides that Advisers and Clients May Agree to Forgo or Limit Proxy Voting and Outlines Mirror, Pass-Through and Hybrid Voting Arrangements Summary Yesterday, the Securities and Exchange Commission published supplementary guidance on investment advisers’ proxy voting responsibilities under the Investment Advisers Act of 1940. The guidance responds to the evolving proxy landscape, including […]",
+      "abstract": "Sullivan & Cromwell discusses the SEC’s December 2 supplemental guidance on when advisers and clients may agree to limit or forgo proxy voting. The authors consider the effects of abstentions, mirror voting and other arrangements on issuer engagement, meeting quorums and voting thresholds.",
       "authors": "Dalia Blass, Marie-Louise M. Huth, June Hu",
       "keywords": [
         "Investment advisers",
@@ -27007,13 +27006,14 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "SEC 允许投资顾问不投票代理并鼓励考虑其他投票安排",
+      "title_cn": "SEC 明确投资顾问可与客户约定不行使代理投票权，并可采用其他安排",
       "topics": [
-        "financial_regulation"
+        "financial_regulation",
+        "corporate_governance"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "补充指南规定顾问和客户可以同意放弃或限制代理投票，并概述了镜像、传递和混合投票安排摘要昨天，证券交易委员会根据 1940 年《投资顾问法》发布了关于投资顾问代理投票责任的补充指南。该指南响应了不断变化的代理格局，包括 [...]",
+      "abstract_cn": "Sullivan & Cromwell 解读 SEC 于 12 月 2 日发布、12 月 4 日生效的补充指引。在充分、公平披露并取得客户知情同意后，顾问可约定不代理投票、仅投弃权票，或采用镜像、传递式及混合投票。顾问在实际行使投票权的范围内仍负信义义务。文章从发行人角度进一步讨论，大额持股退出投票怎样影响法定人数、按已发行股份计算的通过门槛及争夺董事席位的投票。",
       "keywords_cn": [
         "投资顾问",
         "代理赛季",
@@ -27027,7 +27027,7 @@
       "title": "Thoughts for Boards: Key Issues in Corporate Governance for 2027",
       "url": "https://corpgov.law.harvard.edu/2026/12/15/thoughts-for-boards-key-issues-in-corporate-governance-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=thoughts-for-boards-key-issues-in-corporate-governance-for-2027",
       "date": "2026-12-15",
-      "abstract": "Over the past year, directors have had to manage an evolving landscape marked by significant shifts in the geopolitical, regulatory, macroeconomic and technological environments affecting companies and management. Federal and state regulators have introduced new initiatives that affect how companies and boards engage with their shareholders. Some of these changes, such as the new proposed […]",
+      "abstract": "Wachtell surveys the issues facing U.S. boards in 2027, including proposed changes to shareholder proposals and pay disclosure, scrutiny of proxy advisers, the use of AI in boardrooms and longer trading hours.",
       "authors": "Martin Lipton",
       "keywords": [
         "Board of Directors",
@@ -27037,13 +27037,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "董事会思考：2027 年公司治理的关键问题",
+      "title_cn": "董事会应关注的 2027 年公司治理问题",
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "在过去的一年里，董事们必须应对不断变化的形势，其特点是影响公司和管理层的地缘政治、监管、宏观经济和技术环境发生重大变化。联邦和州监管机构推出了新举措，影响公司和董事会与股东的互动方式。其中一些变化，例如新提议的[...]",
+      "abstract_cn": "Wachtell 回顾美国上市公司董事会面临的变化，包括 SEC 拟废止规则 14a-8、拟修改高管薪酬披露、对代理投票顾问的审查，以及董事会使用人工智能和市场延长交易时段。文章建议董事会与股东沟通，并根据州立法、后续规则及诉讼进展评估章程变更。薪酬披露修订和联邦提案规则的废止均处于提案阶段。",
       "keywords_cn": [
         "董事会",
         "公司治理",
@@ -27057,7 +27057,7 @@
       "title": "Chancery Upholds Committee Approval in American Midstream",
       "url": "https://corpgov.law.harvard.edu/2026/12/15/chancery-upholds-committee-approval-in-american-midstream/?utm_source=rss&utm_medium=rss&utm_campaign=chancery-upholds-committee-approval-in-american-midstream",
       "date": "2026-12-15",
-      "abstract": "When a sponsor proposes to take private a publicly traded partnership or limited liability company that it controls, it sits on both sides of the deal. In many cases, conflicts of this nature are addressed in the partnership or limited liability company governing documents, replacing fiduciary duties with a contractually defined duty of good faith […]",
+      "abstract": "After trial in Thomas v. American Midstream GP, LLC, the Delaware Court of Chancery held that the plaintiff had failed to rebut a conflicts committee’s contractual presumption of good faith in approving a sponsor-led buyout. The authors examine the committee’s response to the sponsor and the evidence of its deliberations.",
       "authors": "Adam Cromie, George Vlahakos, Nick Greenberg",
       "keywords": [
         "American Midstream",
@@ -27067,13 +27067,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "衡平法院维持美国中游委员会的批准",
+      "title_cn": "特拉华州衡平法院认可 American Midstream 利益冲突委员会的批准",
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "当发起人提议将其控制的上市合伙企业或有限责任公司私有化时，它就处于交易的双方。在许多情况下，这种性质的冲突在合伙企业或有限责任公司的管理文件中得到解决，用合同规定的诚信义务取代信托义务[…]",
+      "abstract_cn": "在 Thomas v. American Midstream GP, LLC 一案中，特拉华州衡平法院于庭审后认定，原告未推翻合伙协议赋予利益冲突委员会的善意推定。控股方 ArcLight 曾将收购报价从每单位 6.10 美元降至 4.50 美元。庭审证据显示，委员会与顾问会商、审阅财务分析及投资人来信并多次争取交易条件。裁判的保护来自该合伙协议约定的特别批准程序与实际履行情况。",
       "keywords_cn": [
         "美国中游",
         "控股股东",
@@ -27087,7 +27087,7 @@
       "title": "Shareholder Activism After Rule 14a-8",
       "url": "https://corpgov.law.harvard.edu/2026/12/14/shareholder-activism-after-rule-14a-8/?utm_source=rss&utm_medium=rss&utm_campaign=shareholder-activism-after-rule-14a-8",
       "date": "2026-12-14",
-      "abstract": "Key Takeaways The SEC proposal to rescind 14a-8 reflects concerns that shareholder proposals have been co opted by special interests, as well as an emphasis on protecting states against potential federal overreach. Proposals to enshrine the current rules in company bylaws have already gone to a vote at Procter & Gamble (26.9% support) and Oracle […]",
+      "abstract": "Glass Lewis examines how private ordering and state law might fill gaps if the SEC rescinds Rule 14a-8. It considers failed bylaw proposals at Oracle and Procter & Gamble and compares approaches in Texas and a Delaware draft.",
       "authors": "Dimitri Zagoroff, Sam Purcell, Erin Garcia-Fernandez",
       "keywords": [
         "Activism",
@@ -27097,14 +27097,14 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "规则 14a-8 后的股东积极性",
+      "title_cn": "如果规则 14a-8 被废止，股东积极主义将如何开展？",
       "topics": [
-        "financial_regulation",
-        "corporate_governance"
+        "corporate_governance",
+        "financial_regulation"
       ],
-      "primary_topic": "financial_regulation",
+      "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "主要要点 SEC 废除 14a-8 的提案反映了对股东提案被特殊利益集团采纳的担忧，以及强调保护各州免受联邦潜在越权行为的影响。将现行规则纳入公司章程的提案已在宝洁公司（26.9％的支持）和甲骨文公司进行了投票[...]",
+      "abstract_cn": "Glass Lewis 比较 SEC 拟废止规则 14a-8 后的潜在替代机制。将现有股东提案程序写入公司章程的提案，在宝洁和甲骨文分别取得 26.9% 和 14.3% 支持。文章还比较得州的选择适用制度与特拉华州律师协会有关机构的讨论稿，指出更客观的持股和程序门槛可以提高可预测性，也可能限制持股较少的个人股东提出议案。",
       "keywords_cn": [
         "行动主义",
         "提案",
@@ -27118,7 +27118,7 @@
       "title": "Questions Every Director Should Consider Asking Before Signing the Form 10-K",
       "url": "https://corpgov.law.harvard.edu/2026/12/14/questions-every-director-should-consider-asking-before-signing-the-form-10-k/?utm_source=rss&utm_medium=rss&utm_campaign=questions-every-director-should-consider-asking-before-signing-the-form-10-k",
       "date": "2026-12-14",
-      "abstract": "Each year, public company directors are required to sign their company’s annual report on Form 10-K. By signing, directors take on legal responsibility and potential liability for the report’s statements and omissions. The securities laws impose liability for materially misleading statements in securities filings. For example, in Rule 10b-5 claims, the outcome may turn on […]",
+      "abstract": "Thompson Hine outlines questions U.S. public company directors can ask before signing a Form 10-K, including how the draft reflects changes during the year, material risks, board discussions, audit issues and internal controls.",
       "authors": "Jurgita Ashley, Kellie Tomin",
       "keywords": [
         "AI",
@@ -27128,14 +27128,14 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "每个董事在签署 10-K 表格之前应考虑询问的问题",
+      "title_cn": "董事签署 Form 10-K 前应考虑提出的问题",
       "topics": [
         "financial_regulation",
         "corporate_governance"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "每年，上市公司董事都必须在 10-K 表格上签署公司年度报告。通过签署，董事对报告的陈述和遗漏承担法律责任和潜在责任。证券法规定对证券备案中的重大误导性陈述承担责任。例如，在规则 10b-5 的索赔中，结果可能会 […]",
+      "abstract_cn": "Thompson Hine 建议美国上市公司董事将年度报告草稿与历次披露、管理层向董事会提供的信息及审计委员会讨论交叉核对，并追问披露变化、已知重大趋势、已经发生却仍被描述为假设的风险、审计争议及内控缺陷。文章说明，董事对疑点的了解和响应可能影响证券诉讼。如果年报被引入注册声明，还可能涉及《证券法》责任。",
       "keywords_cn": [
         "人工智能",
         "董事会",
@@ -27153,14 +27153,15 @@
       "abstract": "Scholarly discourse on digital trade typically frames the discussion within the paradigms of either international trade law or international commercial law. However, existing literature lacks an in-depth analysis of how these two areas of legal studies intersect. In a recently published paper , we examine how these two areas may need to be considered together to support legislative change in response to the demands of digitalisation . We submit that international trade law strategies can play an important role in advancing commercial law reforms of a private law nature, thereby facilitating digital trade. Legislative guides and other instruments developed by the United Nations and the Institute for the Unification of Private Law (UNIDROIT), including international conventions and model laws, have traditionally contributed to the progressive harmonisation of the law governing international commercial contracts. A good example is the United Nations Convention on Contracts for the International Sale of Goods 1980 , which provides uniform rules that govern contracts for the international sale of goods, and which has been adopted by 97 countries . More recently, in the context of digital trade, the focus of harmonisation efforts seems to have shifted.",
       "authors": "Ilias Ioannou, Christian Delev",
       "source_id": "oblb",
-      "title_cn": "数字时代跨国商法的国际化",
+      "title_cn": "数字时代跨国商事规则的国际推广",
       "keywords": [],
       "topics": [
-        "other"
+        "other",
+        "tech_data_ai"
       ],
       "primary_topic": "other",
       "affiliations": "",
-      "abstract_cn": "关于数字贸易的学术讨论通常将讨论框架在国际贸易法或国际商法的范式内。然而，现有文献缺乏对这两个法律研究领域如何交叉的深入分析。在最近发表的一篇论文中，我们研究了如何需要一起考虑这两个领域，以支持立法变革以应对数字化的需求。我们认为，国际贸易法战略可以在推进私法性质的商法改革方面发挥重要作用，从而促进数字贸易。 联合国和统一私法协会（统法协会）制定的立法指南和其他文书，包括国际公约和示范法，历来为国际商事合同法律的逐步统一作出了贡献。一个很好的例子是 1980 年《联合国国际货物销售合同公约》，该公约提供了管辖国际货物销售合同的统一规则，并已被 97 个国家通过。最近，在数字贸易，协调工作的重点似乎已经转移。",
+      "abstract_cn": "Ilias Ioannou 与 Christian Delev 讨论国际贸易协定如何促进国内商事私法数字化。文章指出，按其引用的数据，《电子可转让记录示范法》的采用范围仍少于 15 个法域。作者提出三条路径：促进《电子商务协定》获批准并纳入 WTO 框架，在区域和双边协定中更新无纸贸易承诺，以及通过英国《2023 年电子贸易单证法》等国内立法带动其他法域改革。",
       "report_id": "2026-12-16",
       "id": "art_919"
     },
@@ -27172,15 +27173,14 @@
       "abstract": "The EU Inc Proposal lets national accounting law decide what its payout rule counts as a liability. In Member States whose accounting law books shares that venture capital (VC) investors can redeem as a liability, an EU Inc may be unable to redeem them. This post shows that the problem also reaches other VC contract terms, other instruments key to the financing of innovative startups and even companies beyond them, and that neither private ordering nor a uniform accounting standard can satisfactorily solve it. It then proposes a fix: a clause telling the Proposal’s payout rule how to read national accounts. Part I of this post argued that efficient venture capital (‘VC’) contracting requires not only a flexible corporate law but also interoperability with accounting law, and that the EU Inc Proposal (the ‘Proposal’), unlike US law, falls short. Its rule on payments to shareholders (the ‘payout rule’) allows them only if, afterwards, the company’s assets as shown in its accounts exceed its liabilities and stated capital and it can pay its debts for the next twelve months (the ‘balance sheet test’ and the ‘solvency test’, respectively). Yet accounting law is largely national, and the Proposal never says how to read the accounts.",
       "authors": "Casimiro A Nigro",
       "source_id": "oblb",
-      "title_cn": "当灵活的公司法还不够时——第二部分：修复欧盟公司的会计法盲点",
+      "title_cn": "灵活的公司法为何仍然不够（二）——弥补 EU Inc 提案的会计法缺口",
       "keywords": [],
       "topics": [
-        "tech_data_ai",
         "corporate_governance"
       ],
-      "primary_topic": "tech_data_ai",
+      "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "欧盟公司提案让国家会计法决定其支付规则算作负债。在其会计法规定风险投资（VC）投资者可以作为负债赎回的成员国中，欧盟公司可能无法赎回它们。这篇文章表明，这个问题还涉及其他风险投资合同条款、其他对创新型初创企业乃至其他公司融资至关重要的工具，而且无论是私人订购还是统一会计标准都无法令人满意地解决这个问题。然后它提出了一个解决方案：一条条款告诉提案的支付规则如何解读国民账户.. 本文的第一部分认为，高效的风险投资（“VC”）合同不仅需要灵活的公司法，还需要与会计法的互操作性，而欧盟公司提案（“提案”）与美国法律不同，是有缺陷的。其向股东付款的规则（“支付规则”）只有在事后公司账目中显示的资产超过其负债和规定资本并且能够偿还未来十二个月的债务（“资产负债表测试”和分别是“偿付能力测试”）。然而，会计法很大程度上是全国性的，提案从未说明如何阅读账目。",
+      "abstract_cn": "Casimiro A. Nigro 指出，将可赎回股份列作负债，不仅可能阻碍按约赎回，还会压缩企业回购离任创始人股份等付款的空间。作者建议在欧盟提案中增设第 72(3a) 条，在所涉赎回价款本身仅能依法从可分配资金中支付时，计算资产负债表测试不计入相关负债。实际付款仍须通过资产负债表测试与未来十二个月偿债能力测试。建议也可在相同付款约束下调整用于未来股权简单协议（SAFE）。",
       "report_id": "2026-12-16",
       "id": "art_920"
     },
@@ -27189,17 +27189,17 @@
       "url": "https://www.promarket.org/2026/12/16/a-tribute-to-dick-posner-who-remade-antitrust/",
       "date": "2026-12-16",
       "authors": "Steven Salop",
-      "abstract": "Richard A. Posner, a prominent member of the Chicago School of Economics whose ideas spurred a paradigmatic change in antitrust scholarship and jurisprudence, passed away on November 10. In this symposium, Dennis W. Carlton, Harry First, Herb Hovenkamp, Steve Salop, Diane Wood, and Tim Wu reflect on his intellectual contributions to antitrust as a scholar and judge. You can read the other symposium contributions here.",
+      "abstract": "Salop reflects on Posner’s influence on antitrust scholarship and adjudication. He highlights Posner’s writings on predation, entry barriers and cartel agreements and discusses how selected opinions applied economic reasoning to particular competitive effects.",
       "source_id": "promarket",
       "type": "article",
-      "title_cn": "向重塑反垄断的迪克·波斯纳致敬",
+      "title_cn": "致敬重塑反垄断法的理查德·波斯纳",
       "keywords": [],
       "topics": [
         "antitrust"
       ],
       "primary_topic": "antitrust",
       "affiliations": "",
-      "abstract_cn": "芝加哥经济学院杰出成员理查德·A·波斯纳 (Richard A. Posner) 于 11 月 10 日去世，他的思想引发了反垄断学术和法学的范式变革。 在本次研讨会上，丹尼斯·W·卡尔顿 (Dennis W. Carlton)、哈里·福斯特 (Harry First)、赫伯·霍文坎普 (Herb Hovenkamp)、史蒂夫·萨洛普 (Steve Salop)、黛安·伍德 (Diane Wood) 和蒂姆·吴 (Tim Wu) 反思了他作为学者和法官对反垄断的学术贡献。您可以在此处阅读其他研讨会的贡献。",
+      "abstract_cn": "Steven Salop 回顾波斯纳 1976 年的反垄断专著和其后裁判。他讨论波斯纳如何处理掠夺定价、进入壁垒、协议证明及排除竞争者的行为，并以 Hospital Corp. of America 案说明如何利用替代关系评估竞争效果。文章强调波斯纳在个案中对经济理论的具体运用，也记录了他调整早期立场的例子。",
       "report_id": "2026-12-16",
       "id": "art_921"
     },
@@ -27208,17 +27208,17 @@
       "url": "https://www.promarket.org/2026/12/15/richard-a-posner-marching-to-his-own-drum/",
       "date": "2026-12-15",
       "authors": "Diane Wood",
-      "abstract": "Richard A. Posner, a prominent member of the Chicago School of Economics whose ideas spurred a paradigmatic change in antitrust scholarship and jurisprudence, passed away on November 10. In this symposium, Dennis W. Carlton, Harry First, Herb Hovenkamp, Steve Salop, and Diane Wood reflect on his intellectual contributions to antitrust as a scholar and judge. […]",
+      "abstract": "Diane Wood describes Posner’s willingness to question accepted rules and recalls how his academic perspective influenced panel deliberation on the Seventh Circuit. She considers his work across legal scholarship and the practice of judging.",
       "source_id": "promarket",
       "type": "article",
-      "title_cn": "理查德·A·波斯纳：踏着自己的鼓前进",
+      "title_cn": "理查德·波斯纳的独立思考与裁判实践",
       "keywords": [],
       "topics": [
-        "antitrust"
+        "other"
       ],
-      "primary_topic": "antitrust",
+      "primary_topic": "other",
       "affiliations": "",
-      "abstract_cn": "芝加哥经济学院杰出成员理查德·A·波斯纳 (Richard A. Posner) 于 11 月 10 日去世，他的思想引发了反垄断学术和法学的范式变革。在本次研讨会上，丹尼斯·W·卡尔顿 (Dennis W. Carlton)、哈里·福斯特 (Harry First)、赫伯·霍文坎普 (Herb Hovenkamp)、史蒂夫·萨洛普 (Steve Salop) 和黛安·伍德 (Diane Wood) 反思了他作为学者和法官对反垄断的学术贡献。[…]",
+      "abstract_cn": "第七巡回上诉法院前法官 Diane Wood 回忆与波斯纳共事的经历。文章从《法律的经济分析》谈到合议庭工作，说明波斯纳如何把案件追问到法律规则的功能，邀请同僚争论，并在当事人未提出前沿理论时按现行法律裁判。作者着重描写他如何将学术怀疑带入合议庭及其对同事的影响。",
       "report_id": "2026-12-16",
       "id": "art_922"
     },
@@ -27227,17 +27227,17 @@
       "url": "https://www.promarket.org/2026/12/14/the-intellectual-and-personal-legacy-of-my-friend-richard-a-posner/",
       "date": "2026-12-14",
       "authors": "Dennis Carlton",
-      "abstract": "Richard A. Posner, a prominent member of the Chicago School of Economics whose ideas spurred a paradigmatic change in antitrust scholarship and jurisprudence, passed away on November 10. In this symposium, Dennis W. Carlton, Harry First, Herb Hovenkamp, Diane Wood, and Tim Wu reflect on his intellectual contributions to antitrust as a scholar and judge. You can read the other symposium contributions here.",
+      "abstract": "Carlton recalls Posner’s role in bringing economic theory and evidence into antitrust. He discusses Posner and Landes’s study of market power, Posner’s empirical work on price-fixing cases and his position on vertical restraints.",
       "source_id": "promarket",
       "type": "article",
-      "title_cn": "我的朋友理查德·波斯纳的知识和个人遗产",
+      "title_cn": "我的朋友理查德·波斯纳的学术与个人遗产",
       "keywords": [],
       "topics": [
         "antitrust"
       ],
       "primary_topic": "antitrust",
       "affiliations": "",
-      "abstract_cn": "芝加哥经济学院杰出成员理查德·A·波斯纳 (Richard A. Posner) 于 11 月 10 日去世，他的思想引发了反垄断学术和法理学的范式变革。在本次研讨会上，丹尼斯·W·卡尔顿 (Dennis W. Carlton)、哈里·福斯特 (Harry First)、赫伯·霍文坎普 (Herb Hovenkamp)、黛安·伍德 (Diane Wood) 和蒂姆·吴 (Tim Wu) 反思了他作为学者和法官对反垄断的学术贡献。您可以在此处阅读其他研讨会的贡献。",
+      "abstract_cn": "Dennis Carlton 从产业组织与教学经历回顾波斯纳如何将反垄断争论转向经济理论及经验证据。他以波斯纳和 William Landes 关于支配企业市场力量的研究说明市场份额必须结合需求与竞争性边缘企业的供给弹性理解，并指出波斯纳早期研究已注意到从审结价格串谋案件推论时的选择偏差。文章关于波斯纳如何评价当代执法政策的部分是 Carlton 的推测。",
       "report_id": "2026-12-16",
       "id": "art_923"
     },
@@ -27245,11 +27245,11 @@
       "title": "Delaware Needs to Make a Better Case for AI-Managed Companies",
       "url": "https://clsbluesky.law.columbia.edu/2026/12/16/delaware-needs-to-make-a-better-case-for-ai-managed-companies/",
       "date": "2026-12-16",
-      "authors": "Christopher M. Bruner, Sergio Alberto Gramitto Ricci",
-      "abstract": "Following the June 2026 release of Delaware’s draft proposal for a new form of “Artificial Intelligence Company” (AIC), we face the possibility that AI agents could be conducting business entirely on their own as soon as 2027.",
+      "authors": "Christopher M. Bruner, Sergio Alberto Gramitto Ricci, Martin Petrin",
+      "abstract": "The authors examine Delaware’s draft for a single-member entity managed exclusively by an AI agent. They discuss unresolved issues of accountability, capitalization, recovery and oversight, and suggest safeguards including group recourse, sponsor due diligence and insurance.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "特拉华州需要为人工智能管理的公司提供更好的案例",
+      "title_cn": "特拉华州需要为 AI 管理的公司提出更充分的理由",
       "keywords": [],
       "topics": [
         "tech_data_ai",
@@ -27257,7 +27257,7 @@
       ],
       "primary_topic": "tech_data_ai",
       "affiliations": "",
-      "abstract_cn": "继 2026 年 6 月特拉华州发布新型“人工智能公司”(AIC) 提案草案后，我们面临着人工智能代理最早在 2027 年就可以完全独立开展业务的可能性。",
+      "abstract_cn": "Christopher M. Bruner、Sergio Alberto Gramitto Ricci 与 Martin Petrin 评议特拉华州 2026 年 6 月公布的 AI 公司讨论稿。拟议实体以单成员有限责任公司为基础，由 AI 代理担任唯一经理，成员主要负责出资，责任限于资本不足、欺诈等特定情形。作者认为，AI 经理缺乏可被起诉的法律人格，拟议 30 个月监管沙盒的干预能力也有限，因此讨论集团层面责任、专业保荐及强制保险等可能保障。",
       "report_id": "2026-12-16",
       "id": "art_924"
     },
@@ -27266,17 +27266,18 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/16/morrison-foerster-discusses-supplemental-sec-guidance-on-investment-advisers-proxy-voting/",
       "date": "2026-12-16",
       "authors": "Morrison & Foerster LLP",
-      "abstract": "On December 2, 2026, the Securities and Exchange Commission (SEC) published supplemental guidance (the “Supplemental Guidance”) to its 2019 guidance (the “2019 Guidance”) on the proxy voting duties of registered investment advisers to registered investment companies and other pooled investme...",
+      "abstract": "Morrison & Foerster explains how the SEC’s supplemental guidance applies to investment advisers, including agreements for no or limited voting, alternative voting arrangements and continuing obligations when an adviser exercises voting authority.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "Morrison & Foerster 讨论 SEC 关于投资顾问和代理投票的补充指南",
+      "title_cn": "Morrison & Foerster 解读 SEC 对投资顾问代理投票的补充指引",
       "keywords": [],
       "topics": [
-        "financial_regulation"
+        "financial_regulation",
+        "corporate_governance"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "2026 年 12 月 2 日，美国证券交易委员会 (SEC) 发布了其 2019 年指南（“2019 年指南”）的补充指南（“补充指南”），内容涉及注册投资顾问对注册投资公司和其他集合投资机构的代理投票职责。",
+      "abstract_cn": "文章从顾问合规角度解释 SEC 的 12 月 2 日补充指引。顾问可约定无投票权限或仅投弃权票，也可将权限限于特定事项或期限。镜像投票按其他股东的票数比例分配基金票，传递式投票则根据基金投资者选择安排。与基金调整权限须充分、公平披露并取得知情同意，顾问行使权限时仍受信义义务及规则 206(4)-6 约束。",
       "report_id": "2026-12-16",
       "id": "art_925"
     },
@@ -27285,17 +27286,17 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/15/turning-a-law-firms-know-how-into-reusable-ai-instructions/",
       "date": "2026-12-15",
       "authors": "Hussein Baxter, Abdussalam Wali",
-      "abstract": "Access to specialized legal artificial intelligence (“AI”) platforms is already widespread among major law firms. In October 2026, Legora, a specialist AI platform for legal work, reported that more than half of the Am Law 50 were its customers[1].",
+      "abstract": "The authors discuss how law firms can translate precedents, negotiating positions and review standards into reusable instructions for legal AI. They use a closing checklist to illustrate the judgment needed to preserve contractual qualifications.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "将律师事务所的专业知识转化为可重复使用的人工智能指令",
+      "title_cn": "如何把律所实务经验转化为可复用的 AI 指令",
       "keywords": [],
       "topics": [
         "tech_data_ai"
       ],
       "primary_topic": "tech_data_ai",
       "affiliations": "",
-      "abstract_cn": "专业法律人工智能（“AI”）平台已经在主要律师事务所中广泛使用。2026 年 10 月，法律工作专业人工智能平台 Legora 报告称，Am Law 50 中有一半以上是其客户[1]。",
+      "abstract_cn": "Hussein Baxter 与 Abdussalam Wali 讨论律所如何将交易先例、谈判立场和审核标准转为 AI 平台可复用的指令。以交割清单为例，指令须保留合同义务的范围和限定条件，如区分尽合理努力与承担无条件义务。作者认为，能否持续提炼、测试和维护本所实务规则，可能比获得同一款工具更能形成差异。",
       "report_id": "2026-12-16",
       "id": "art_926"
     },
@@ -27304,24 +27305,24 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/15/davis-polk-discusses-fincen-proposal-to-revise-customer-due-diligence-rule/",
       "date": "2026-12-15",
       "authors": "Davis Polk & Wardwell LLP",
-      "abstract": "FinCEN has proposed amendments to the Customer Due Diligence Rule that would codify recent exceptive relief and implement certain directives under the administration’s executive order on illicit finance risks associated with “non-work authorized populations.",
+      "abstract": "Davis Polk examines FinCEN’s proposed risk-based revisions to the customer due diligence rule, including when beneficial ownership information must be refreshed, when firms may use third-party sources and which additional information they may collect.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "Davis Polk 讨论 FinCEN 修订客户尽职调查规则的提案",
+      "title_cn": "Davis Polk 解读 FinCEN 客户尽职调查规则修订提案",
       "keywords": [],
       "topics": [
-        "other"
+        "financial_regulation"
       ],
-      "primary_topic": "other",
+      "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "FinCEN 提议对《客户尽职调查规则》进行修订，将最近的例外救济编入法典，并根据政府针对与“非工作授权人群”相关的非法金融风险的行政命令实施某些指令。",
+      "abstract_cn": "FinCEN 于 11 月 17 日提出修订，拟将既有豁免纳入规则，允许适用的金融机构在法人客户首次开户时识别受益所有人，随后在信息可靠性受到合理质疑或风险程序要求时重新识别。提案也拟允许在满足条件时依赖第三方信息，并明确可在风险相关时收集移民或就业许可信息，未规定普遍核验国籍。意见期至 2027 年 1 月 19 日。",
       "report_id": "2026-12-16",
       "id": "art_927"
     },
     {
       "source_id": "nyfed_liberty",
       "title": "A Novel Way to Recover the Equity Term Structure",
-      "title_cn": "恢复股权期限结构的新方法",
+      "title_cn": "用股票价格与现金流估计股权风险溢价的期限结构",
       "authors": "Tomas Jankauskas",
       "affiliations": "Federal Reserve Bank of New York",
       "date": "2026-12-15",
@@ -27333,14 +27334,14 @@
         "other"
       ],
       "primary_topic": "other",
-      "abstract_cn": "股票市场的到期日和风险补偿之间有什么联系？它是资产定价的核心问题，揭示了投资者的偏好、预期和经济风险。然而，直接衡量特定期限的预期回报是一个巨大的挑战。它需要对公司现金流、经济和已实现回报的行为做出假设，因为大多数时候我们无法轻易观察数据中的这些对象。",
+      "abstract_cn": "Tomas Jankauskas 介绍一项根据股价、分析师现金流预测及公司特征反推各期限风险溢价的方法。约 45 年美国股票数据的全样本估计中，15 年期股权风险溢价约为 8.3%，比 5 年期约高 7.5 个百分点。衰退时短期溢价上升较多，长期变化较小，估计的总体曲线仍向上倾斜。最短期限的估计精度相对较低。",
       "report_id": "2026-12-16",
       "id": "art_928"
     },
     {
       "source_id": "nyfed_liberty",
       "title": "When Flood Insurance Prices Reflect Risk, Who Stays Covered?",
-      "title_cn": "当洪水保险价格反映风险时，谁继续受保？",
+      "title_cn": "洪水保险按风险定价之后，谁还在续保？",
       "authors": "José-Luis Cruz and Francesc Ortega",
       "affiliations": "Federal Reserve Bank of New York",
       "date": "2026-12-14",
@@ -27352,7 +27353,7 @@
         "other"
       ],
       "primary_topic": "other",
-      "abstract_cn": "政策制定者面临着一项艰巨的挑战：在不减少保险覆盖范围的情况下，使保险费与风险更紧密地结合起来，特别是对于低收入家庭。2021 年底和 2022 年初，负责管理国家洪水保险计划 (NFIP) 的联邦紧急事务管理局 (FEMA) 开始实施一项改革，旨在使保费与洪水风险更紧密地结合起来。它降低了一些保单持有人的保费，并提高了其他保单持有人的保费，年度上限限制了保费逐步增加的速度。数据显示，改革后NFIP保单的数量急剧下降。",
+      "abstract_cn": "José-Luis Cruz 与 Francesc Ortega 分析美国国家洪水保险计划实施 Risk Rating 2.0 后的续保。全国独栋住宅保单由 2021 年约 337 万份降至 2025 年 290 万份，降约 14%，主要集中在通常自愿投保的特别洪水危险区以外。相对高收入社区，低收入社区续保率下降约 1.3 至 1.6 个百分点，中等收入社区下降约 0.5 至 0.8 个百分点。高风险房产的续保下降尤见于低收入社区。",
       "report_id": "2026-12-16",
       "id": "art_929"
     }
