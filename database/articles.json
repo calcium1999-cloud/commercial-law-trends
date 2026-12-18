@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "法律与金融研究动向 - 文章数据库",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-19",
     "version": "1.0"
   },
   "sources": [
@@ -1966,6 +1966,42 @@
         "art_927",
         "art_928",
         "art_929"
+      ]
+    },
+    {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "period_start": "2026-12-17",
+      "period_end": "2026-12-19",
+      "title": "商业法律研究动向",
+      "summary": "本周十一大来源共新增18篇文章。",
+      "trends": [
+        "本周十一大来源共新增18篇文章，来自ECGI、Harvard、OBLB、ProMarket、CLS、BWI、NY Fed、BoE，主题分布以金融监管（7篇）、公司治理（3篇）、科技、数据与AI（3篇）为主。",
+        "公司治理领域新增3篇，来自Harvard、ECGI。本期重点议题包括有权势的总统如何俘获资产管理者；罗素 3000 指数和标准普尔 500 指数的首席执行官继任实践；衡平法院重申尊重合理的销售流程。",
+        "金融监管领域新增8篇，来自CLS、Harvard、NY Fed、OBLB、BWI。本期重点议题包括SEC 首席会计师发布关于在财务报告中使用人工智能的指南；投资者保护缺口；创纪录的 IPO 年份表明国会、SEC 和 PCAOB 应该如何以及为何采取行动等。",
+        "反垄断领域新增3篇，来自ProMarket。本期重点议题包括理查德·波斯纳及其对“反垄断法”的影响；以男性为中心的反垄断损害了消费者；理查德·波斯纳和费城国家银行。",
+        "科技、数据与AI领域新增5篇，来自CLS、Harvard、NY Fed。本期重点议题包括SEC 首席会计师发布关于在财务报告中使用人工智能的指南；增强板；稳定币、代币化存款，还是两者兼而有之等。",
+        "其他领域新增2篇，来自BoE、OBLB。本期重点议题包括法官有偏见？法官特征和破产结果；美国货币冲击和持续损失。"
+      ],
+      "article_ids": [
+        "art_930",
+        "art_931",
+        "art_932",
+        "art_933",
+        "art_934",
+        "art_935",
+        "art_936",
+        "art_937",
+        "art_938",
+        "art_939",
+        "art_940",
+        "art_941",
+        "art_942",
+        "art_943",
+        "art_944",
+        "art_945",
+        "art_946",
+        "art_947"
       ]
     }
   ],
@@ -27356,6 +27392,414 @@
       "abstract_cn": "José-Luis Cruz 与 Francesc Ortega 分析美国国家洪水保险计划实施 Risk Rating 2.0 后的续保。全国独栋住宅保单由 2021 年约 337 万份降至 2025 年 290 万份，降约 14%，主要集中在通常自愿投保的特别洪水危险区以外。相对高收入社区，低收入社区续保率下降约 1.3 至 1.6 个百分点，中等收入社区下降约 0.5 至 0.8 个百分点。高风险房产的续保下降尤见于低收入社区。",
       "report_id": "2026-12-16",
       "id": "art_929"
+    },
+    {
+      "title": "How Powerful Presidents Can Capture Asset Managers",
+      "url": "https://www.ecgi.global/publications/blog/how-powerful-presidents-can-capture-asset-managers",
+      "date": "2026-12-16",
+      "type": "blog",
+      "authors": "Dorothy S. Lund, Assaf Hamdani",
+      "abstract": "Giant asset managers have become corporate governance power brokers, leading scholars to question whether their influence is helpful or harmful.Our articleuncovers a novel concern about rising asset manager concentration and influence—the risk that large asset managers will become “captured” by a powerful president who seeks to push them to use their influence to advance the government’s agenda. This risk of “reverse capture” is dramatically exacerbated by the persistent rise of presidential power and the United States and the increased governmental willingness to steer private markets to serve geopolitical ends. U.S. presidents have increasingly bypassed Congress and used executive action to influence markets, direct regulatory priorities, and pursue policy goals. And this heightened presidential power allows the president to unilaterally threaten asset managers, with the goal of influencing their stewardship priorities to advance the government’s policy goals. Asset managers’ striking pivot on ESG investing illustrates this dynamic. Starting in 2018, the so-called “Big Three” asset managers of BlackRock, Vanguard, and State Street Global Advisors pressured portfolio companies to adopt climate-related disclosures, commit to cutting emissions, and pursue other social objectives. Asset managers justified these actions as compelled by their fiduciary duties to their clients. But after political forces began pushing in the opposite direction (culminating in President Trump’s sec",
+      "keywords": [
+        "Responsible Investment",
+        "Institutional investors",
+        "Stewardship",
+        "Responsible investment",
+        "Sustainable finance",
+        "Voting",
+        "Ownership structure",
+        "Shareholder rights"
+      ],
+      "source_id": "ecgi",
+      "title_cn": "有权势的总统如何俘获资产管理者",
+      "topics": [
+        "corporate_governance"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "大型资产管理公司已成为公司治理权力掮客，导致学者们质疑他们的影响力是有益还是有害。我们的文章揭示了对资产管理公司集中度和影响力不断上升的新担忧——大型资产管理公司将被一位强大的总统“俘获”，总统试图推动他们利用其影响力推进政府议程。总统权力和美国的持续崛起，以及政府引导私人市场服务的意愿不断增强，这种“反向俘获”的风险急剧加剧。地缘政治目的……美国总统越来越多地绕过国会，利用行政行动来影响市场、指导监管优先事项并追求政策目标。 这种增强的总统权力使总统能够单方面威胁资产管理公司，目的是影响他们的管理优先事项，以推进政府的政策目标。资产管理公司对 ESG 投资的引人注目的转向说明了这一动态。从 2018 年开始，所谓的“三巨头”资产管理公司贝莱德、先锋集团和道富环球投资顾问公司向投资组合公司施压，要求其采用与气候相关的信息披露，承诺减少排放，并追求其他社会目标。资产管理公司辩称这些行动是出于他们对客户的信托责任。但在政治力量开始向相反的方向推动之后（最终在特朗普总统的会议上达到顶峰）。",
+      "keywords_cn": [
+        "责任投资",
+        "机构投资者",
+        "管理职责",
+        "负责任的投资",
+        "可持续金融",
+        "表决",
+        "股权结构",
+        "股东权利"
+      ],
+      "report_id": "2026-12-19",
+      "id": "art_930"
+    },
+    {
+      "title": "SEC Chief Accountant Issues Guidance on Use of AI in Financial Reporting",
+      "url": "https://corpgov.law.harvard.edu/2026/12/18/sec-chief-accountant-issues-guidance-on-use-of-ai-in-financial-reporting/?utm_source=rss&utm_medium=rss&utm_campaign=sec-chief-accountant-issues-guidance-on-use-of-ai-in-financial-reporting",
+      "date": "2026-12-18",
+      "abstract": "Key Takeaways: On December 3, 2026, the SEC’s Chief Accountant Kurt Hohl issued a statement (the “Statement”) outlining how existing financial reporting, accounting, and internal control requirements apply when companies use artificial intelligence (“AI”) in financial reporting. The Statement creates no new legal obligations but signals how the SEC Staff will evaluate AI-assisted financial reporting […]",
+      "authors": "Avi Gesser, Charu Chandrasekhar, Mark Flinn",
+      "keywords": [
+        "AI",
+        "Financial reporting",
+        "Guidance",
+        "SEC"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "SEC 首席会计师发布关于在财务报告中使用人工智能的指南",
+      "topics": [
+        "tech_data_ai",
+        "financial_regulation"
+      ],
+      "primary_topic": "tech_data_ai",
+      "affiliations": "",
+      "abstract_cn": "主要要点：2026 年 12 月 3 日，SEC 首席会计师库尔特·霍尔 (Kurt Hohl) 发布了一份声明（“声明”），概述了当公司在财务报告中使用人工智能 (“AI”) 时，现有的财务报告、会计和内部控制要求如何适用。该声明没有创造新的法律义务，但表明 SEC 工作人员将如何评估人工智能辅助的财务报告 [...]",
+      "keywords_cn": [
+        "人工智能",
+        "财务报告",
+        "指导",
+        "美国证券交易委员会"
+      ],
+      "report_id": "2026-12-19",
+      "id": "art_931"
+    },
+    {
+      "title": "CEO Succession Practices in the Russell 3000 and S&P 500",
+      "url": "https://corpgov.law.harvard.edu/2026/12/17/ceo-succession-practices-in-the-russell-3000-and-sp-500-4/?utm_source=rss&utm_medium=rss&utm_campaign=ceo-succession-practices-in-the-russell-3000-and-sp-500-4",
+      "date": "2026-12-17",
+      "abstract": "This report examines CEO succession practices in the Russell 3000 and S&P 500, including trends in turnover, succession pathways, and the profiles of incumbent, departing, and incoming CEOs. Trusted Insights for What’s Ahead® CEO turnover moderated in 2026 after rising from lower 2024 levels. The Russell 3000 succession rate moved from 11.3% in 2024 to […]",
+      "authors": "Matteo Tonello",
+      "keywords": [
+        "Board of Directors",
+        "CEO succession",
+        "Russell 3000",
+        "S&P500"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "罗素 3000 指数和标准普尔 500 指数的首席执行官继任实践",
+      "topics": [
+        "corporate_governance"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "本报告探讨了罗素 3000 指数和标准普尔 500 指数中首席执行官继任实践，包括营业额趋势、继任路径以及现任、离任和即将上任首席执行官的概况。Trusted Insights for What’s Ahead® 首席执行官流动率在从 2024 年较低水平上升后，在 2026 年有所放缓。Russell 3000 的继任率从 2024 年的 11.3% 升至 [...]",
+      "keywords_cn": [
+        "董事会",
+        "首席执行官继任者",
+        "罗素3000",
+        "标准普尔500指数"
+      ],
+      "report_id": "2026-12-19",
+      "id": "art_932"
+    },
+    {
+      "title": "Court of Chancery Reaffirms Deference to Reasonable Sales Processes",
+      "url": "https://corpgov.law.harvard.edu/2026/12/17/court-of-chancery-reaffirms-deference-to-reasonable-sales-processes/?utm_source=rss&utm_medium=rss&utm_campaign=court-of-chancery-reaffirms-deference-to-reasonable-sales-processes",
+      "date": "2026-12-17",
+      "abstract": "Last week, the Delaware Court of Chancery reaffirmed in a post trial ruling that directors conducting a sale process must make a “reasonable decision, not a perfect decision.” Khunaizi v. Holmes, C.A. No. 2023-0400-MTZ (Del. Ch. Dec. 10, 2026). The case arose from the 2022 sale of Resonant, Inc., a radio frequency technology startup facing […]",
+      "authors": "Cynthia Fernandez Lumermann, Zachary David",
+      "keywords": [
+        "Board of Directors",
+        "Delaware Court of Chancery",
+        "Delaware law",
+        "Khunaizi v. Holmes"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "衡平法院重申尊重合理的销售流程",
+      "topics": [
+        "corporate_governance"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "上周，特拉华州衡平法院在审判后裁决中重申，进行出售过程的董事必须做出“合理的决定，而不是完美的决定”。Khunaizi 诉 Holmes, C.A.编号 2023-0400-MTZ（删除章节，2026 年 12 月 10 日）。此案源于 2022 年出售 Resonant, Inc.，一家射频技术初创公司面临 [...]",
+      "keywords_cn": [
+        "董事会",
+        "特拉华州衡平法院",
+        "特拉华州法律",
+        "库奈兹诉霍姆斯"
+      ],
+      "report_id": "2026-12-19",
+      "id": "art_933"
+    },
+    {
+      "title": "Biased Judges? Judge Characteristics and Bankruptcy Outcomes",
+      "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/biased-judges-judge-characteristics-and-bankruptcy-outcomes",
+      "date": "2026-12-18",
+      "type": "blog",
+      "abstract": "Whether a firm survives Chapter 11 may depend partly on which judge hears its case. In a recent paper, I find that large US public firms are more likely to emerge from Chapter 11 when their case is assigned to a judge who grew up during the Great Depression or to a Democratic judge. They are less likely to emerge when their judge has been exposed to law and economics or grew up in the state where the firm is headquartered. The findings suggest that who sits on the bankruptcy bench can matter for which distressed firms survive. Bankruptcy judges exercise wide discretion in Chapter 11, from approving financing and asset sales to confirming reorganization plans. These decisions matter for creditors, employees, and the businesses that depend on a distressed firm. If judges exercise that discretion differently, a firm's prospects may depend partly on which judge hears the case. Previous research, including Chang and Schoar (2013), documents systematic differences in outcomes across judges. My paper, ‘ Biased Judges? Judge Characteristics and Bankruptcy Outcomes ’, asks which features of judges’ backgrounds are associated with those differences. The paper examines four characteristics of US bankruptcy judges: whether they grew up during the Great Depression, their political preferences, their exposure to law and economics, and whether they grew up in the state where the debtor is headquartered.",
+      "authors": "Donghyun Kang",
+      "source_id": "oblb",
+      "title_cn": "法官有偏见？法官特征和破产结果",
+      "keywords": [],
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "一家公司能否在《破产法》第11章下生存，部分取决于由哪位法官审理其案件。在最近的一篇论文中，我发现，当美国大型上市公司的案件被分配给在大萧条时期长大的法官或民主党法官时，它们更有可能从《破产法》第11章中逃脱。如果他们的法官接触过法律和经济学，或者在公司总部所在的州长大，那么它们就不太可能从第11章中逃脱。研究结果表明，谁坐在破产法官席上对哪些陷入困境的公司很重要。破产法官在第 11 章中行使广泛的自由裁量权，从批准融资和资产出售到确认重组计划。这些决定对债权人、员工以及依赖陷入困境的公司的企业至关重要。 如果法官以不同的方式行使自由裁量权，那么公司的前景可能部分取决于审理案件的法官。之前的研究，包括 Chang 和 Schoar (2013)，记录了法官之间结果的系统性差异。我的论文《有偏见的法官？法官特征和破产结果”，询问法官背景的哪些特征与这些差异相关。本文研究了美国破产法官的四个特征：他们是否在大萧条期间长大，他们的政治偏好，他们对法律和经济的接触，以及他们是否在债务人总部所在的州长大。",
+      "report_id": "2026-12-19",
+      "id": "art_934"
+    },
+    {
+      "title": "Protection Gaps for Investors",
+      "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/protection-gaps-investors",
+      "date": "2026-12-17",
+      "type": "blog",
+      "abstract": "Financial regulation has long rested on the simple premise that, given accurate information, investors will adopt an optimal level of ‘protection.’ As such, mandatory disclosure has been the cornerstone of US securities regulation since the 1930s. Yet, financial history shows that even the most sophisticated investors repeatedly suffer losses from risks they had not accounted for, even when disclosure fulfills existing legal standards. In a new article, we call these ‘protection gaps’: market failures that prevent investors and other market participants from fully identifying, understanding, or pricing risk, leaving them or third parties inadequately protected. Of course, losses suffered by sophisticated investors alone do not signal a protection gap; taking risk is the price investors pay for the chance of a return. A gap exists where market participants cannot realistically protect themselves according to customary norms of protection. We identify three factors that drive the existence of these gaps: complexity, false signals, and misaligned interests. The factors are often interconnected. For example, the more complex a transaction, the more investors tend to rely on simplifying heuristics (‘rules of thumb’) that can themselves become false signals. Some financial products are so complex that fully understanding them would appear, ex ante, to be so costly as to outweigh prospective benefits.",
+      "authors": "Steven L. Schwarcz, Louis Noirault",
+      "source_id": "oblb",
+      "title_cn": "投资者保护缺口",
+      "keywords": [],
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "金融监管长期以来建立在一个简单的前提之上，即在提供准确信息的情况下，投资者将采取最佳水平的“保护”。因此，自 1930 年代以来，强制披露一直是美国证券监管的基石。然而，金融历史表明，即使是最老练的投资者，即使披露符合现有法律标准，也会一再遭受他们未考虑到的风险的损失。在一篇新文章中，我们将这些称为“保护缺口”：阻止投资者和其他市场参与者充分识别、理解或定价的市场失灵。风险，使他们或第三方得不到充分的保护。 当然，仅经验丰富的投资者遭受的损失并不意味着存在保护缺口。承担风险是投资者为获得回报机会而付出的代价。市场参与者无法根据习惯保护规范切实保护自己，从而存在差距。我们确定了导致这些差距存在的三个因素：复杂性、虚假信号和利益不一致。这些因素往往是相互关联的。例如，交易越复杂，投资者就越倾向于依赖简化的启发式方法（“经验法则”），而这些方法本身可能会成为虚假信号。一些金融产品非常复杂，需要充分理解它们事前看来，成本如此之高，以至于超过了预期的收益。",
+      "report_id": "2026-12-19",
+      "id": "art_935"
+    },
+    {
+      "title": "Richard Posner and His Influence on “Antitrust Law”",
+      "url": "https://www.promarket.org/2026/12/18/richard-posner-and-his-influence-on-antitrust-law/",
+      "date": "2026-12-18",
+      "authors": "Herbert Hovenkamp",
+      "abstract": "Richard A. Posner, a prominent member of the Chicago School of Economics whose ideas spurred a paradigmatic change in antitrust scholarship and jurisprudence, passed away on November 10. In this symposium, Dennis W. Carlton, Harry First, Herb Hovenkamp, Steve Salop, Diane Wood, and Tim Wu reflect on his intellectual contributions to antitrust as a scholar and judge. You can read the other symposium contributions here.",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "理查德·波斯纳及其对“反垄断法”的影响",
+      "keywords": [],
+      "topics": [
+        "antitrust"
+      ],
+      "primary_topic": "antitrust",
+      "affiliations": "",
+      "abstract_cn": "芝加哥经济学院杰出成员理查德·波斯纳 (Richard A. Posner) 于 11 月 10 日去世，他的思想引发了反垄断学术和法学的范式变革。在本次研讨会上，丹尼斯·W·卡尔顿 (Dennis W. Carlton)、哈利·福斯特 (Harry First)、赫伯·霍文坎普 (Herb Hovenkamp)、史蒂夫·萨洛普 (Steve Salop)、黛安·伍德 (Diane Wood) 和蒂姆·吴 (Tim Wu) 反思了他作为学者和法官对反垄断的学术贡献。您可以在此处阅读其他研讨会的贡献。",
+      "report_id": "2026-12-19",
+      "id": "art_936"
+    },
+    {
+      "title": "Androcentric Antitrust Harms Consumers",
+      "url": "https://www.promarket.org/2026/12/18/androcentric-antitrust-harms-consumers/",
+      "date": "2026-12-18",
+      "authors": "Jennifer Sturiale",
+      "abstract": "United States antitrust law’s treatment of monopoly acquired by means other than exclusionary conduct and horizontal exchanges of non-public pricing information is androcentric. This characteristic is apparent from how courts, regulators, and scholars understand individual and firm conduct in the market, writes Jennier E. Sturiale in new research.",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "以男性为中心的反垄断损害了消费者",
+      "keywords": [],
+      "topics": [
+        "antitrust"
+      ],
+      "primary_topic": "antitrust",
+      "affiliations": "",
+      "abstract_cn": "美国反垄断法对通过排他性行为和非公开定价信息横向交换以外的方式获得的垄断的处理是以男性为中心的。Jennier E. Sturiale 在新研究中写道，这一特征从法院、监管机构和学者对市场中个人和公司行为的理解中可以明显看出。",
+      "report_id": "2026-12-19",
+      "id": "art_937"
+    },
+    {
+      "title": "Richard Posner and Philadelphia National Bank",
+      "url": "https://www.promarket.org/2026/12/17/richard-posner-and-philadelphia-national-bank/",
+      "date": "2026-12-17",
+      "authors": "Harry First",
+      "abstract": "Richard A. Posner, a prominent member of the Chicago School of Economics whose ideas spurred a paradigmatic change in antitrust scholarship and jurisprudence, passed away on November 10. In this symposium, Dennis W. Carlton, Harry First, Herb Hovenkamp, Steve Salop, and Diane Wood reflect on his intellectual contributions to antitrust as a scholar and judge. You can read the other symposium contributions here.",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "理查德·波斯纳和费城国家银行",
+      "keywords": [],
+      "topics": [
+        "antitrust"
+      ],
+      "primary_topic": "antitrust",
+      "affiliations": "",
+      "abstract_cn": "芝加哥经济学院的杰出成员理查德·波斯纳 (Richard A. Posner) 于 11 月 10 日去世，他的思想引发了反垄断学术和法学的范式变革。在本次研讨会上，丹尼斯·W·卡尔顿 (Dennis W. Carlton)、哈里·福斯特 (Harry First)、赫伯·霍文坎普 (Herb Hovenkamp)、史蒂夫·萨洛普 (Steve Salop) 和黛安·伍德 (Diane Wood) 反思了他作为学者和法官对反垄断的学术贡献。您可以在此处阅读其他研讨会的贡献。",
+      "report_id": "2026-12-19",
+      "id": "art_938"
+    },
+    {
+      "title": "The Augmented Board",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/18/the-augmented-board/",
+      "date": "2026-12-18",
+      "authors": "Robert Maciejko",
+      "abstract": "In an earlier post, I argued that boards must govern AI more effectively. It offered STAR, four questions for boards to ask every quarter. But questions alone aren't a governance system. A board can ask all four well in March and be governing a different company by June.",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "增强板",
+      "keywords": [],
+      "topics": [
+        "tech_data_ai"
+      ],
+      "primary_topic": "tech_data_ai",
+      "affiliations": "",
+      "abstract_cn": "在之前的一篇文章中，我认为董事会必须更有效地管理人工智能。它提供了 STAR，即董事会每季度要问的四个问题。但问题本身并不是一个治理系统。董事会可以在三月份要求所有四家公司都顺利，并在六月份之前管理另一家公司。",
+      "report_id": "2026-12-19",
+      "id": "art_939"
+    },
+    {
+      "title": "How and Why Record IPO Year Shows Congress, SEC, and PCAOB Should Act",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/18/foley-lardner-discusses-how-and-why-record-ipo-year-shows-congress-sec-and-pcaob-should-act/",
+      "date": "2026-12-18",
+      "authors": "Louis Lehot and Patrick Daugherty",
+      "abstract": "By the headline numbers, the market for initial public offerings is back. U.S. companies raised about $230 billion through December 8, 2026, up about 533 percent from a year earlier and well above the full-year record set in 2021.[1]Anthropic’s $81.",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "创纪录的 IPO 年份表明国会、SEC 和 PCAOB 应该如何以及为何采取行动",
+      "keywords": [],
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "从总体数据来看，首次公开募股市场又回来了。截至 2026 年 12 月 8 日，美国公司筹集了约 2,300 亿美元，同比增长约 533%，远高于 2021 年创下的全年纪录。[1]Anthropic 为 81 美元。",
+      "report_id": "2026-12-19",
+      "id": "art_940"
+    },
+    {
+      "title": "Shadow SEC Statement No. 20: Reckless Retailization",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/17/shadow-sec-statement-no-20-reckless-retailization/",
+      "date": "2026-12-17",
+      "authors": "John Coates, John C. Coffee, Jr., James D. Cox, Merritt B. Fox, Joel Seligman",
+      "abstract": "Since 1940, the United States has had a highly successful framework governing collective investments, earning trillions of dollars for many millions of Americans.",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "影子 SEC 第 20 号声明：鲁莽的零售化",
+      "keywords": [],
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "自 1940 年以来，美国拥有非常成功的集体投资框架，为数百万美国人赚取了数万亿美元。",
+      "report_id": "2026-12-19",
+      "id": "art_941"
+    },
+    {
+      "title": "SEC Issues Statement on Onchain Lending Pools",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/17/sec-issues-statement-on-onchain-lending-pools/",
+      "date": "2026-12-17",
+      "authors": "Securities and Exchange Commission",
+      "abstract": "In continuation of our efforts to provide greater clarity on the application of the federal securities laws to crypto assets,[1] the Division of Corporation Finance is providing its views[2] regarding the activities of crypto asset lending pools, which are crypto applications that utilize smart cont...",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "SEC 发布关于链上借贷池的声明",
+      "keywords": [],
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "为了继续努力使联邦证券法对加密资产的适用更加明确，[1] 公司财务部正在提供有关加密资产借贷池活动的意见[2]，加密资产借贷池是利用智能控制的加密应用程序。",
+      "report_id": "2026-12-19",
+      "id": "art_942"
+    },
+    {
+      "source_id": "banking_with_interest",
+      "title": "Basel: Endgame is Finally Over. Is Basel: Doomsday Next?",
+      "title_cn": "巴塞尔：终局之战终于结束了。巴塞尔：世界末日是下一个吗？",
+      "authors": "Rob Blackwell",
+      "affiliations": "IntraFi",
+      "date": "2026-12-17",
+      "abstract": "Basel III Endgame is finally over — or is it? American Banker Washington Bureau Chief John Heltman breaks down the final capital rules, the significance of the Fed's divided vote, and what changes changes could be reversed by a future administration.",
+      "abstract_cn": "巴塞尔协议 III 终局之战终于结束了——真的是这样吗？美国银行家华盛顿分社社长约翰·赫尔特曼 (John Heltman) 详细分析了最终资本规则、美联储分歧投票的意义，以及未来政府可能逆转哪些变化。",
+      "keywords": [
+        "Banking Policy",
+        "Financial Regulation",
+        "Bank Supervision"
+      ],
+      "keywords_cn": [
+        "银行政策",
+        "金融监管",
+        "银行监管"
+      ],
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "url": "https://bankingwithinterest.libsyn.com/basel-endgame-is-finally-over-is-basel-doomsday-next",
+      "type": "podcast",
+      "duration": "",
+      "guests": "",
+      "report_id": "2026-12-19",
+      "id": "art_943"
+    },
+    {
+      "source_id": "nyfed_liberty",
+      "title": "Stablecoins, Tokenized Deposits, or Both?",
+      "title_cn": "稳定币、代币化存款，还是两者兼而有之？",
+      "authors": "Todd Keister",
+      "affiliations": "Federal Reserve Bank of New York",
+      "date": "2026-12-18",
+      "abstract": "The first post in this series described three key features of money and how stablecoins and tokenized bank deposits provide them in different ways. This post, which is based on a recent Staff Report , focuses on the macroeconomic implications of whether firms and households use stablecoins, tokenized deposits, or a mix of the two.",
+      "keywords": [],
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/",
+      "type": "article",
+      "topics": [
+        "financial_regulation",
+        "tech_data_ai"
+      ],
+      "primary_topic": "financial_regulation",
+      "abstract_cn": "本系列的第一篇文章描述了货币的三个关键特征，以及稳定币和代币化银行存款如何以不同的方式提供它们。这篇文章基于最近的一份员工报告，重点关注企业和家庭是否使用稳定币、代币化存款或两者的混合对宏观经济的影响。",
+      "report_id": "2026-12-19",
+      "id": "art_944"
+    },
+    {
+      "source_id": "nyfed_liberty",
+      "title": "Creating Tokenized Money",
+      "title_cn": "创建代币化货币",
+      "authors": "Todd Keister",
+      "affiliations": "Federal Reserve Bank of New York",
+      "date": "2026-12-17",
+      "abstract": "Discussions of stablecoins and other forms of tokenized money often focus on the novel uses they enable, including fast settlement, 24/7 operation, and programmable payments. But these new instruments must also pass traditional tests if they are to serve effectively as money. In a two-part series, I compare stablecoins and tokenized bank deposits from a monetary design perspective. This first post describes the different approaches stablecoins and tokenized deposits take to providing three key features of money.",
+      "keywords": [],
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/",
+      "type": "article",
+      "topics": [
+        "financial_regulation",
+        "tech_data_ai"
+      ],
+      "primary_topic": "financial_regulation",
+      "abstract_cn": "关于稳定币和其他形式的代币化货币的讨论通常集中在它们所带来的新用途上，包括快速结算、24/7 操作和可编程支付。但这些新工具如果要有效地充当货币，也必须通过传统测试。在一个由两部分组成的系列中，我从货币设计的角度比较了稳定币和代币化银行存款。第一篇文章描述了稳定币和代币化存款为提供货币的三个关键特征而采取的不同方法。",
+      "report_id": "2026-12-19",
+      "id": "art_945"
+    },
+    {
+      "source_id": "nyfed_liberty",
+      "title": "AI Exposure and the Rise of Labor Market Pessimism",
+      "title_cn": "人工智能的曝光与劳动力市场悲观情绪的抬头",
+      "authors": "Annika Johnson, Gizem Kosar, Eungik Lee, Nick Montalbano, and Wilbert van der Klaauw",
+      "affiliations": "Federal Reserve Bank of New York",
+      "date": "2026-12-16",
+      "abstract": "There is growing evidence that artificial intelligence (AI) is changing the labor market. AI is reshaping the tasks workers perform, and recent studies point to weaker hiring of early-career workers in more AI-exposed occupations as an example of this transformation. But what do workers themselves expect for the future of their own jobs and the broader labor market?",
+      "keywords": [],
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+      "type": "article",
+      "topics": [
+        "tech_data_ai"
+      ],
+      "primary_topic": "tech_data_ai",
+      "abstract_cn": "越来越多的证据表明人工智能（AI）正在改变劳动力市场。人工智能正在重塑工人执行的任务，最近的研究指出，在更多受人工智能影响的职业中，对早期职业工人的招聘减弱就是这种转变的一个例子。但工人本身对自己的工作和更广泛的劳动力市场的未来有何期望？",
+      "report_id": "2026-12-19",
+      "id": "art_946"
+    },
+    {
+      "source_id": "bank_underground",
+      "title": "US monetary shocks and persistent losses",
+      "title_cn": "美国货币冲击和持续损失",
+      "authors": "Aydan Dogan and Ozgen Ozturk",
+      "affiliations": "Bank of England",
+      "date": "2026-12-18",
+      "abstract": "When higher interest rates dampen firms’ earnings, they cut back on innovation, which results in persistent productivity loss. In a new paper, we argue that the loss is not distributed evenly. Using US firm-level data, we show that, following a monetary tightening, firms that cannot borrow against their earnings cut …",
+      "keywords": [],
+      "url": "https://bankunderground.co.uk/2026/12/18/us-monetary-shocks-and-persistent-losses/",
+      "type": "article",
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "abstract_cn": "当利率上升抑制企业盈利时，它们就会削减创新，从而导致生产力持续下降。在一篇新论文中，我们认为损失分布不均匀。使用美国公司层面的数据，我们表明，在货币紧缩之后，无法以盈利削减为抵押的公司......",
+      "report_id": "2026-12-19",
+      "id": "art_947"
     }
   ],
   "monthly_reports": [
@@ -27486,7 +27930,8 @@
         "2026-12-09",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-19"
       ],
       "summary": "",
       "trends": []
