@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "法律与金融研究动向 - 文章数据库",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-21",
     "version": "1.0"
   },
   "sources": [
@@ -2001,6 +2001,32 @@
         "art_945",
         "art_946",
         "art_947"
+      ]
+    },
+    {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "period_start": "2026-12-20",
+      "period_end": "2026-12-21",
+      "title": "商业法律研究动向",
+      "summary": "本周十一大来源共新增8篇文章。",
+      "trends": [
+        "本周十一大来源共新增8篇文章，来自Harvard、OBLB、ProMarket、CLS，主题分布以科技、数据与AI（2篇）、金融监管（2篇）、其他（2篇）为主。",
+        "公司治理领域新增2篇，来自CLS、Harvard。本期重点议题包括在公共场合成长；企业控制权和薪酬不断攀升。",
+        "金融监管领域新增2篇，来自OBLB、Harvard。本期重点议题包括即将提交 2026 年 10-K 表格和 20-F 表格的主要考虑因素；金融科技与法律博士座谈会——弥合数字经济中的边界。",
+        "反垄断领域新增1篇，来自ProMarket。本期重点议题包括向迪克·波斯纳致以深情的敬意和批判性的评价。",
+        "科技、数据与AI领域新增3篇，来自OBLB、Harvard。本期重点议题包括在公共场合成长；假装直到你提出它：人工智能清洗、隐藏的人类劳动和执法的局限性；金融科技与法律博士座谈会——弥合数字经济中的边界。",
+        "其他领域新增2篇，来自ProMarket、CLS。本期重点议题包括通过与球员分享特许经营价值的增长来解决 MLB 薪资僵局；莱瑟姆讨论欧盟可持续金融披露法规修订临时协议。"
+      ],
+      "article_ids": [
+        "art_948",
+        "art_949",
+        "art_950",
+        "art_951",
+        "art_952",
+        "art_953",
+        "art_954",
+        "art_955"
       ]
     }
   ],
@@ -27801,6 +27827,182 @@
       "abstract_cn": "Aydan Dogan 与 Ozgen Ozturk 将约 900 家美国上市公司 1997 至 2017 年的数据与银团贷款条款相连。意外紧缩后的首年，无法基于现金流借款的企业比同类企业多削减约 1.8 个百分点的研发支出，两组现金流降幅相近。作者的异质性企业模型估计，25 个基点的紧缩使产出在峰值时下降约 1%，长期仍低于无冲击路径约 0.12%。",
       "report_id": "2026-12-19",
       "id": "art_947"
+    },
+    {
+      "title": "Growing Up in Public",
+      "url": "https://corpgov.law.harvard.edu/2026/12/20/growing-up-in-public/?utm_source=rss&utm_medium=rss&utm_campaign=growing-up-in-public",
+      "date": "2026-12-20",
+      "abstract": "The free rein governance and compensation era of emerging industries like crypto and artificial intelligence won’t last forever. As we’ll explore in our ongoing series, forward thinking boards in these industries should start preparing compensation programs now for shifting opportunities, evolving political and regulatory landscapes, and nascent technologies. In part one, we discuss how the […]",
+      "authors": "Kristofer O’Toole",
+      "keywords": [
+        "AI",
+        "Corporate governance",
+        "Crypto",
+        "Executive Compensation"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "在公共场合成长",
+      "topics": [
+        "tech_data_ai",
+        "corporate_governance"
+      ],
+      "primary_topic": "tech_data_ai",
+      "affiliations": "",
+      "abstract_cn": "加密货币和人工智能等新兴行业的自由治理和薪酬时代不会永远持续下去。正如我们将在我们正在进行的系列中探讨的那样，这些行业的前瞻性董事会应该立即开始准备薪酬计划，以应对不断变化的机会、不断变化的政治和监管环境以及新兴技术。在第一部分中，我们讨论如何[...]",
+      "keywords_cn": [
+        "人工智能",
+        "公司治理",
+        "加密货币",
+        "高管薪酬"
+      ],
+      "report_id": "2026-12-21",
+      "id": "art_948"
+    },
+    {
+      "title": "Key Considerations for Upcoming 2026 Form 10-K and Form 20-F Filings",
+      "url": "https://corpgov.law.harvard.edu/2026/12/19/key-considerations-for-upcoming-2026-form-10-k-and-form-20-f-filings/?utm_source=rss&utm_medium=rss&utm_campaign=key-considerations-for-upcoming-2026-form-10-k-and-form-20-f-filings",
+      "date": "2026-12-19",
+      "abstract": "Summary This memorandum summarizes key disclosure considerations for companies when preparing Form 10-K and Form 20-F filings for the upcoming reporting season. For companies preparing their annual reports on Form 10-K and Form 20-F for calendar year 2026, the focus for this year’s annual reports will remain geared towards addressing relevant disclosure developments, including artificial […]",
+      "authors": "Robert Downes, Benjamin Weiner, Joze Vranicar",
+      "keywords": [
+        "AI",
+        "Form 10-K",
+        "Form 20-F",
+        "Macroeconomic"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "即将提交 2026 年 10-K 表格和 20-F 表格的主要考虑因素",
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "摘要 本备忘录总结了公司在为即将到来的报告季准备 10-K 表格和 20-F 表格文件时的关键披露注意事项。对于准备 2026 日历年 10-K 表格和 20-F 表格年度报告的公司来说，今年年度报告的重点仍然是解决相关披露的进展，包括人为的 [...]",
+      "keywords_cn": [
+        "人工智能",
+        "10-K 表格",
+        "20-F 表格",
+        "宏观经济"
+      ],
+      "report_id": "2026-12-21",
+      "id": "art_949"
+    },
+    {
+      "title": "Fake It Till You Raise It: AI Washing, Hidden Human Labour and the Limits of Enforcement",
+      "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/fake-it-till-you-raise-it-ai-washing-hidden-human-labour-and-limits",
+      "date": "2026-12-21",
+      "type": "blog",
+      "abstract": "In my article, ‘ Fake It Till You Raise It: Why “AI-Powered” Has Become the Most Dishonest Phrase in Tech ’, I examine ‘AI washing’: companies falsely claiming or overstating their use of artificial intelligence to win investment and customers. Drawing on recent United States enforcement cases, I make four points. The documented frauds follow a common playbook, in which a product sold as automated is quietly run by low-paid human workers. Regulators and prosecutors now treat this as fraud, but civil penalties are too small relative to the capital raised to deter it. The deception succeeds because of market pressure and gaps in technical knowledge, not simple investor incompetence. And investors, customers and employees can protect themselves by demanding measurable operational evidence instead of demonstrations and founder narratives. Since ChatGPT entered the mainstream in late 2022, the label ‘AI-powered’ has been attached to products much as ‘organic’ was attached to groceries in the 2000s. It works as a marketing signal far more often than as a claim anyone can verify. In venture capital the label carries a valuation premium, and that premium creates an incentive to misdescribe what a product actually does. In my article I set out what this misdescription looks like in practice, why investors keep missing it, and what the enforcement record so far tells us about deterrence. I came to this subject through my own work assessing new AI technology.",
+      "authors": "Benjamin Bohman",
+      "source_id": "oblb",
+      "title_cn": "假装直到你提出它：人工智能清洗、隐藏的人类劳动和执法的局限性",
+      "keywords": [],
+      "topics": [
+        "tech_data_ai"
+      ],
+      "primary_topic": "tech_data_ai",
+      "affiliations": "",
+      "abstract_cn": "在我的文章“假装直到你提出它：为什么“人工智能驱动”已成为科技领域最不诚实的短语”中，我研究了“人工智能清洗”：公司错误地声称或夸大他们使用人工智能来赢得投资和客户。根据最近的美国执法案例，我提出四点。记录在案的欺诈行为遵循一个常见的剧本，其中以自动化方式销售的产品由低薪工人悄悄运行。监管机构和检察官现在将此视为欺诈，但相对于所筹集的资金而言，民事处罚太小，无法阻止这种欺诈。欺骗之所以成功，是因为市场压力和技术知识差距，而不是简单的投资者无能。 投资者、客户和员工可以通过要求可衡量的运营证据而不是演示和创始人叙述来保护自己。自 ChatGPT 在 2022 年底进入主流以来，“人工智能驱动”的标签就被贴在产品上，就像 2000 年代贴在杂货上的“有机”标签一样。它作为一种营销信号，比任何人都可以验证的声明更常见。在风险投资中，该标签带有估值溢价，而这种溢价会刺激人们错误地描述产品的内容。事实上确实如此......在我的文章中，我阐述了这种错误描述在实践中是什么样子，为什么投资者总是错过它，以及迄今为止的执法记录告诉我们什么有关威慑的信息......我通过自己评估新人工智能技术的工作来到了这个主题。",
+      "report_id": "2026-12-21",
+      "id": "art_950"
+    },
+    {
+      "title": "PhD Colloquium on Fintech and Law – Bridging Borders in the Digital Economy",
+      "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/phd-colloquium-fintech-and-law-bridging-borders-digital-economy",
+      "date": "2026-12-21",
+      "type": "blog",
+      "abstract": "In March 2027, the University of Groningen and the Bank Indonesia Institute, Bank Indonesia (the Central Bank of Indonesia), are jointly organising a PhD Colloquium on Fintech and Law – Bridging Borders in the Digital Economy . As digital finance continues to reshape financial markets and challenge existing legal and regulatory frameworks, the colloquium aims to bring together the next generation of researchers exploring these developments. We invite European-based PhD researchers working at the intersection of financial technology, financial regulation, central banking and law to present their ongoing research, exchange ideas across disciplines and jurisdictions, and receive constructive feedback from fellow researchers and experts in the field. We welcome contributions on a broad range of topics, including crypto-assets, central bank digital currencies, artificial intelligence, blockchain technology, digital payment platforms and decentralised finance. Our aim is to create an engaging environment for academic exchange, fresh perspectives and meaningful connections between doctoral researchers from different backgrounds.",
+      "authors": "K C Henckel",
+      "source_id": "oblb",
+      "title_cn": "金融科技与法律博士座谈会——弥合数字经济中的边界",
+      "keywords": [],
+      "topics": [
+        "financial_regulation",
+        "tech_data_ai"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "2027 年 3 月，格罗宁根大学和印度尼西亚银行学院、印度尼西亚银行（印度尼西亚中央银行）联合举办金融科技与法律博士研讨会——弥合数字经济中的边界。随着数字金融继续重塑金融市场并挑战现有的法律和监管框架，该研讨会旨在聚集下一代研究人员探索这些发展。我们邀请在金融技术、金融监管、中央银行和法律交叉领域工作的欧洲博士研究人员展示他们正在进行的研究，跨学科和司法管辖区交流想法，并从该领域的研究人员和专家那里获得建设性的反馈。 我们欢迎就广泛的主题做出贡献，包括加密资产、央行数字货币、人工智能、区块链技术、数字支付平台和去中心化金融。我们的目标是为来自不同背景的博士研究人员之间的学术交流、新鲜观点和有意义的联系创造一个引人入胜的环境。",
+      "report_id": "2026-12-21",
+      "id": "art_951"
+    },
+    {
+      "title": "Resolving the MLB Salary Stalemate by Sharing the Increases in Franchise Values With the Players",
+      "url": "https://www.promarket.org/2026/12/20/resolving-the-mlb-salary-stalemate-by-sharing-the-increases-in-franchise-values-with-the-players/",
+      "date": "2026-12-20",
+      "authors": "Steven Salop",
+      "abstract": "Major League Baseball’s owners and players have entered a lockout over disagreements about player salaries, particularly a proposed salary cap and a fixed revenue split. Owners argue a cap is necessary to improve competitive balance among the teams, but players worry it is just a ploy to increase franchise value by suppressing payrolls. A compromise plan that gives players a share of increases in franchise value could be a way to reach an agreement that satisfies both sides, writes Steven C. Salop.",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "通过与球员分享特许经营价值的增长来解决 MLB 薪资僵局",
+      "keywords": [],
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "美国职业棒球大联盟的老板和球员因在球员工资方面存在分歧，特别是拟议的工资上限和固定收入分配而陷入停摆。老板们认为上限对于改善球队之间的竞争平衡是必要的，但球员们担心这只是通过抑制工资来增加球队价值的一种策略。史蒂文·萨洛普（Steven C. Salop）写道，一项让球员分享特许经营价值增长份额的妥协计划可能是达成双方都满意的协议的一种方式。",
+      "report_id": "2026-12-21",
+      "id": "art_952"
+    },
+    {
+      "title": "An Affectionate Tribute, With Critical Assessment, to Dick Posner",
+      "url": "https://www.promarket.org/2026/12/19/an-affectionate-tribute-with-critical-assessment-to-dick-posner/",
+      "date": "2026-12-19",
+      "authors": "Tim Wu",
+      "abstract": "Richard A. Posner, a prominent member of the Chicago School of Economics whose ideas spurred a paradigmatic change in antitrust scholarship and jurisprudence, passed away on November 10. In this symposium, Dennis W. Carlton, Harry First, Herb Hovenkamp, Steve Salop, Diane Wood, and Tim Wu reflect on his intellectual contributions to antitrust as a scholar and judge. You can read the other symposium contributions here.",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "向迪克·波斯纳致以深情的敬意和批判性的评价",
+      "keywords": [],
+      "topics": [
+        "antitrust"
+      ],
+      "primary_topic": "antitrust",
+      "affiliations": "",
+      "abstract_cn": "芝加哥经济学院杰出成员理查德·波斯纳 (Richard A. Posner) 于 11 月 10 日去世，他的思想引发了反垄断学术和法学的范式变革。在本次研讨会上，丹尼斯·W·卡尔顿 (Dennis W. Carlton)、哈利·福斯特 (Harry First)、赫伯·霍文坎普 (Herb Hovenkamp)、史蒂夫·萨洛普 (Steve Salop)、黛安·伍德 (Diane Wood) 和蒂姆·吴 (Tim Wu) 反思了他作为学者和法官对反垄断的学术贡献。您可以在此处阅读其他研讨会的贡献。",
+      "report_id": "2026-12-21",
+      "id": "art_953"
+    },
+    {
+      "title": "Creeping Corporate Control and Compensation",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/21/creeping-corporate-control-and-compensation/",
+      "date": "2026-12-21",
+      "authors": "Daniel Sokol",
+      "abstract": "Delaware Chancellor McCormick started her opinion in Tornetta v. Musk with this provocative question: “Was the richest person in the world overpaid?” She thought so and shined a light on Elon Musk’s unprecedented $55.8 billion pay package.",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "企业控制权和薪酬不断攀升",
+      "keywords": [],
+      "topics": [
+        "corporate_governance"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "特拉华州总理麦考密克在托内塔诉马斯克案中提出了她的观点，提出了一个具有挑战性的问题：“世界上最富有的人的报酬是否过高？”她是这么想的，并揭露了埃隆·马斯克 (Elon Musk) 史无前例的 558 亿美元薪酬方案。",
+      "report_id": "2026-12-21",
+      "id": "art_954"
+    },
+    {
+      "title": "Latham Discusses Provisional Agreement on Revisions to EU’s Sustainable Finance Disclosure Regulation",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/21/latham-discusses-provisional-agreement-on-revisions-to-eus-sustainable-finance-disclosure-regulation/",
+      "date": "2026-12-21",
+      "authors": "Latham & Watkins LLP",
+      "abstract": "On November 19, 2026, the European Parliament (Parliament) and the Council of the EU (Council) reached a provisional agreement on revisions to the Sustainable Finance Disclosure Regulation (SFDR).",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "莱瑟姆讨论欧盟可持续金融披露法规修订临时协议",
+      "keywords": [],
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "2026年11月19日，欧洲议会（Parliament）和欧盟理事会（Council）就修订《可持续金融披露条例》（SFDR）达成临时协议。",
+      "report_id": "2026-12-21",
+      "id": "art_955"
     }
   ],
   "monthly_reports": [
@@ -27932,7 +28134,8 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-16",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-21"
       ],
       "summary": "",
       "trends": []
