@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "法律与金融研究动向 - 文章数据库",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-25",
     "version": "1.0"
   },
   "sources": [
@@ -2055,6 +2055,32 @@
         "art_968",
         "art_969",
         "art_970"
+      ]
+    },
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "period_start": "2026-12-24",
+      "period_end": "2026-12-25",
+      "title": "商业法律研究动向",
+      "summary": "本周十一大来源共新增8篇文章。",
+      "trends": [
+        "本周十一大来源共新增8篇文章，来自Harvard、ProMarket、CLS、NY Fed，主题分布以公司治理（2篇）、金融监管（2篇）、科技、数据与AI（2篇）为主。",
+        "公司治理领域新增3篇，来自Harvard、CLS。本期重点议题包括关于起草第 220 条检查权的释放和放弃的重要司法指南；更好的首席执行官继任系统：为什么董事会需要更多的领导选择；特拉华州的股东提案立法草案是一篮子案例。",
+        "金融监管领域新增2篇，来自Harvard、CLS。本期重点议题包括23/5 交易对上市公司的影响；特拉华州的股东提案立法草案是一篮子案例。",
+        "反垄断领域新增1篇，来自ProMarket。本期重点议题包括2026 年 ProMarket 十大最受欢迎文章。",
+        "科技、数据与AI领域新增2篇，来自ProMarket、CLS。本期重点议题包括ProMarket 2026 年最受欢迎的政治经济学书籍；公司董事会和人工智能监管的未来。",
+        "其他领域新增1篇，来自NY Fed。本期重点议题包括谁付出，谁获益：2026 年最热门的五个帖子。"
+      ],
+      "article_ids": [
+        "art_971",
+        "art_972",
+        "art_973",
+        "art_974",
+        "art_975",
+        "art_976",
+        "art_977",
+        "art_978"
       ]
     }
   ],
@@ -28343,6 +28369,192 @@
       "abstract_cn": "英格兰银行员工博客 Bank Underground 发布年度圣诞问答，以节日传统为线索，穿插经济、金融与中央银行相关题目。",
       "report_id": "2026-12-23",
       "id": "art_970"
+    },
+    {
+      "title": "Important Judicial Guidance for Drafting of Releases and Waivers of Section 220 Inspection Rights",
+      "url": "https://corpgov.law.harvard.edu/2026/12/24/important-judicial-guidance-for-drafting-of-releases-and-waivers-of-section-220-inspection-rights/?utm_source=rss&utm_medium=rss&utm_campaign=important-judicial-guidance-for-drafting-of-releases-and-waivers-of-section-220-inspection-rights",
+      "date": "2026-12-24",
+      "abstract": "In MyJoVE (Nov. 9, 2026), the Court of Chancery, in a letter opinion, concluded that a broadly worded release (the “Release”) by a stockholder (the “Stockholder”) of MyJoVE Corporation, a privately held Delaware corporation (the “Company”), of any and all claims, complaints, demands, and causes of action, of every kind and nature, which he ever […]",
+      "authors": "Gail Weinstein, Philip Richter",
+      "keywords": [
+        "delaware",
+        "inspection rights",
+        "MyJoVE",
+        "stockholders"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "关于起草第 220 条检查权的释放和放弃的重要司法指南",
+      "topics": [
+        "corporate_governance"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "在 MyJoVE（2026 年 11 月 9 日）中，衡平法院在一封信函意见中得出结论，MyJoVE Corporation（一家特拉华州私营公司（“公司”）的股东（“股东”）对他曾经 [...]",
+      "keywords_cn": [
+        "特拉华州",
+        "检查权",
+        "我的JoVE",
+        "股东"
+      ],
+      "report_id": "2026-12-25",
+      "id": "art_971"
+    },
+    {
+      "title": "Better CEO Succession Systems: Why Boards Need More Leadership Options",
+      "url": "https://corpgov.law.harvard.edu/2026/12/23/better-ceo-succession-systems-why-boards-need-more-leadership-options/?utm_source=rss&utm_medium=rss&utm_campaign=better-ceo-succession-systems-why-boards-need-more-leadership-options",
+      "date": "2026-12-23",
+      "abstract": "How returning chief executives and directors stepping into the CEO role reveal what organizations really need The scope of the CEO role has widened, the operating environment has become less predictable, and the time available to demonstrate impact has shortened. Against that backdrop, the movement of sitting directors into the CEO role, the return of […]",
+      "authors": "Margot McShane, Alix Pollack",
+      "keywords": [
+        "Board leadership",
+        "Board of Directors",
+        "CEOs",
+        "Corporate governance"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "更好的首席执行官继任系统：为什么董事会需要更多的领导选择",
+      "topics": [
+        "corporate_governance"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "重新担任首席执行官的首席执行官和董事如何揭示组织真正需要什么首席执行官角色的范围扩大了，运营环境变得更难以预测，并且展示影响力的时间也缩短了。在此背景下，现任董事转任首席执行官，[...]",
+      "keywords_cn": [
+        "董事会领导",
+        "董事会",
+        "首席执行官",
+        "公司治理"
+      ],
+      "report_id": "2026-12-25",
+      "id": "art_972"
+    },
+    {
+      "title": "Implications of 23/5 Trading for Public Companies",
+      "url": "https://corpgov.law.harvard.edu/2026/12/23/implications-of-23-5-trading-for-public-companies/?utm_source=rss&utm_medium=rss&utm_campaign=implications-of-23-5-trading-for-public-companies",
+      "date": "2026-12-23",
+      "abstract": "Nasdaq and NYSE Arca now trade U.S. equities 23 hours a day, five days a week. While reporting obligations and disclosure rules are unchanged, we address key implications for public companies in light of the new trading hours. For the first time, U.S. listed equities are trading on national securities exchanges for 23 hours a […]",
+      "authors": "Stephen Byeff, Richard Truesdell, Kyoko Lin",
+      "keywords": [
+        "Disclosure",
+        "NASDAQ",
+        "NYSE",
+        "Public Companies"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "23/5 交易对上市公司的影响",
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "纳斯达克和纽约证券交易所 Arca 目前每周 5 天、每天 23 小时交易美国股票。虽然报告义务和披露规则没有变化，但我们根据新的交易时间解决了对上市公司的关键影响。美国上市股票首次在国家证券交易所进行 23 小时交易 [...]",
+      "keywords_cn": [
+        "披露",
+        "纳斯达克",
+        "纽约证券交易所",
+        "上市公司"
+      ],
+      "report_id": "2026-12-25",
+      "id": "art_973"
+    },
+    {
+      "title": "The Ten Most Popular ProMarket Articles From 2026",
+      "url": "https://www.promarket.org/2026/12/24/the-ten-most-popular-promarket-articles-from-2026/",
+      "date": "2026-12-24",
+      "authors": "ProMarket writers",
+      "abstract": "ProMarket published 261 articles in 2026. Revisit our most popular pieces. 10. Paul Friederiszick: American Antitrust Has Yet To Figure Out Conglomerates The Neo-Brandeisians and Chicago School have employed different statistics to show respectively that markets are both concentrated and not concentrated, leaving Americans in the dark about who really holds corporate power. The evidence only looks […]",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "2026 年 ProMarket 十大最受欢迎文章",
+      "keywords": [],
+      "topics": [
+        "antitrust"
+      ],
+      "primary_topic": "antitrust",
+      "affiliations": "",
+      "abstract_cn": "ProMarket 在 2026 年发表了 261 篇文章。重温我们最受欢迎的文章。10. Paul Friederiszick：美国反垄断尚未弄清楚企业集团 新布兰代斯主义者和芝加哥学派分别采用不同的统计数据来表明市场既集中又不集中，使美国人对谁真正掌握企业权力一无所知。证据看起来只是[...]",
+      "report_id": "2026-12-25",
+      "id": "art_974"
+    },
+    {
+      "title": "ProMarket’s Favorite Political Economy Books From 2026",
+      "url": "https://www.promarket.org/2026/12/23/promarkets-favorite-political-economy-books-from-2026/",
+      "date": "2026-12-23",
+      "authors": "ProMarket writers",
+      "abstract": "Afraid artificial intelligence is reducing literacy? Our audience probably isn't at much risk, but better to be safe than sorry. Here are 10 books selected by the Stigler Center staff to help fight back against the machine (including some titles that do, indeed, suggest how to fight back against the machine).",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "ProMarket 2026 年最受欢迎的政治经济学书籍",
+      "keywords": [],
+      "topics": [
+        "tech_data_ai"
+      ],
+      "primary_topic": "tech_data_ai",
+      "affiliations": "",
+      "abstract_cn": "担心人工智能会降低识字率？我们的观众可能没有太大的风险，但安全总比后悔好。以下是斯蒂格勒中心工作人员挑选的 10 本书，以帮助反击机器（包括一些确实建议如何反击机器的书籍）。",
+      "report_id": "2026-12-25",
+      "id": "art_975"
+    },
+    {
+      "title": "Corporate Boards and the Future of AI Regulation",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/24/corporate-boards-and-the-future-of-ai-regulation/",
+      "date": "2026-12-24",
+      "authors": "Michael W. Peregrine",
+      "abstract": "[Editor's Note: The Blue Sky Blog will be on break until January 4. Happy Holidays!] Corporate boards have the opportunity to play an important role on behalf of their stakeholders in the formation of a federal Artificial Intelligence statutory framework.",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "公司董事会和人工智能监管的未来",
+      "keywords": [],
+      "topics": [
+        "tech_data_ai"
+      ],
+      "primary_topic": "tech_data_ai",
+      "affiliations": "",
+      "abstract_cn": "[编者注：蓝天博客将暂停至 1 月 4 日。节日快乐！] 公司董事会有机会代表其利益相关者在联邦人工智能法定框架的形成过程中发挥重要作用。",
+      "report_id": "2026-12-25",
+      "id": "art_976"
+    },
+    {
+      "title": "Delaware’s Draft Legislation for Stockholder Proposals Is a Basket Case",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/24/delawares-draft-legislation-for-stockholder-proposals-is-a-basket-case/",
+      "date": "2026-12-24",
+      "authors": "Michael Hanrahan",
+      "abstract": "On September 16, 2026, the Securities and Exchange Commission announced its intention to rescind Rule 14a-8, which provides processes for inclusion of shareholder proposals in a public company’s proxy materials.",
+      "source_id": "cls",
+      "type": "article",
+      "title_cn": "特拉华州的股东提案立法草案是一篮子案例",
+      "keywords": [],
+      "topics": [
+        "financial_regulation",
+        "corporate_governance"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "2026 年 9 月 16 日，美国证券交易委员会宣布打算废除第 14a-8 条规则，该规则规定了将股东提案纳入上市公司代理材料的流程。",
+      "report_id": "2026-12-25",
+      "id": "art_977"
+    },
+    {
+      "source_id": "nyfed_liberty",
+      "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+      "title_cn": "谁付出，谁获益：2026 年最热门的五个帖子",
+      "authors": "Anna Snider",
+      "affiliations": "Federal Reserve Bank of New York",
+      "date": "2026-12-23",
+      "abstract": "In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changing U.S. economy? Two of our top posts examined the tariffs introduced in 2025-26 and found that U.S. importers and consumers, not foreign exporters, were paying about 90 percent of the cost, with the effects passing through to consumer prices.",
+      "keywords": [],
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/",
+      "type": "article",
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "abstract_cn": "2026 年，自由街经济学上阅读量最大的帖子都有一个共同的主题：在不断变化的美国经济中，谁承担成本，谁获得回报？我们的两篇顶级文章研究了 2025-26 年引入的关税，发现美国进口商和消费者（而不是外国出口商）支付了约 90% 的成本，其影响传递到了消费者价格。",
+      "report_id": "2026-12-25",
+      "id": "art_978"
     }
   ],
   "monthly_reports": [
@@ -28476,7 +28688,8 @@
         "2026-12-16",
         "2026-12-19",
         "2026-12-21",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-25"
       ],
       "summary": "",
       "trends": []
