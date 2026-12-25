@@ -2063,14 +2063,12 @@
       "period_start": "2026-12-24",
       "period_end": "2026-12-25",
       "title": "商业法律研究动向",
-      "summary": "本周十一大来源共新增8篇文章。",
+      "summary": "本期十一大来源共新增8篇文章。",
       "trends": [
-        "本周十一大来源共新增8篇文章，来自Harvard、ProMarket、CLS、NY Fed，主题分布以公司治理（2篇）、金融监管（2篇）、科技、数据与AI（2篇）为主。",
-        "公司治理领域新增3篇，来自Harvard、CLS。本期重点议题包括关于起草第 220 条检查权的释放和放弃的重要司法指南；更好的首席执行官继任系统：为什么董事会需要更多的领导选择；特拉华州的股东提案立法草案是一篮子案例。",
-        "金融监管领域新增2篇，来自Harvard、CLS。本期重点议题包括23/5 交易对上市公司的影响；特拉华州的股东提案立法草案是一篮子案例。",
-        "反垄断领域新增1篇，来自ProMarket。本期重点议题包括2026 年 ProMarket 十大最受欢迎文章。",
-        "科技、数据与AI领域新增2篇，来自ProMarket、CLS。本期重点议题包括ProMarket 2026 年最受欢迎的政治经济学书籍；公司董事会和人工智能监管的未来。",
-        "其他领域新增1篇，来自NY Fed。本期重点议题包括谁付出，谁获益：2026 年最热门的五个帖子。"
+        "本期两项特拉华州材料考察了股东权利在不同层面的边界。MyJoVE 案的核心是，股东在股份赎回协议中签署的一般性免责条款，能否涵盖法定账簿和记录查阅权。衡平法院因股东未及时异议而采纳对公司有利的裁判建议，同时指出放弃查阅权必须有清楚而肯定的约定。股东提案讨论稿处理的则是规则设计。如果联邦第 14a-8 条被撤销，按市值分档与按持股额设槛将直接决定哪些公司及哪些股东可以使用提案程序。两篇对读，可以比较合同措辞的明确性要求与立法门槛的覆盖面怎样影响股东行使权利。",
+        "首席执行官继任与 AI 监管两篇文章都给董事会留下一个需提前处理的决定。继任文章主张在出现职位空缺前培养并检验多个候选人，使前任 CEO 回归或现任董事转任成为有证据支持的选项。AI 监管评论则建议董事会与管理层先查明公司如何使用 AI、拟议规则会如何影响员工及其他利益相关者，再决定公司是否以及如何表达政策立场。两项建议都取决于董事会能否获得足以比较方案的信息。",
+        "美国股票每周五天、每天二十三小时的交易安排改变了市场消化信息的时间。纳斯达克和 NYSE Arca 新开夜间时段，发行人的披露规则和申报期限仍照常适用。值得关注的是，成交时点、清算交易日与 EDGAR 受理时间可能并不重合。上市公司即使沿用原有制度，也需要检视夜间重大消息的发布渠道及交易计划中的时间表述。",
+        "年末三篇回顾提供了后续阅读线索。ProMarket 的热门文章榜和编辑部书单涉及市场集中、AI 的竞争和治理问题，以及劳动力市场和财富分布。纽约联储博客的阅读榜把问题收束到成本由谁承担、收益归谁。其回顾的两项关税研究估计，关税成本主要由美国进口商承担，并部分传至消费者价格。同一榜单中的远程工作、家庭支出和劳动收入份额研究，显示总量变化之下，不同群体面对的就业和收入结果有明显差异。"
       ],
       "article_ids": [
         "art_971",
@@ -28374,8 +28372,8 @@
       "title": "Important Judicial Guidance for Drafting of Releases and Waivers of Section 220 Inspection Rights",
       "url": "https://corpgov.law.harvard.edu/2026/12/24/important-judicial-guidance-for-drafting-of-releases-and-waivers-of-section-220-inspection-rights/?utm_source=rss&utm_medium=rss&utm_campaign=important-judicial-guidance-for-drafting-of-releases-and-waivers-of-section-220-inspection-rights",
       "date": "2026-12-24",
-      "abstract": "In MyJoVE (Nov. 9, 2026), the Court of Chancery, in a letter opinion, concluded that a broadly worded release (the “Release”) by a stockholder (the “Stockholder”) of MyJoVE Corporation, a privately held Delaware corporation (the “Company”), of any and all claims, complaints, demands, and causes of action, of every kind and nature, which he ever […]",
-      "authors": "Gail Weinstein, Philip Richter",
+      "abstract": "The Delaware Court of Chancery adopted the unchallenged recommendation to enter judgment for MyJoVE. It questioned whether the general release clearly waived statutory inspection rights and denied the company’s request for attorneys’ fees under a clause limited to breach disputes.",
+      "authors": "Gail Weinstein, Philip Richter, Steve Epstein",
       "keywords": [
         "delaware",
         "inspection rights",
@@ -28384,13 +28382,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "关于起草第 220 条检查权的释放和放弃的重要司法指南",
+      "title_cn": "股东查阅权如何有效放弃？特拉华州衡平法院的 MyJoVE 裁定",
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "在 MyJoVE（2026 年 11 月 9 日）中，衡平法院在一封信函意见中得出结论，MyJoVE Corporation（一家特拉华州私营公司（“公司”）的股东（“股东”）对他曾经 [...]",
+      "abstract_cn": "在 MyJoVE 案 2026 年 11 月 9 日的信函意见中，特拉华州衡平法院因股东未及时对审理官的最终报告提出异议，采纳了对公司有利的裁判建议。副衡平法官指出，在法定查阅权允许以合同放弃的范围内，放弃必须明确表达。案涉一般免责条款未提及《特拉华州普通公司法》第 220 条、法定信息权或公司账簿与记录。法院还以费用条款限于违约争议为由，驳回公司转嫁律师费的请求。",
       "keywords_cn": [
         "特拉华州",
         "检查权",
@@ -28404,7 +28402,7 @@
       "title": "Better CEO Succession Systems: Why Boards Need More Leadership Options",
       "url": "https://corpgov.law.harvard.edu/2026/12/23/better-ceo-succession-systems-why-boards-need-more-leadership-options/?utm_source=rss&utm_medium=rss&utm_campaign=better-ceo-succession-systems-why-boards-need-more-leadership-options",
       "date": "2026-12-23",
-      "abstract": "How returning chief executives and directors stepping into the CEO role reveal what organizations really need The scope of the CEO role has widened, the operating environment has become less predictable, and the time available to demonstrate impact has shortened. Against that backdrop, the movement of sitting directors into the CEO role, the return of […]",
+      "abstract": "The authors use succession experience and the Russell Reynolds Associates CEO Turnover Index to discuss former chief executives returning and directors moving into the role. They recommend developing several credible candidates before a transition.",
       "authors": "Margot McShane, Alix Pollack",
       "keywords": [
         "Board leadership",
@@ -28414,13 +28412,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "更好的首席执行官继任系统：为什么董事会需要更多的领导选择",
+      "title_cn": "改进 CEO 继任机制：董事会为何需要更多候选方案",
       "topics": [
         "corporate_governance"
       ],
       "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "重新担任首席执行官的首席执行官和董事如何揭示组织真正需要什么首席执行官角色的范围扩大了，运营环境变得更难以预测，并且展示影响力的时间也缩短了。在此背景下，现任董事转任首席执行官，[...]",
+      "abstract_cn": "作者结合 CEO 继任实践和 Russell Reynolds Associates 的追踪数据，说明前任 CEO 回归、现任董事转任及少见的联席 CEO 安排各自适用的情境。截至 2026 年第三季度，追踪样本中四分之一的新任 CEO 曾执掌上市公司，上年同期为 13%。作者建议董事会尽早明确下一阶段所需能力，培养多个可信备选者，在任命前以实质性工作经历检验候选人的判断和执行能力。",
       "keywords_cn": [
         "董事会领导",
         "董事会",
@@ -28434,8 +28432,8 @@
       "title": "Implications of 23/5 Trading for Public Companies",
       "url": "https://corpgov.law.harvard.edu/2026/12/23/implications-of-23-5-trading-for-public-companies/?utm_source=rss&utm_medium=rss&utm_campaign=implications-of-23-5-trading-for-public-companies",
       "date": "2026-12-23",
-      "abstract": "Nasdaq and NYSE Arca now trade U.S. equities 23 hours a day, five days a week. While reporting obligations and disclosure rules are unchanged, we address key implications for public companies in light of the new trading hours. For the first time, U.S. listed equities are trading on national securities exchanges for 23 hours a […]",
-      "authors": "Stephen Byeff, Richard Truesdell, Kyoko Lin",
+      "abstract": "Davis Polk explains the new overnight sessions on Nasdaq and NYSE Arca and discusses disclosure, corporate-action halts and trading policies under existing securities rules.",
+      "authors": "Stephen A. Byeff, Richard D. Truesdell, Jr., Kyoko Takahashi Lin",
       "keywords": [
         "Disclosure",
         "NASDAQ",
@@ -28444,13 +28442,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "23/5 交易对上市公司的影响",
+      "title_cn": "美股每周五天、每天交易二十三小时对上市公司的影响",
       "topics": [
         "financial_regulation"
       ],
       "primary_topic": "financial_regulation",
       "affiliations": "",
-      "abstract_cn": "纳斯达克和纽约证券交易所 Arca 目前每周 5 天、每天 23 小时交易美国股票。虽然报告义务和披露规则没有变化，但我们根据新的交易时间解决了对上市公司的关键影响。美国上市股票首次在国家证券交易所进行 23 小时交易 [...]",
+      "abstract_cn": "纳斯达克和 NYSE Arca 等交易所自 2026 年 12 月 6 日起增设美国东部时间晚 9 时至翌晨 4 时的夜间交易时段。发行人的披露和申报规则继续适用。作者讨论了公司夜间发布重大消息的渠道、特定公司行动触发的夜间停牌，以及员工交易政策和第 10b5-1 条交易计划的时点用语。夜间成交可能记为下一交易日，Form 4 申报期限仍应按实际成交日判断。",
       "keywords_cn": [
         "披露",
         "纳斯达克",
@@ -28465,17 +28463,17 @@
       "url": "https://www.promarket.org/2026/12/24/the-ten-most-popular-promarket-articles-from-2026/",
       "date": "2026-12-24",
       "authors": "ProMarket writers",
-      "abstract": "ProMarket published 261 articles in 2026. Revisit our most popular pieces. 10. Paul Friederiszick: American Antitrust Has Yet To Figure Out Conglomerates The Neo-Brandeisians and Chicago School have employed different statistics to show respectively that markets are both concentrated and not concentrated, leaving Americans in the dark about who really holds corporate power. The evidence only looks […]",
+      "abstract": "ProMarket reviews its ten most popular pieces from a publishing year of 261 articles. They cover conglomerates, AI and copyright, bundling, media mergers, global imbalances and demographic decline.",
       "source_id": "promarket",
       "type": "article",
-      "title_cn": "2026 年 ProMarket 十大最受欢迎文章",
+      "title_cn": "ProMarket 2026 年阅读量最高的十篇文章",
       "keywords": [],
       "topics": [
-        "antitrust"
+        "other"
       ],
-      "primary_topic": "antitrust",
+      "primary_topic": "other",
       "affiliations": "",
-      "abstract_cn": "ProMarket 在 2026 年发表了 261 篇文章。重温我们最受欢迎的文章。10. Paul Friederiszick：美国反垄断尚未弄清楚企业集团 新布兰代斯主义者和芝加哥学派分别采用不同的统计数据来表明市场既集中又不集中，使美国人对谁真正掌握企业权力一无所知。证据看起来只是[...]",
+      "abstract_cn": "ProMarket 从 2026 年刊登的 261 篇文章中回顾最受读者关注的十篇，涉及企业集团的反垄断分析、媒体并购、AI 搭售、生成式 AI 与合理使用、全球经济失衡及人口下降。位居榜首的文章讨论低生育率与市场机制的局限。该榜单按编辑部公布的热度汇编，列出的文章各自提出观点或研究结果。",
       "report_id": "2026-12-25",
       "id": "art_974"
     },
@@ -28484,17 +28482,17 @@
       "url": "https://www.promarket.org/2026/12/23/promarkets-favorite-political-economy-books-from-2026/",
       "date": "2026-12-23",
       "authors": "ProMarket writers",
-      "abstract": "Afraid artificial intelligence is reducing literacy? Our audience probably isn't at much risk, but better to be safe than sorry. Here are 10 books selected by the Stigler Center staff to help fight back against the machine (including some titles that do, indeed, suggest how to fight back against the machine).",
+      "abstract": "Stigler Center staff select ten books on topics including corporate power, labor markets, sports gambling, AI and democracy, and the sources of private-business wealth.",
       "source_id": "promarket",
       "type": "article",
-      "title_cn": "ProMarket 2026 年最受欢迎的政治经济学书籍",
+      "title_cn": "ProMarket 编辑部选荐的十本 2026 年政治经济学书籍",
       "keywords": [],
       "topics": [
-        "tech_data_ai"
+        "other"
       ],
-      "primary_topic": "tech_data_ai",
+      "primary_topic": "other",
       "affiliations": "",
-      "abstract_cn": "担心人工智能会降低识字率？我们的观众可能没有太大的风险，但安全总比后悔好。以下是斯蒂格勒中心工作人员挑选的 10 本书，以帮助反击机器（包括一些确实建议如何反击机器的书籍）。",
+      "abstract_cn": "芝加哥大学 Stigler Center 团队选荐十本政治经济学读物，议题包括雇主的劳动力市场权力、企业主导型城镇与公众不信任、体育博彩、私人企业主的财富来源，以及 AI 在民主治理中的用途。书单由编辑团队选编，反映其阅读取向。",
       "report_id": "2026-12-25",
       "id": "art_975"
     },
@@ -28503,17 +28501,18 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/24/corporate-boards-and-the-future-of-ai-regulation/",
       "date": "2026-12-24",
       "authors": "Michael W. Peregrine",
-      "abstract": "[Editor's Note: The Blue Sky Blog will be on break until January 4. Happy Holidays!] Corporate boards have the opportunity to play an important role on behalf of their stakeholders in the formation of a federal Artificial Intelligence statutory framework.",
+      "abstract": "Michael W. Peregrine argues that boards should assess how emerging federal AI proposals would affect their companies and stakeholders before deciding whether and how to advocate a position.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "公司董事会和人工智能监管的未来",
+      "title_cn": "公司董事会如何参与美国联邦 AI 监管讨论",
       "keywords": [],
       "topics": [
-        "tech_data_ai"
+        "tech_data_ai",
+        "corporate_governance"
       ],
       "primary_topic": "tech_data_ai",
       "affiliations": "",
-      "abstract_cn": "[编者注：蓝天博客将暂停至 1 月 4 日。节日快乐！] 公司董事会有机会代表其利益相关者在联邦人工智能法定框架的形成过程中发挥重要作用。",
+      "abstract_cn": "Michael W. Peregrine 以美国国会民主党方面提出的 AI 立法议程为背景，建议董事会与管理层评估公司的 AI 用途、拟议规则及其对员工和其他利益相关者的影响，再决定是否公开表达公司立场。文章比较了单独或经行业协会与立法者沟通、公开倡议等方式。这些是作者对董事会决策的建议。",
       "report_id": "2026-12-25",
       "id": "art_976"
     },
@@ -28522,29 +28521,29 @@
       "url": "https://clsbluesky.law.columbia.edu/2026/12/24/delawares-draft-legislation-for-stockholder-proposals-is-a-basket-case/",
       "date": "2026-12-24",
       "authors": "Michael Hanrahan",
-      "abstract": "On September 16, 2026, the Securities and Exchange Commission announced its intention to rescind Rule 14a-8, which provides processes for inclusion of shareholder proposals in a public company’s proxy materials.",
+      "abstract": "Michael Hanrahan critiques a Delaware bar discussion draft that would regulate nonbinding shareholder proposals if SEC Rule 14a-8 is rescinded. He examines the proposed market-cap tiers, ownership requirements and effects on smaller shareholders.",
       "source_id": "cls",
       "type": "article",
-      "title_cn": "特拉华州的股东提案立法草案是一篮子案例",
+      "title_cn": "特拉华州股东提案讨论稿的市值分档为何受到批评",
       "keywords": [],
       "topics": [
-        "financial_regulation",
-        "corporate_governance"
+        "corporate_governance",
+        "financial_regulation"
       ],
-      "primary_topic": "financial_regulation",
+      "primary_topic": "corporate_governance",
       "affiliations": "",
-      "abstract_cn": "2026 年 9 月 16 日，美国证券交易委员会宣布打算废除第 14a-8 条规则，该规则规定了将股东提案纳入上市公司代理材料的流程。",
+      "abstract_cn": "针对美国证交会提出撤销第 14a-8 条，特拉华州律师协会公司法部门理事会提出一份讨论稿，拟在联邦规则撤销后按上市公司市值分配非约束性股东提案名额。市值低于 300 亿美元的公司没有名额，达到 300 亿、500 亿及 1,000 亿美元的公司分别最多有 1、2、3 项。提案人还须达到个人持有至少 25 万美元、或联合持有至少 100 万美元有表决权股份等条件。Hanrahan 以英伟达超级多数表决条款的股东提案为例，认为方案会排除能获广泛支持的小股东提案。",
       "report_id": "2026-12-25",
       "id": "art_977"
     },
     {
       "source_id": "nyfed_liberty",
       "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
-      "title_cn": "谁付出，谁获益：2026 年最热门的五个帖子",
+      "title_cn": "谁承担成本，谁获得收益？纽约联储博客 2026 年五篇热门文章",
       "authors": "Anna Snider",
       "affiliations": "Federal Reserve Bank of New York",
       "date": "2026-12-23",
-      "abstract": "In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changing U.S. economy? Two of our top posts examined the tariffs introduced in 2025-26 and found that U.S. importers and consumers, not foreign exporters, were paying about 90 percent of the cost, with the effects passing through to consumer prices.",
+      "abstract": "Liberty Street Economics reviews five popular posts on U.S. tariff incidence, remote work and younger workers, uneven household spending growth, and labor’s declining income share.",
       "keywords": [],
       "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/",
       "type": "article",
@@ -28552,7 +28551,7 @@
         "other"
       ],
       "primary_topic": "other",
-      "abstract_cn": "2026 年，自由街经济学上阅读量最大的帖子都有一个共同的主题：在不断变化的美国经济中，谁承担成本，谁获得回报？我们的两篇顶级文章研究了 2025-26 年引入的关税，发现美国进口商和消费者（而不是外国出口商）支付了约 90% 的成本，其影响传递到了消费者价格。",
+      "abstract_cn": "纽约联储研究博客回顾五篇热门文章。两项研究估计，2025 至 2026 年新增及上调关税的成本主要落在美国进口商，部分经价格传至消费者。研究估计，美国进口商承担的份额在 2025 年 1 至 8 月为 94%，到 11 月降至 86%。更新研究估计，截至 2026 年 2 月，关税令商品价格通胀高出约 2.9 个百分点。其余文章讨论可远程工作岗位中年轻劳动者失业率差距、高收入家庭支出增长更快的分化，以及美国劳动收入份额约降至 54%。",
       "report_id": "2026-12-25",
       "id": "art_978"
     }
