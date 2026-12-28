@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "法律与金融研究动向 - 文章数据库",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-28",
     "version": "1.0"
   },
   "sources": [
@@ -2079,6 +2079,25 @@
         "art_976",
         "art_977",
         "art_978"
+      ]
+    },
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "period_start": "2026-12-26",
+      "period_end": "2026-12-28",
+      "title": "商业法律研究动向",
+      "summary": "本周十一大来源共新增3篇文章。",
+      "trends": [
+        "本周十一大来源共新增3篇文章，来自Harvard、ProMarket，主题分布以其他（2篇）、科技、数据与AI（1篇）为主。",
+        "公司治理领域新增1篇，来自Harvard。本期重点议题包括司法部发布涉及“超级情报”的公司合规计划检察评估指南。",
+        "科技、数据与AI领域新增1篇，来自Harvard。本期重点议题包括司法部发布涉及“超级情报”的公司合规计划检察评估指南。",
+        "其他领域新增2篇，来自ProMarket、Harvard。本期重点议题包括私募股权和风险投资经理如何降低诉讼风险；2026 年 ProMarket。"
+      ],
+      "article_ids": [
+        "art_979",
+        "art_980",
+        "art_981"
       ]
     }
   ],
@@ -28554,6 +28573,86 @@
       "abstract_cn": "纽约联储研究博客回顾五篇热门文章。两项研究估计，2025 至 2026 年新增及上调关税的成本主要落在美国进口商，部分经价格传至消费者。研究估计，美国进口商承担的份额在 2025 年 1 至 8 月为 94%，到 11 月降至 86%。更新研究估计，截至 2026 年 2 月，关税令商品价格通胀高出约 2.9 个百分点。其余文章讨论可远程工作岗位中年轻劳动者失业率差距、高收入家庭支出增长更快的分化，以及美国劳动收入份额约降至 54%。",
       "report_id": "2026-12-25",
       "id": "art_978"
+    },
+    {
+      "title": "How Private Equity and Venture Capital Managers Can Mitigate Litigation Risk",
+      "url": "https://corpgov.law.harvard.edu/2026/12/27/how-private-equity-and-venture-capital-managers-can-mitigate-litigation-risk/?utm_source=rss&utm_medium=rss&utm_campaign=how-private-equity-and-venture-capital-managers-can-mitigate-litigation-risk",
+      "date": "2026-12-27",
+      "abstract": "Snapshot What this is. A research backed primer on litigation and regulatory risks facing private equity and venture capital managers, including who sues them, what triggers disputes and how firms can mitigate their exposure. Who it’s for. US private equity and venture capital fund managers, general partners, in house legal teams, and risk and compliance […]",
+      "authors": "Jordan Silber",
+      "keywords": [
+        "Litigation Risk",
+        "Managers",
+        "Private equity",
+        "Venture Capital"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "私募股权和风险投资经理如何降低诉讼风险",
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "快照这是什么。一项研究支持初级读物，介绍私募股权和风险投资经理面临的诉讼和监管风险，包括谁起诉他们、引发纠纷的因素以及公司如何减轻风险。这是给谁的。美国私募股权和风险投资基金经理、普通合伙人、内部法律团队以及风险和合规性 [...]",
+      "keywords_cn": [
+        "诉讼风险",
+        "经理人",
+        "私募股权",
+        "风险投资"
+      ],
+      "report_id": "2026-12-28",
+      "id": "art_979"
+    },
+    {
+      "title": "DOJ Issues Guidance on Prosecutorial Evaluation of Corporate Compliance Programs Involving “Super Intelligence”",
+      "url": "https://corpgov.law.harvard.edu/2026/12/26/doj-issues-guidance-on-prosecutorial-evaluation-of-corporate-compliance-programs-involving-super-intelligence/?utm_source=rss&utm_medium=rss&utm_campaign=doj-issues-guidance-on-prosecutorial-evaluation-of-corporate-compliance-programs-involving-super-intelligence",
+      "date": "2026-12-26",
+      "abstract": "On December 3, 2026, the U.S. Department of Justice (DOJ) issued guidance that governs how prosecutors will evaluate compliance programs at companies that develop, deploy, or use “Super Intelligence” (SI), the term the Administration now uses for technologies previously described as artificial intelligence. The guidance, titled “Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving […]",
+      "authors": "Coyne",
+      "keywords": [
+        "Corporate governance",
+        "DOJ Compliance Guidance",
+        "Super Intelligence",
+        "U.S. Department of Justice (DOJ)"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "司法部发布涉及“超级情报”的公司合规计划检察评估指南",
+      "topics": [
+        "tech_data_ai",
+        "corporate_governance"
+      ],
+      "primary_topic": "tech_data_ai",
+      "affiliations": "",
+      "abstract_cn": "2026 年 12 月 3 日，美国司法部 (DOJ) 发布了指导意见，规定检察官如何评估开发、部署或使用“超级智能”(SI) 的公司的合规计划，政府现在使用该术语来描述之前被描述为人工智能的技术。该指南的标题是“涉及[...]的公司合规计划的检察考虑和评估”",
+      "keywords_cn": [
+        "公司治理",
+        "美国司法部合规指南",
+        "超智能",
+        "美国司法部 (DOJ)"
+      ],
+      "report_id": "2026-12-28",
+      "id": "art_980"
+    },
+    {
+      "title": "ProMarket in 2026",
+      "url": "https://www.promarket.org/2026/12/25/promarket-in-2026/",
+      "date": "2026-12-25",
+      "authors": "ProMarket writers",
+      "abstract": "ProMarket published 259 articles in 2026. Here are the topics that dominated our coverage.",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "2026 年 ProMarket",
+      "keywords": [],
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "ProMarket 在 2026 年发表了 259 篇文章。以下是我们报道的主要主题。",
+      "report_id": "2026-12-28",
+      "id": "art_981"
     }
   ],
   "monthly_reports": [
@@ -28688,7 +28787,8 @@
         "2026-12-19",
         "2026-12-21",
         "2026-12-23",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-28"
       ],
       "summary": "",
       "trends": []
