@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "法律与金融研究动向 - 文章数据库",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "version": "1.0"
   },
   "sources": [
@@ -2097,6 +2097,28 @@
         "art_979",
         "art_980",
         "art_981"
+      ]
+    },
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "period_start": "2026-12-29",
+      "period_end": "2026-12-30",
+      "title": "商业法律研究动向",
+      "summary": "本周十一大来源共新增6篇文章。",
+      "trends": [
+        "本周十一大来源共新增6篇文章，来自ECGI、Harvard、ProMarket，主题分布以其他（3篇）、公司治理（2篇）、金融监管（1篇）为主。",
+        "公司治理领域新增3篇，来自ECGI、Harvard。本期重点议题包括家族所有权和隐性合同：来自员工健康冲击的证据；F W 梅特兰谈公司；ISS 最终确定了 2027 年基准投票政策的适度更新；Glass Lewis 保留 2026 年指。",
+        "金融监管领域新增2篇，来自ECGI、Harvard。本期重点议题包括F W 梅特兰谈公司；ISS 最终确定了 2027 年基准投票政策的适度更新；Glass Lewis 保留 2026 年指。",
+        "其他领域新增3篇，来自ProMarket、ECGI、Harvard。本期重点议题包括协作合规；投票结果：资产管理公司支持 2026 年政治支出透明度；节日快乐，新年快乐。"
+      ],
+      "article_ids": [
+        "art_982",
+        "art_983",
+        "art_984",
+        "art_985",
+        "art_986",
+        "art_987"
       ]
     }
   ],
@@ -28653,6 +28675,201 @@
       "abstract_cn": "ProMarket 在正文中称其 2026 年共刊发 261 篇文章。年度回顾聚焦 AI 产业链上的竞争风险、AI 对劳动市场和数据中心所在地社区的影响，并回顾围绕欧盟新版《并购指南》开展的专题讨论，涉及创新与民主等议题。欧盟委员会已于 2026 年 12 月 7 日正式通过新版指南。",
       "report_id": "2026-12-28",
       "id": "art_981"
+    },
+    {
+      "title": "Collaborative Compliance",
+      "url": "https://www.ecgi.global/publications/working-papers/collaborative-compliance",
+      "date": "2026-12-29",
+      "type": "working_paper",
+      "authors": "Kevin E. Davis, Veronica Root Martinez",
+      "abstract": "All sorts of firms are required to take steps to ensure that their employees, agents, and business partners comply with legal and regulatory standards, industry norms, and the firms’ own policies and procedures. Corporate compliance is often conceptualized as a single-firm activity. However, there are many instances of actors in the compliance field seeking advice and counsel or coordinating efforts across firm boundaries, especially among firms that confront similar compliance challenges. This Article provides an analysis of this kind of “collaborative compliance,” drawing upon a mix of independent research and interviews with leading compliance practitioners and experts.Collaborative compliance takes various forms, ranging from ad hoc informal interactions to formal interactions through intermediary organizations. The potential benefits, for both firms and society, include improving the efficiency and credibility of compliance efforts. The obstacles include the kinds of agency costs and transaction costs that plague all sorts of potentially worthwhile organizational initiatives, together with the possibility that collaboration will increase the risk of legal or reputational harm. This includes the risk that collaboration will reveal information about past misconduct. Any system that imposes organizational liability for corporate misconduct should strive to offset the risk associated with compliance efforts that reveal past misconduct. Unfortunately, the U.S. legal system does little to offset the risk that collaborative compliance will expose past misconduct. Accordingly, lawmakers should consider (1) extending existing evidentiary privileges to cover communications produced in the course of collaborative compliance and (2) ensuring that mitigation or leniency programs explicitly reward corporations that participate in formal compliance collaborations hosted by independent intermediaries.",
+      "keywords": [
+        "Compliance",
+        "Enforcement",
+        "Director duties",
+        "Information asymmetry",
+        "Board effectiveness",
+        "Purpose"
+      ],
+      "source_id": "ecgi",
+      "title_cn": "协作合规",
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "各类公司都必须采取措施，确保其员工、代理人和业务合作伙伴遵守法律和监管标准、行业规范以及公司自身的政策和程序。公司合规通常被概念化为单一公司的活动。然而，合规领域的参与者在许多情况下寻求建议和咨询或跨公司边界协调工作，特别是在面临类似合规挑战的公司之间。 本文结合独立研究以及对领先的合规从业者和专家的采访，对这种“协作合规”进行了分析。协作合规有多种形式，从临时的非正式互动到通过中介组织的正式互动。对公司和社会来说，潜在的好处包括提高合规工作的效率和可信度。障碍包括困扰各种潜在有价值的组织举措的代理成本和交易成本，以及协作可能增加法律或风险的可能性。声誉损害。这包括合作会泄露有关过去不当行为的信息的风险。 任何对企业不当行为施加组织责任的制度都应努力抵消与揭露过去不当行为的合规工作相关的风险。不幸的是，美国法律制度几乎没有采取任何行动来抵消合作合规揭露过去不当行为的风险。因此，立法者应考虑（1）扩大现有的证据特权以涵盖合作合规过程中产生的通信，以及（2）确保缓解或宽大处理计划明确奖励参与由独立中介机构主办的正式合规合作的公司。",
+      "keywords_cn": [
+        "遵守",
+        "执行",
+        "董事职责",
+        "信息不对称",
+        "董事会效率",
+        "目的"
+      ],
+      "report_id": "2026-12-30",
+      "id": "art_982"
+    },
+    {
+      "title": "Family Ownership and Implicit Contracts: Evidence from Employee Health Shocks",
+      "url": "https://www.ecgi.global/publications/working-papers/family-ownership-and-implicit-contracts-evidence-from-employee-health",
+      "date": "2026-12-29",
+      "type": "working_paper",
+      "authors": "Jeroen Verbouw, Luc Renneboog",
+      "abstract": "We examine how family ownership shapes labor outcomes following employee health shocks using matched employer-employee administrative data, capturing close to 1,500 distinct diseases. Following a health shock, family firm employees experience 2.2 percentage points larger earnings losses per year than nonfamily firm employees, driven by reductions in working hours and wage adjustments rather than job separation. These losses are concentrated among female, younger, geographically distant (from the firm), and foreign workers, and at the tails of the earning distribution. At the extensive margin, family firm employees enjoy higher job security, switch jobs later, and find new jobs sooner. A key question is whether family firms shift the risk of productivity loss onto the employee (coercive flexibility) or absorb this risk by accommodating employee preferences (elective flexibility). Seven complementary tests find no support for employer exploitation. The evidence is instead consistent with family firms offering a richer implicit insurance contract. Beyond income smoothing, they extend a flexibility option that workers can exercise at the cost of reduced earnings. Results hold when exploiting within-firm ownership transitions and restricting to exogenous health conditions.",
+      "keywords": [
+        "Family firms",
+        "Labour",
+        "Ownership structure",
+        "Climate change",
+        "Sustainability reporting",
+        "CEO & succession",
+        "Human capital",
+        "Comparative governance"
+      ],
+      "source_id": "ecgi",
+      "title_cn": "家族所有权和隐性合同：来自员工健康冲击的证据",
+      "topics": [
+        "corporate_governance"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "我们使用匹配的雇主-雇员管理数据，研究了家庭所有权如何影响员工健康冲击后的劳动力结果，捕获了近 1,500 种不同的疾病。在健康冲击后，家族企业员工每年的收入损失比非家族企业员工高 2.2 个百分点，其原因是工作时间减少和工资调整，而不是离职。这些损失集中在女性、年轻人、地理位置较远（远离公司）和外籍工人，并且位于收入分布的尾部。利润率高，家族企业员工享有更高的工作保障，更晚换工作，更早找到新工作。 一个关键问题是，家族企业是否将生产力损失的风险转移给员工（强制灵活性），还是通过适应员工偏好（选择性灵活性）来吸收这种风险。七项补充测试没有发现雇主剥削的支持。相反，证据与家族企业提供更丰富的隐性保险合同是一致的。除了收入平滑之外，它们还提供了工人可以以减少收入为代价行使的灵活性选择。当利用公司内部所有权转移并限制外生健康状况时，结果仍然成立。",
+      "keywords_cn": [
+        "家族企业",
+        "劳动",
+        "股权结构",
+        "气候变化",
+        "可持续发展报告",
+        "首席执行官及继任者",
+        "人力资本",
+        "比较治理"
+      ],
+      "report_id": "2026-12-30",
+      "id": "art_983"
+    },
+    {
+      "title": "F W Maitland on the Corporation",
+      "url": "https://www.ecgi.global/publications/working-papers/f-w-maitland-on-the-corporation",
+      "date": "2026-12-29",
+      "type": "working_paper",
+      "authors": "Susan M. Watson",
+      "abstract": "Can the interests of a corporation be equated with those of its shareholders? The answer to this question has profound implications for contemporary debates about corporate governance, directors’ duties and corporate purpose. This article revisits the scholarship of the great legal historian F W Maitland to examine the conceptual foundations of the modern business corporation. Best known in corporate law scholarship as the expositor of Otto von Gierke and real entity theory, Maitland understood general incorporation as marking the demise of concession theory and the ascendancy of association. He preferred the recognition of collective bodies as legal persons to the persona ficta, the artificial legal person developed by medieval canonists. This article argues that the subsequent development of company law took a direction that Maitland neither anticipated nor would have welcomed. Salomon v A Salomon & Co Ltd demonstrated that a genuine pre-existing association was unnecessary for corporate personhood. More recently, BTI 2014 LLC v Sequana SA confirmed that the company cannot generally be equated with its shareholders. General incorporation ended discretionary concession but preserved the constitutive role of law. Understanding the modern corporation as a distinct subject of law with its own interests and responsibilities calls into question the conceptual foundations of shareholder primacy, while leaving intact the distinctive governance and distributional rights of shareholders.",
+      "keywords": [
+        "Corporate form",
+        "Legal origins",
+        "Agency theory",
+        "Banking",
+        "Capital structure",
+        "Comparative governance",
+        "EU company law",
+        "Family firms",
+        "Board composition",
+        "Labour"
+      ],
+      "source_id": "ecgi",
+      "title_cn": "F W 梅特兰谈公司",
+      "topics": [
+        "corporate_governance",
+        "financial_regulation"
+      ],
+      "primary_topic": "corporate_governance",
+      "affiliations": "",
+      "abstract_cn": "公司的利益可以与股东的利益等同吗？这个问题的答案对于当代关于公司治理、董事职责和公司目的的辩论具有深远的影响。本文回顾了伟大的法律历史学家 F W 梅特兰的学术成果，以考察现代商业公司的概念基础。作为奥托·冯·吉尔克和实体理论的阐释者，梅特兰在公司法学术界最为人所知，梅特兰将一般合并理解为标志着特许权理论的消亡和协会的优势。他更倾向于承认集体团体是合法的。将人转变为人格虚构人物（persona ficta），这是中世纪教会法学家发展起来的人造法人。 本文认为，公司法的后续发展走向了梅特兰既没有预料到也不会欢迎的方向。. Salomon v A Salomon & Co Ltd 证明，对于公司人格来说，真正的预先存在的关联是不必要的。. 最近，BTI 2014 LLC v Sequana SA 证实，公司一般不能与其股东等同。. 一般公司成立结束了酌情让步，但保留了法律的构成作用。. 将现代公司理解为一个独特的主体具有自身利益和责任的法律对股东至上的概念基础提出了质疑，同时保留了股东独特的治理和分配权。",
+      "keywords_cn": [
+        "企业形式",
+        "法律渊源",
+        "代理理论",
+        "银行业",
+        "资本结构",
+        "比较治理",
+        "欧盟公司法",
+        "家族企业",
+        "董事会构成",
+        "劳动"
+      ],
+      "report_id": "2026-12-30",
+      "id": "art_984"
+    },
+    {
+      "title": "ISS Finalizes Modest 2027 Benchmark Voting Policy Updates; Glass Lewis Retains 2026 Guidelines",
+      "url": "https://corpgov.law.harvard.edu/2026/12/29/iss-finalizes-modest-2027-benchmark-voting-policy-updates-glass-lewis-retains-2026-guidelines/?utm_source=rss&utm_medium=rss&utm_campaign=iss-finalizes-modest-2027-benchmark-voting-policy-updates-glass-lewis-retains-2026-guidelines",
+      "date": "2026-12-29",
+      "abstract": "On November 24, 2026, ISS STOXX Governance (ISS) released its Benchmark Policy Updates for 2027. Executive Summary, which will generally apply to shareholder meetings held on or after February 1, 2027. The updated guidelines are notably restrained. As discussed more fully below, ISS has adopted five primary changes. Three are specific to U.S. issuers (i.e., […]",
+      "authors": "Kerry Berchem, John Clayton, Garrett DeVries",
+      "keywords": [
+        "Glass Lewis",
+        "ISS",
+        "SEC",
+        "Voting Policy"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "ISS 最终确定了 2027 年基准投票政策的适度更新；Glass Lewis 保留 2026 年指导方针",
+      "topics": [
+        "financial_regulation",
+        "corporate_governance"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "2026 年 11 月 24 日，ISS STOXX Governance (ISS) 发布了 2027 年基准政策更新执行摘要，一般适用于 2027 年 2 月 1 日或之后举行的股东会议。更新后的指导方针明显受到限制。正如下面更全面讨论的那样，ISS 采取了五项主要变更。其中三个是针对美国发行人的（即[...]",
+      "keywords_cn": [
+        "格拉斯·刘易斯",
+        "国际空间站",
+        "美国证券交易委员会",
+        "投票政策"
+      ],
+      "report_id": "2026-12-30",
+      "id": "art_985"
+    },
+    {
+      "title": "Following the Votes: Asset Manager Support for Political Spending Transparency in 2026",
+      "url": "https://corpgov.law.harvard.edu/2026/12/28/following-the-votes-asset-manager-support-for-political-spending-transparency-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=following-the-votes-asset-manager-support-for-political-spending-transparency-in-2026",
+      "date": "2026-12-28",
+      "abstract": "According to Public Citizen, corporations poured a record breaking $737 million into the 2026 midterms. These numbers indicate that corporate political spending in 2026 alone accounts for more than 40% of the $1.8 billion that corporations have spent in federal elections since the 2010 U.S. Supreme Court ruling Citizens United v. FEC, first allowed direct […]",
+      "authors": "Mikhael Gaster, Timothy Smith",
+      "keywords": [
+        "Asset Managers",
+        "Citizens United v. FEC",
+        "Political Contributions",
+        "Political spending"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "投票结果：资产管理公司支持 2026 年政治支出透明度",
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "据 Public Citizen 报道，企业在 2026 年中期选举中投入了创纪录的 7.37 亿美元。这些数字表明，自 2010 年美国最高法院裁决 Citizens United v. FEC 首次允许直接直接选举以来，企业在联邦选举中花费的 18 亿美元中，仅 2026 年的企业政治支出就占了 40% 以上",
+      "keywords_cn": [
+        "资产管理人",
+        "公民联合诉 FEC",
+        "政治献金",
+        "政治支出"
+      ],
+      "report_id": "2026-12-30",
+      "id": "art_986"
+    },
+    {
+      "title": "Happy Holidays and New Year",
+      "url": "https://www.promarket.org/2026/12/28/happy-holidays-and-new-year/",
+      "date": "2026-12-28",
+      "authors": "ProMarket writers",
+      "abstract": "See you in 2027.",
+      "source_id": "promarket",
+      "type": "article",
+      "title_cn": "节日快乐，新年快乐",
+      "keywords": [],
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "2027 年见。",
+      "report_id": "2026-12-30",
+      "id": "art_987"
     }
   ],
   "monthly_reports": [
@@ -28788,7 +29005,8 @@
         "2026-12-21",
         "2026-12-23",
         "2026-12-25",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-30"
       ],
       "summary": "",
       "trends": []
