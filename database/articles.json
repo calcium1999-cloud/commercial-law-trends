@@ -2125,11 +2125,10 @@
       "period_start": "2026-12-31",
       "period_end": "2027-01-01",
       "title": "商业法律研究动向",
-      "summary": "本周十一大来源共新增2篇文章。",
+      "summary": "本期收录 Harvard 的 2 篇监管评论，分别讨论加州排放申报和美国证券监管记录保存。",
       "trends": [
-        "本周十一大来源共新增2篇文章，来自Harvard，主题分布以其他（1篇）、金融监管（1篇）为主。",
-        "金融监管领域新增1篇，来自Harvard。本期重点议题包括SEC 提议渠道外通信安全港和《顾问法》记录保存规则修正案。",
-        "其他领域新增1篇，来自Harvard。本期重点议题包括CARB 将 SB 253 报告灵活性延长至 2027 年。"
+        "本期两篇文章都围绕一个问题展开：当受监管主体无法完整获取或保存信息时，监管者如何评价其合规努力。加州空气资源委员会（CARB）在 2027 年范围 1 和范围 2 排放报告中，允许企业以指定日期已经掌握或正在收集的数据为基础，并以善意保留及申报数据为条件，对不完整报告行使执法裁量。美国证券交易委员会（SEC）的提案则将安全港系于机构是否建立并落实合理的书面制度，以预防和发现未经批准渠道的通信，并保存已发现且应归档的信息。",
+        "两种安排的法律状态和证据要求各有侧重。CARB 已发布适用于 2027 年申报周期的执法通知，正式申报期限仍待确定。SEC 拟议规则仍在征求意见，机构如果希望适用拟议安全港，还需留存培训、年度审查及合规记录。两篇文章放在一起，值得追问的是：监管者要看哪些可核查的记录，才能判断信息缺失源于客观限制，还是源于企业的合规程序没有落实？"
       ],
       "article_ids": [
         "art_987",
@@ -28835,7 +28834,7 @@
       "title": "CARB Extends SB 253 Reporting Flexibility to 2027",
       "url": "https://corpgov.law.harvard.edu/2026/12/31/carb-extends-sb-253-reporting-flexibility-to-2027/?utm_source=rss&utm_medium=rss&utm_campaign=carb-extends-sb-253-reporting-flexibility-to-2027",
       "date": "2026-12-31",
-      "abstract": "On December 8, 2026, the California Air Resources Board (CARB) issued a new enforcement notice effectively extending the first year reporting flexibility available under California’s Climate Corporate Data Accountability Act (Senate Bill 253 (SB 253)) to the 2027 reporting cycle. As with the 2026 reporting cycle, companies may rely on existing Scope 1 and Scope […]",
+      "abstract": "The authors examine CARB’s December 8, 2026 enforcement notice for 2027 reporting under SB 253. It allows reporting entities to submit prior-year Scope 1 and 2 emissions based on information they held or were collecting by the notice date, including unassured data. An entity that had neither held nor started collecting the relevant information may submit a statement on company letterhead. CARB will exercise enforcement discretion for incomplete submissions where the entity makes a good-faith effort to keep and report the data. In its November 9 preliminary-injunction ruling, the Ninth Circuit left Scope 1 and 2 reporting in place and reversed the denial of preliminary relief for Scope 3 and SB 261. CARB says it is currently suspending enforcement of those latter obligations. The 2027 filing deadline remains open at the time of the article.",
       "authors": "Beth Sasfai, Michael Mencher, Vince Flynn",
       "keywords": [
         "CARB",
@@ -28845,13 +28844,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "CARB 将 SB 253 报告灵活性延长至 2027 年",
+      "title_cn": "加州空气资源委员会将 SB 253 的弹性申报安排延长至 2027 年",
       "topics": [
-        "other"
+        "financial_regulation"
       ],
-      "primary_topic": "other",
-      "affiliations": "",
-      "abstract_cn": "2026 年 12 月 8 日，加州空气资源委员会 (CARB) 发布了一项新的执行通知，有效地将加州气候企业数据责任法案（参议院第 253 号法案 (SB 253)）规定的第一年报告灵活性延长至 2027 年报告周期。与 2026 年报告周期一样，公司可以依赖现有的范围 1 和范围 [...]",
+      "primary_topic": "financial_regulation",
+      "affiliations": "Cooley LLP",
+      "abstract_cn": "Beth Sasfai、Michael Mencher 与 Vince Flynn 解读加州空气资源委员会 2026 年 12 月 8 日发布的执法通知。2027 年申报时，企业可用截至通知发布日已掌握或正在收集的信息，报告上一财年的范围 1 和范围 2 温室气体排放，数据可未经第三方鉴证。截至该日既未掌握也未着手收集相关数据的企业，可用带公司抬头的信纸提交书面说明。对于已善意保留数据并据此申报的企业，CARB 将对报告不完整行使执法裁量。第九巡回上诉法院 11 月 9 日维持了一审就范围 1 和范围 2 不予颁发初步禁令的决定，同时撤销了一审就范围 3 和 SB 261 不予颁发初步禁令的决定。CARB 表示目前停止执行后两项义务。该通知体现 2027 年的执法裁量，正式申报期限尚待确定。",
       "keywords_cn": [
         "CARB",
         "披露",
@@ -28865,7 +28864,7 @@
       "title": "SEC Proposes Off-Channel Communications Safe Harbor and Amendments to the Advisers Act Recordkeeping Rule",
       "url": "https://corpgov.law.harvard.edu/2026/12/30/sec-proposes-off-channel-communications-safe-harbor-and-amendments-to-the-advisers-act-recordkeeping-rule/?utm_source=rss&utm_medium=rss&utm_campaign=sec-proposes-off-channel-communications-safe-harbor-and-amendments-to-the-advisers-act-recordkeeping-rule",
       "date": "2026-12-30",
-      "abstract": "On December 10, 2026, the U.S. Securities and Exchange Commission (SEC or Commission) proposed amendments to recordkeeping rules under the Investment Advisers Act of 1940 (Advisers Act) and the Securities Exchange Act of 1934 (Exchange Act) that would add a safe harbor for “off channel” communications where investment advisers, broker dealers, security based swap dealers […]",
+      "abstract": "The authors analyze the SEC’s December 10, 2026 proposal for a recordkeeping safe harbor for communications on unapproved platforms. Covered registrants would need reasonably designed written procedures, retention of detected communications that are required records, training and review at least annually, and supporting records. The proposal would also narrow which written communications advisers must retain and permit production of a derived record on request. The authors question the certainty achievable under a principles-based standard with few objective benchmarks. The proposal appeared in the Federal Register on December 14, 2026, with comments due February 12, 2027.",
       "authors": "Ranah Esmaili, W. Hardy Callcott, Kenyon Hall",
       "keywords": [
         "Investment advisers",
@@ -28875,13 +28874,13 @@
       ],
       "source_id": "harvard",
       "type": "article",
-      "title_cn": "SEC 提议渠道外通信安全港和《顾问法》记录保存规则修正案",
+      "title_cn": "美国证监会拟为未经批准渠道的通信设立安全港，并修订投资顾问记录保存规则",
       "topics": [
         "financial_regulation"
       ],
       "primary_topic": "financial_regulation",
-      "affiliations": "",
-      "abstract_cn": "2026 年 12 月 10 日，美国证券交易委员会（SEC 或委员会）提议修订 1940 年投资顾问法（顾问法）和 1934 年证券交易法（交易法）下的记录保存规则，为“非渠道”通信添加一个安全港，其中投资顾问、经纪交易商、基于证券的掉期交易商 [...]",
+      "affiliations": "Sidley Austin LLP",
+      "abstract_cn": "Ranah Esmaili、W. Hardy Callcott 与 Kenyon Hall 分析美国证监会于 2026 年 12 月 10 日提出的记录保存规则修订。投资顾问、经纪交易商等受涵盖机构如要适用拟议安全港，须建立并实施合理设计的书面程序，以预防和发现未经批准渠道的通信，保存已发现且依法须归档的信息，并至少每年开展培训和审查。安全港拟限于因未经批准渠道的通信引起的相关记录保存问题。提案另拟缩小投资顾问须保存的若干书面通信范围，并允许其在证监会要求时及时提供从现有电子信息生成的记录。作者认为，原则性标准缺少客观基准，可能限制安全港带来的确定性。提案于 12 月 14 日刊登于《联邦公报》，公众意见截止于 2027 年 2 月 12 日。",
       "keywords_cn": [
         "投资顾问",
         "投资顾问法",
