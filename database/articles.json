@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "法律与金融研究动向 - 文章数据库",
-    "last_updated": "2026-12-30",
+    "last_updated": "2027-01-01",
     "version": "1.0"
   },
   "sources": [
@@ -2117,6 +2117,23 @@
         "art_984",
         "art_985",
         "art_986"
+      ]
+    },
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "period_start": "2026-12-31",
+      "period_end": "2027-01-01",
+      "title": "商业法律研究动向",
+      "summary": "本周十一大来源共新增2篇文章。",
+      "trends": [
+        "本周十一大来源共新增2篇文章，来自Harvard，主题分布以其他（1篇）、金融监管（1篇）为主。",
+        "金融监管领域新增1篇，来自Harvard。本期重点议题包括SEC 提议渠道外通信安全港和《顾问法》记录保存规则修正案。",
+        "其他领域新增1篇，来自Harvard。本期重点议题包括CARB 将 SB 253 报告灵活性延长至 2027 年。"
+      ],
+      "article_ids": [
+        "art_987",
+        "art_988"
       ]
     }
   ],
@@ -28813,6 +28830,66 @@
       ],
       "report_id": "2026-12-30",
       "id": "art_986"
+    },
+    {
+      "title": "CARB Extends SB 253 Reporting Flexibility to 2027",
+      "url": "https://corpgov.law.harvard.edu/2026/12/31/carb-extends-sb-253-reporting-flexibility-to-2027/?utm_source=rss&utm_medium=rss&utm_campaign=carb-extends-sb-253-reporting-flexibility-to-2027",
+      "date": "2026-12-31",
+      "abstract": "On December 8, 2026, the California Air Resources Board (CARB) issued a new enforcement notice effectively extending the first year reporting flexibility available under California’s Climate Corporate Data Accountability Act (Senate Bill 253 (SB 253)) to the 2027 reporting cycle. As with the 2026 reporting cycle, companies may rely on existing Scope 1 and Scope […]",
+      "authors": "Beth Sasfai, Michael Mencher, Vince Flynn",
+      "keywords": [
+        "CARB",
+        "disclosures",
+        "emissions",
+        "SB 253"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "CARB 将 SB 253 报告灵活性延长至 2027 年",
+      "topics": [
+        "other"
+      ],
+      "primary_topic": "other",
+      "affiliations": "",
+      "abstract_cn": "2026 年 12 月 8 日，加州空气资源委员会 (CARB) 发布了一项新的执行通知，有效地将加州气候企业数据责任法案（参议院第 253 号法案 (SB 253)）规定的第一年报告灵活性延长至 2027 年报告周期。与 2026 年报告周期一样，公司可以依赖现有的范围 1 和范围 [...]",
+      "keywords_cn": [
+        "CARB",
+        "披露",
+        "排放量",
+        "SB 253"
+      ],
+      "report_id": "2027-01-01",
+      "id": "art_987"
+    },
+    {
+      "title": "SEC Proposes Off-Channel Communications Safe Harbor and Amendments to the Advisers Act Recordkeeping Rule",
+      "url": "https://corpgov.law.harvard.edu/2026/12/30/sec-proposes-off-channel-communications-safe-harbor-and-amendments-to-the-advisers-act-recordkeeping-rule/?utm_source=rss&utm_medium=rss&utm_campaign=sec-proposes-off-channel-communications-safe-harbor-and-amendments-to-the-advisers-act-recordkeeping-rule",
+      "date": "2026-12-30",
+      "abstract": "On December 10, 2026, the U.S. Securities and Exchange Commission (SEC or Commission) proposed amendments to recordkeeping rules under the Investment Advisers Act of 1940 (Advisers Act) and the Securities Exchange Act of 1934 (Exchange Act) that would add a safe harbor for “off channel” communications where investment advisers, broker dealers, security based swap dealers […]",
+      "authors": "Ranah Esmaili, W. Hardy Callcott, Kenyon Hall",
+      "keywords": [
+        "Investment advisers",
+        "Investment Advisers Act",
+        "proposals",
+        "SEC"
+      ],
+      "source_id": "harvard",
+      "type": "article",
+      "title_cn": "SEC 提议渠道外通信安全港和《顾问法》记录保存规则修正案",
+      "topics": [
+        "financial_regulation"
+      ],
+      "primary_topic": "financial_regulation",
+      "affiliations": "",
+      "abstract_cn": "2026 年 12 月 10 日，美国证券交易委员会（SEC 或委员会）提议修订 1940 年投资顾问法（顾问法）和 1934 年证券交易法（交易法）下的记录保存规则，为“非渠道”通信添加一个安全港，其中投资顾问、经纪交易商、基于证券的掉期交易商 [...]",
+      "keywords_cn": [
+        "投资顾问",
+        "投资顾问法",
+        "提案",
+        "美国证券交易委员会"
+      ],
+      "report_id": "2027-01-01",
+      "id": "art_988"
     }
   ],
   "monthly_reports": [
@@ -28950,6 +29027,16 @@
         "2026-12-25",
         "2026-12-28",
         "2026-12-30"
+      ],
+      "summary": "",
+      "trends": []
+    },
+    {
+      "id": "2027-01",
+      "month": "2027-01",
+      "label": "2027年1月",
+      "report_ids": [
+        "2027-01-01"
       ],
       "summary": "",
       "trends": []
